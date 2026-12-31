@@ -1,6 +1,6 @@
-// Longer articles, shown first on /guides/. [slug, short name, description, search words]
+// Longer articles, shown first on /guides/. [slug, short name, description, search words, minutes to read]
 export const ARTICLES = [
-  ['best-walks', 'The best walks in Cornwall', 'Eleven walks picked by length, climb and what you pass, all measured.', 'best walks hike hiking coast path circular'],
+  ['best-walks', 'The best walks in Cornwall', 'Eleven stretches of coast, and the shipwrecks, saints and love affairs they pass.', 'best walks hike hiking coast path circular', 14],
   ['best-surf-beaches', 'The best places to surf in Cornwall', 'Where to go by level, and which beach works in which wind.', 'best surf surfing waves beginners fistral'],
   ['paddleboarding', 'Paddleboarding in Cornwall', 'Sheltered rivers, calm bays and lakes, with the tide and wind each one needs.', 'paddle board sup kayak river'],
   ['bodmin-moor-walks', 'Walks on Bodmin Moor', 'Tors, stone circles and waterfalls, and how not to get lost.', 'moor rough tor brown willy cheesewring minions golitha'],
