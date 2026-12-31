@@ -5,7 +5,7 @@ import { imgSrc } from '../lib/data';
 // for photos inside a card that is itself a link (no nested <a>).
 export function Credit({ image, linked = true, className = '' }) {
   if (!image) return null;
-  const cls = `text-[11px] leading-snug text-atlantic-950/55 ${className}`;
+  const cls = `text-[11px] leading-snug text-atlantic-950/60 ${className}`;
   if (!linked)
     return (
       <p className={cls}>

@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { attractions, attractionRows, regions, latestChecked } from '../../lib/data';
+import { attractions, attractionRows, regions, latestChecked, attractionBySlug, imgSrc } from '../../lib/data';
 import { TTD_ROUNDUPS, ttdRoundupPath, ttdRoundupItems } from '../../lib/ttd';
 import Byline from '../../components/Byline';
 import { Container, Crumbs } from '../../components/Blocks';
@@ -17,7 +17,10 @@ export default function ThingsToDo() {
   const crumbs = [['Home', '/'], ['Things to do']];
   const title = 'Things to do in Cornwall';
   const standfirst = `${attractions.length} attractions, from gardens and castles to aquariums and indoor play. Filter for a rainy day, for the kids, or for places that are free to get into.`;
-  const hero = heroAvailable(CATEGORY_HEROES.thingsToDo) ? CATEGORY_HEROES.thingsToDo : null;
+  // Until public/images/things-to-do-hero.jpg is added, use an openly licensed photo, with its credit.
+  const mount = attractionBySlug('st-michaels-mount')?.images?.[0];
+  const standIn = mount && { src: imgSrc(mount), alt: 'Looking down on the harbour at St Michael’s Mount, with turquoise water and Marazion across the bay', position: 'object-[50%_50%]', credit: mount };
+  const hero = heroAvailable(CATEGORY_HEROES.thingsToDo) ? CATEGORY_HEROES.thingsToDo : standIn || null;
   return (
     <>
     {hero ? <CategoryHero hero={hero} crumbs={crumbs} kicker={`${attractions.length} attractions`} title={title} standfirst={standfirst} lastChecked={latestChecked(attractions)} /> : null}

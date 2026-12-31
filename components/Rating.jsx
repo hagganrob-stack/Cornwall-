@@ -19,7 +19,7 @@ export default function Rating({ rating, compact = false, className = '' }) {
       <span>
         <strong className="text-atlantic-900">{rating.value.toFixed(1)}</strong> Google rating from {n} reviews
       </span>
-      <span className="text-xs text-atlantic-950/50">
+      <span className="text-xs text-atlantic-950/60">
         (as of {fmtDate(rating.asOf)},{' '}
         <a href={rating.source?.url} rel="nofollow noopener" target="_blank" className="text-inherit underline">see the listing</a>)
       </span>

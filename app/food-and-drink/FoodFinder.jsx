@@ -2,6 +2,7 @@
 import { useMemo, useState } from 'react';
 import Link from 'next/link';
 import PlaceMap from '../../components/PlaceMap';
+import SaveButton from '../../components/SaveButton';
 
 const KINDS = [['', 'Everything'], ['pub', 'Pubs'], ['restaurant', 'Restaurants'], ['cafe', 'Cafés'], ['bar', 'Bars']];
 const TOGGLES = [
@@ -47,20 +48,19 @@ export default function FoodFinder({ rows, regions }) {
   }, [rows, q, region, kind, need]);
   const sorted = useMemo(() => (sort === 'rating' ? [...list].sort((a, b) => (b.rating || 0) - (a.rating || 0) || b.reviews - a.reviews) : [...list].sort((a, b) => a.name.localeCompare(b.name))), [list, sort]);
   const mapPoints = useMemo(() => list.map((r) => ({ slug: r.slug, name: r.name, lat: r.lat, lng: r.lng, kind: r.kind, sub: r.town, rating: r.rating, href: `/food-and-drink/${r.slug}/` })), [list]);
-  const field = 'rounded-full border border-atlantic-950/15 bg-white px-4 py-2.5 text-[15px] focus:border-seaglass-500 focus:ring-2 focus:ring-seaglass-500/30 focus:outline-none';
   return (
     <div>
-      <div className="rounded-3xl border border-atlantic-950/10 bg-white p-4 sm:p-5">
-        <div className="grid gap-3 md:grid-cols-[1fr_auto_auto_auto]">
-          <input type="search" placeholder="Search a name, town or food (e.g. seafood)" value={q} onChange={(e) => (setQ(e.target.value), setShown(PAGE))} aria-label="Search" className={field} />
-          <select value={region} onChange={(e) => (setRegion(e.target.value), setShown(PAGE))} aria-label="Region" className={field}>
+      <div className="rounded-[2rem] bg-sand-100 p-4 sm:p-6">
+        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-[1fr_auto_auto_auto]">
+          <input type="search" placeholder="Search a name, town or food (e.g. seafood)" value={q} onChange={(e) => (setQ(e.target.value), setShown(PAGE))} aria-label="Search" className="field" />
+          <select value={region} onChange={(e) => (setRegion(e.target.value), setShown(PAGE))} aria-label="Region" className="field">
             <option value="">All regions</option>
             {regions.map((r) => <option key={r.slug} value={r.slug}>{r.name}</option>)}
           </select>
-          <select value={kind} onChange={(e) => (setKind(e.target.value), setShown(PAGE))} aria-label="Type" className={field}>
+          <select value={kind} onChange={(e) => (setKind(e.target.value), setShown(PAGE))} aria-label="Type" className="field">
             {KINDS.map(([v, l]) => <option key={v} value={v}>{l}</option>)}
           </select>
-          <select value={sort} onChange={(e) => setSort(e.target.value)} aria-label="Sort" className={field}>
+          <select value={sort} onChange={(e) => setSort(e.target.value)} aria-label="Sort" className="field">
             <option value="rating">Highest Google rating</option>
             <option value="name">A to Z</option>
           </select>
@@ -68,7 +68,7 @@ export default function FoodFinder({ rows, regions }) {
         <div className="mt-4 flex flex-wrap gap-2">
           {TOGGLES.map(([k, l]) => (
             <button key={k} type="button" aria-pressed={!!need[k]} onClick={() => (setNeed((n) => ({ ...n, [k]: !n[k] })), setShown(PAGE))}
-              className={`rounded-full px-3.5 py-1.5 text-[13px] font-medium ${need[k] ? 'bg-atlantic-950 text-white' : 'border border-atlantic-950/15 text-atlantic-950 hover:border-atlantic-950/40'}`}>
+              className="toggle">
               {l} <span className="opacity-60">({counts[k]})</span>
             </button>
           ))}
@@ -81,24 +81,26 @@ export default function FoodFinder({ rows, regions }) {
         </p>
         <PlaceMap points={mapPoints} kinds={MAP_KINDS} label="Map of pubs, cafés and restaurants" />
       </section>
-      <p className="mt-5 text-sm text-atlantic-950/60" aria-live="polite">Showing {Math.min(shown, list.length)} of {list.length} places</p>
+      <p className="mt-10 font-[family-name:var(--font-display)] text-3xl" aria-live="polite">{list.length === rows.length ? `All ${rows.length} places` : `${list.length} ${list.length === 1 ? 'place' : 'places'} to eat and drink`}</p>
+      {!list.length ? <p className="mt-6 rounded-3xl bg-sand-100 p-8 text-lg">Nowhere matches all of that. Try taking one filter off.</p> : null}
       <ul className="mt-6 grid gap-x-10 sm:grid-cols-2 lg:grid-cols-3">
         {sorted.slice(0, shown).map((r) => (
-          <li key={r.slug} className="border-t border-atlantic-950/10">
-            <Link href={`/food-and-drink/${r.slug}/`} className="group block h-full py-5 no-underline">
+          <li key={r.slug} className="relative border-t border-atlantic-950/15">
+            <Link href={`/food-and-drink/${r.slug}/`} className="group block h-full py-6 pr-14 no-underline">
               <p className="eyebrow">{LABEL[r.kind]} · {r.town}</p>
-              <h3 className="mt-1 text-xl text-atlantic-950 group-hover:text-seaglass-600">{r.name}</h3>
+              <h3 className="mt-1 text-[1.55rem] leading-tight text-atlantic-950 group-hover:text-seaglass-600">{r.name}</h3>
               {r.rating ? <p className="mt-0.5 text-sm text-atlantic-950/70"><span className="text-sand-700" aria-hidden="true">★</span> <strong className="text-atlantic-900">{r.rating.toFixed(1)}</strong> ({r.reviews.toLocaleString('en-GB')} Google reviews)</p> : null}
               <ul className="mt-3 flex flex-wrap gap-1.5">
                 {TOGGLES.filter(([k]) => r[k]).slice(0, 3).map(([k, l]) => <li key={k} className="chip">{l}</li>)}
               </ul>
             </Link>
+            <SaveButton k="f" s={r.slug} name={r.name} className="absolute top-6 right-0 !bg-sand-100 aria-pressed:!bg-seaglass-300" />
           </li>
         ))}
       </ul>
       {shown < list.length ? (
         <p className="mt-6 text-center">
-          <button type="button" onClick={() => setShown((n) => n + PAGE)} className="rounded-full bg-atlantic-950 px-6 py-3 font-semibold text-white hover:bg-seaglass-600">Show more</button>
+          <button type="button" onClick={() => setShown((n) => n + PAGE)} className="h-14 rounded-full bg-atlantic-950 px-8 text-lg font-semibold text-white hover:bg-seaglass-600">Show more</button>
         </p>
       ) : null}
     </div>

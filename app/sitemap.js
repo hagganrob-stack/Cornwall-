@@ -12,6 +12,7 @@ export default function sitemap() {
     u('/'),
     u('/beaches/'),
     u('/towns/'),
+    u('/my-week/'),
     ...['/about/', '/editorial-policy/', '/affiliate-disclosure/', '/corrections/'].map((p) => u(p)),
     ...regions.map((r) => u(`/regions/${r.slug}/`)),
     ...Object.values(ROUNDUPS).map((r) => u(roundupPath(r))),

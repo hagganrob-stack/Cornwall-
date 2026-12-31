@@ -22,7 +22,7 @@ export default async function RegionPage({ params }) {
     <>
       <Hero image={hero} title={r.name} kicker={`${rb.length} beaches · ${rt.length} places to stay`} crumbs={[['Home', '/'], [r.name]]} lastChecked={latestChecked(rb)} standfirst={r.summary} />
       <Container className="mt-6">
-        {r.status === 'draft' ? <p className="mt-2 text-sm text-atlantic-950/55">{r.boundaryNote}</p> : null}
+        {r.status === 'draft' ? <p className="mt-2 text-sm text-atlantic-950/60">{r.boundaryNote}</p> : null}
       </Container>
       <Container className="mt-14">
         <SectionHeading kicker="Where to base yourself">Towns and villages</SectionHeading>

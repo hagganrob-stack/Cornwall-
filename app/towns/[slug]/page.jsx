@@ -59,10 +59,17 @@ export default async function TownPage({ params }) {
               ))}
             </div>
           ) : null}
-          <section className="mt-12">
+        </div>
+        <aside className="space-y-6 ">
+          <OsmMap lat={t.lat} lng={t.lng} zoomDeg={0.03} label={t.name} />
+          <Nearby title="Other places to stay nearby" items={t.nearbyTowns?.slice(0, 5)} base="/towns/" />
+        </aside>
+      </Container>
+      <Container>
+          <section className="mt-20">
             <SectionHeading kicker="Within 5 km">Beaches near {t.name}</SectionHeading>
             {near.length ? (
-              <CardGrid cols={2}>
+              <CardGrid cols={3}>
                 {near.map(({ b, km }) => (
                   <PlaceCard key={b.slug} place={b} beach href={`/beaches/${b.slug}/`} meta={`${km} km from ${t.name}`} />
                 ))}
@@ -71,10 +78,10 @@ export default async function TownPage({ params }) {
               <p className="text-atlantic-950/70">No named beaches are mapped within 5 km.</p>
             )}
           </section>
-          <section className="mt-14">
+          <section className="mt-20">
             <SectionHeading kicker="Within 10 km">Things to do near {t.name}</SectionHeading>
             {ttd.length ? (
-              <CardGrid cols={2}>
+              <CardGrid cols={4}>
                 {ttd.slice(0, 8).map(({ a, km }) => (
                   <PlaceCard key={a.slug} place={a} attraction href={`/things-to-do/${a.slug}/`} meta={`${a.category} · ${km} km`} />
                 ))}
@@ -84,11 +91,11 @@ export default async function TownPage({ params }) {
             )}
             {ttd.length > 8 ? <p className="mt-4"><Link href="/things-to-do/">See all {ttd.length} nearby in the things-to-do finder →</Link></p> : null}
           </section>
-          <section className="mt-14">
+          <section className="mt-20">
             <SectionHeading kicker="Within 3 km">Where to eat and drink</SectionHeading>
             {eat.length ? (
-              <ul className="grid gap-x-10 sm:grid-cols-2">
-                {eat.slice(0, 10).map(({ v, km }) => (
+              <ul className="grid gap-x-10 sm:grid-cols-2 lg:grid-cols-3">
+                {eat.slice(0, 12).map(({ v, km }) => (
                   <li key={v.slug} className="border-t border-atlantic-950/10">
                     <Link href={`/food-and-drink/${v.slug}/`} className="group block h-full py-4 text-atlantic-950 no-underline">
                       <span className="block font-[family-name:var(--font-display)] text-xl group-hover:text-seaglass-600">{v.name}</span>
@@ -102,16 +109,11 @@ export default async function TownPage({ params }) {
             ) : (
               <p className="text-atlantic-950/70">We haven’t listed anywhere to eat within 3 km yet.</p>
             )}
-            {eat.length > 10 ? <p className="mt-4"><Link href="/food-and-drink/">See all {eat.length} nearby in the food and drink finder →</Link></p> : null}
+            {eat.length > 12 ? <p className="mt-4"><Link href="/food-and-drink/">See all {eat.length} nearby in the food and drink finder →</Link></p> : null}
           </section>
           <StayNearby place={t} />
           <AuthorBio />
           <Sources sources={t.sources} lastChecked={t.lastChecked} />
-        </div>
-        <aside className="space-y-6 lg:sticky lg:top-24 lg:self-start">
-          <OsmMap lat={t.lat} lng={t.lng} zoomDeg={0.03} label={t.name} />
-          <Nearby title="Other places to stay nearby" items={t.nearbyTowns?.slice(0, 5)} base="/towns/" />
-        </aside>
       </Container>
     </article>
   );

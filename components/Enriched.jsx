@@ -24,15 +24,14 @@ export function EnrichedExpect({ e, title = 'What to expect' }) {
   if (!e?.expect?.length) return null;
   return (
     <section>
-      <h2 className="mt-16 mb-6 text-3xl">{title}</h2>
+      <h2 className="mt-16 mb-6 text-3xl sm:text-4xl">{title}</h2>
       <div className="grid gap-x-10 gap-y-8 sm:grid-cols-2">
-        {e.expect.map((x, i) => (
+        {e.expect.map((x) => (
           <div key={x.title} className="border-t border-atlantic-950/15 pt-4">
-            <p className="font-[family-name:var(--font-display)] text-sm text-seaglass-600 italic">{String(i + 1).padStart(2, '0')}</p>
-            <h3 className="mt-1 text-xl">{x.title}</h3>
-            <p className="mt-2 text-[15px] leading-relaxed text-atlantic-950/75">{x.text}</p>
+            <h3 className="text-2xl">{x.title}</h3>
+            <p className="mt-2 text-[16px] leading-relaxed text-atlantic-950/80">{x.text}</p>
             {x.source != null ? (
-              <p className="mt-2 text-xs text-atlantic-950/50">
+              <p className="mt-2 text-xs text-atlantic-950/60">
                 Source: <SourceLink e={e} i={x.source} />
               </p>
             ) : null}
@@ -47,15 +46,15 @@ export function EnrichedGoodToKnow({ e }) {
   if (!e?.goodToKnow?.length) return null;
   return (
     <section>
-      <h2 className="mt-16 mb-6 text-3xl">Before you go</h2>
+      <h2 className="mt-16 mb-6 text-3xl sm:text-4xl">Before you go</h2>
       <dl className="divide-y divide-atlantic-950/10 border-y border-atlantic-950/10">
         {e.goodToKnow.map((x) => (
           <div key={x.label} className="grid gap-1 py-4 sm:grid-cols-[170px_1fr] sm:gap-8">
-            <dt className="pt-0.5 text-[11px] font-semibold uppercase tracking-[0.14em] text-atlantic-950/50">{x.label}</dt>
+            <dt className="pt-0.5 text-[14px] font-medium text-atlantic-950/60">{x.label}</dt>
             <dd>
               <span className="block leading-relaxed">{x.text}</span>
               {x.source != null ? (
-                <span className="mt-1 block text-xs text-atlantic-950/50">
+                <span className="mt-1 block text-xs text-atlantic-950/60">
                   Source: <SourceLink e={e} i={x.source} />
                 </span>
               ) : null}
@@ -71,7 +70,7 @@ export function EnrichedGoodToKnow({ e }) {
 export function EnrichedNote({ e }) {
   if (!e) return null;
   return (
-    <p className="mt-3 text-xs text-atlantic-950/55">
+    <p className="mt-3 text-xs text-atlantic-950/60">
       Guide written {fmtDate(e.written)} with AI assistance, in our own words, from the sources listed below.{' '}
       {e.reviewedByRob ? 'Checked by Rob.' : 'Not yet checked in person.'} <Link href="/editorial-policy/#guides">How we write our guides</Link>.
     </p>
@@ -84,12 +83,12 @@ export function EnrichedWeek({ e, nearby = {} }) {
   const href = { beach: '/beaches/', attraction: '/things-to-do/', town: '/towns/' };
   return (
     <section className="mt-16 rounded-3xl bg-atlantic-950 p-6 text-white/80 sm:p-10">
-      <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-seaglass-300">Fitting it into your week</p>
+      <p className="text-[14px] font-medium text-seaglass-300">Fitting it into your week</p>
       <p className="mt-3 font-[family-name:var(--font-display)] text-4xl text-white sm:text-5xl">{e.week.slot}</p>
       <p className="mt-4 max-w-[62ch] text-[1.0625rem] leading-relaxed">{e.week.text}</p>
       {e.week.pairWith?.length ? (
         <>
-          <p className="mt-8 text-[11px] font-semibold uppercase tracking-[0.16em] text-white/50">Pair it with</p>
+          <p className="mt-8 text-[14px] font-medium text-white/50">Pair it with</p>
           <ul className="mt-3 grid gap-x-6 sm:grid-cols-3">
             {e.week.pairWith.map((p) => (
               <li key={p.slug}>

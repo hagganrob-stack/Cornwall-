@@ -9,7 +9,7 @@ export function Container({ children, className = '' }) {
 
 export function Crumbs({ items, light = false }) {
   return (
-    <nav aria-label="Breadcrumb" className={`text-[13px] ${light ? 'text-white/80' : 'text-atlantic-950/50'}`}>
+    <nav aria-label="Breadcrumb" className={`text-[13px] ${light ? 'text-white/80' : 'text-atlantic-950/60'}`}>
       <JsonLd data={breadcrumbLd(items)} />
       {items.map(([label, href], i) => (
         <span key={label}>
@@ -23,10 +23,10 @@ export function Crumbs({ items, light = false }) {
 
 export function SectionHeading({ children, kicker, action }) {
   return (
-    <div className="mb-8 flex flex-wrap items-end justify-between gap-x-6 gap-y-3 border-t border-atlantic-950/10 pt-6">
+    <div className="mb-8 flex flex-wrap items-end justify-between gap-x-6 gap-y-3">
       <div className="max-w-3xl">
-        {kicker ? <p className="eyebrow mb-3">{kicker}</p> : null}
-        <h2 className="text-3xl sm:text-4xl">{children}</h2>
+        {kicker ? <p className="eyebrow mb-2">{kicker}</p> : null}
+        <h2 className="text-4xl sm:text-5xl">{children}</h2>
       </div>
       {action}
     </div>
@@ -53,16 +53,16 @@ export function StayNearby() {
 export function Sources({ sources, lastChecked, note }) {
   return (
     <section id="sources" className="mt-16 border-t border-atlantic-950/10 pt-8">
-      <h2 className="eyebrow !font-sans !text-atlantic-950/50">Sources</h2>
+      <h2 className="eyebrow !font-sans !text-atlantic-950/60">Sources</h2>
       <ul className="mt-4 grid gap-x-8 gap-y-1.5 text-sm sm:grid-cols-2">
         {sources.map((s) => (
           <li key={s.url}>
             <a href={s.url} rel="nofollow noopener" target="_blank">{s.label}</a>
-            {s.licence ? <span className="text-atlantic-950/55"> ({s.licence})</span> : null}
+            {s.licence ? <span className="text-atlantic-950/60"> ({s.licence})</span> : null}
           </li>
         ))}
       </ul>
-      <p className="mt-3 text-sm text-atlantic-950/55">
+      <p className="mt-3 text-sm text-atlantic-950/60">
         {lastChecked ? `Last checked ${lastChecked}. ` : ''}
         {note || ''} Spotted something wrong? <Link href="/corrections/">Tell us</Link>.
       </p>
@@ -74,7 +74,7 @@ export function Callout({ tone = 'info', title, children }) {
   const t = tone === 'warn' ? 'border-coral-700 bg-coral-100/60' : tone === 'ok' ? 'border-seaglass-500 bg-seaglass-100/60' : 'border-atlantic-700 bg-atlantic-100/60';
   return (
     <div className={`my-4 rounded-r-2xl border-l-2 px-5 py-4 text-atlantic-950 ${t}`}>
-      {title ? <p className="mb-1 text-[11px] font-semibold uppercase tracking-[0.16em] text-atlantic-950/60">{title}</p> : null}
+      {title ? <p className="mb-1 text-[14px] font-medium text-atlantic-950/60">{title}</p> : null}
       <div className="text-[15px] leading-relaxed [&_a]:text-inherit [&_a]:underline">{children}</div>
     </div>
   );

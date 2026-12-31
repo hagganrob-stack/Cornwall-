@@ -19,12 +19,17 @@
   --color-coral-100: #fbe9e1;
   --color-coral-700: #a3431c;
   --color-paper: #fbf9f5;
+  /* The sun: only ever used for sunlight on maps, dials and sliders. */
+  --color-sun-300: #ffd98a;
+  --color-sun-500: #f7b32b;
   --font-sans: 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
   --font-display: 'Fraunces', Georgia, 'Times New Roman', serif;
 }
 
 @layer base {
-  html { -webkit-text-size-adjust: 100%; }
+  html { -webkit-text-size-adjust: 100%; scroll-padding-top: 84px; }
+  :focus-visible { outline: 3px solid var(--color-seaglass-500); outline-offset: 3px; }
+  button, select, summary, label[for] { cursor: pointer; }
   body { @apply bg-paper text-atlantic-950 antialiased; }
   h1, h2, h3, h4 {
     font-family: var(--font-display);
@@ -43,14 +48,23 @@
   .prose-copy h2 { @apply mt-12 mb-3 text-3xl; }
   .prose-copy ul { @apply mb-5 max-w-[66ch] list-disc space-y-2 pl-6 text-[1.125rem] leading-[1.75] text-atlantic-950/80; }
   /* Quiet tag: hairline outline, no fill. Accent variant for "we've been". */
-  .chip { @apply inline-flex items-center gap-1 rounded-full border border-atlantic-950/12 px-2.5 py-0.5 text-[12px] font-medium tracking-wide text-atlantic-950/70; }
+  .chip { @apply inline-flex items-center gap-1 rounded-full border border-atlantic-950/12 px-2.5 py-0.5 text-[13px] font-medium text-atlantic-950/70; }
   .chip-accent { @apply border-seaglass-600/30 bg-seaglass-100 text-seaglass-600; }
   .chip-dark { @apply border-white/30 text-white/90; }
-  .eyebrow { @apply text-[12px] font-semibold uppercase tracking-[0.16em] text-seaglass-600; }
+  .eyebrow { @apply text-[15px] font-medium text-seaglass-600; }
+  .label { @apply text-[14px] font-medium text-atlantic-950/60; }
   .hairline { @apply border-atlantic-950/10; }
   .link-arrow { @apply inline-flex items-center gap-1.5 text-sm font-semibold text-atlantic-950 no-underline; }
   .link-arrow:hover { @apply text-seaglass-600; }
-  .pill-link { @apply inline-flex items-center gap-2 rounded-full border border-atlantic-950/15 bg-white/60 px-4 py-2 text-sm font-medium text-atlantic-950 no-underline transition hover:border-atlantic-950/40 hover:bg-white; }
+  .btn-ghost { @apply inline-flex h-12 items-center rounded-full bg-atlantic-950/50 px-6 font-semibold text-white no-underline; }
+  .btn-ghost:hover { @apply bg-atlantic-950/85 text-white; }
+  .hero-tags .chip { @apply border-white/45 bg-atlantic-950/35 text-[14px] text-white; }
+  .field { @apply h-12 min-w-0 rounded-full border border-atlantic-950/20 bg-white px-5 text-[16px]; }
+  .toggle { @apply inline-flex h-11 items-center gap-1.5 rounded-full border border-atlantic-950/20 bg-white px-4 text-[15px] font-medium text-atlantic-950 transition; }
+  .toggle:hover { @apply border-atlantic-950/50; }
+  .toggle[aria-pressed='true'] { @apply border-atlantic-950 bg-atlantic-950 text-white; }
+  .toggle:disabled { @apply cursor-not-allowed opacity-40; }
+  .pill-link { @apply inline-flex items-center gap-2 rounded-full border border-atlantic-950/15 bg-white/60 px-4 py-2.5 text-[15px] font-medium text-atlantic-950 no-underline transition hover:border-atlantic-950/40 hover:bg-white; }
 }
 
 /* ---- PlaceMap (Leaflet) pins, clusters and popups ---- */
@@ -60,6 +74,60 @@
 .marker-cluster-large div { background: #15385a; }
 .leaflet-container { font-family: inherit; }
 .leaflet-popup-content { margin: 12px 14px; }
-.leaflet-popup-content .pin-kind { margin: 0 0 2px; font-size: 11px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #0b7a72; }
+.leaflet-popup-content .pin-kind { margin: 0 0 2px; font-size: 13px; font-weight: 500; color: #0b7a72; }
 .leaflet-popup-content .pin-name { display: block; font-size: 16px; font-weight: 600; color: #0b1d2e; }
 .leaflet-popup-content .pin-rating { display: block; margin-top: 2px; font-size: 13px; color: rgb(11 29 46 / 0.7); }
+
+/* ---- Page furniture ---- */
+:root { --head: 68px; }
+/* Pages that open with a full-bleed photo or map mark it with data-hero; the header then sits over it. */
+[data-hero] { margin-top: calc(var(--head) * -1); }
+.site-head { background: rgb(251 249 245 / 0.98); box-shadow: 0 1px 0 rgb(11 29 46 / 0.08); transition: background-color .3s, color .3s; }
+body:has([data-hero]) .site-head[data-top='true'] { background: transparent; box-shadow: none; color: #fff; }
+body:has([data-hero]) .site-head[data-top='true'] .logo-accent { color: var(--color-seaglass-300); }
+@media (max-width: 1023px) { body { padding-bottom: calc(64px + env(safe-area-inset-bottom, 0px)); } }
+
+/* Photos settle into place as they scroll in. Browsers without scroll timelines just show the photo. */
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .drift { animation: drift linear both; animation-timeline: view(); }
+    @keyframes drift { from { transform: scale(1.18) translateY(-3%); } to { transform: scale(1.02) translateY(2%); } }
+  }
+  .hero-zoom { animation: hero-zoom 14s cubic-bezier(.2,.6,.2,1) both; }
+  @keyframes hero-zoom { from { transform: scale(1.08); } to { transform: scale(1); } }
+  .wave-a { animation: wave 17s linear infinite; }
+  .wave-b { animation: wave 11s linear infinite reverse; }
+  @keyframes wave { to { transform: translateX(-50%); } }
+  .wind-lines path { animation: wind 5s linear infinite; }
+  @keyframes wind { to { stroke-dashoffset: -320; } }
+}
+
+/* ---- Illustrated Cornwall map ---- */
+.cmap { display: block; width: 100%; height: auto; overflow: visible; }
+.cmap text { font-family: var(--font-display); font-size: 21px; fill: var(--ink, #0b1d2e); }
+.cmap .town-dot { fill: var(--ink, #0b1d2e); opacity: .55; }
+@media (max-width: 640px) { .cmap text { font-size: 40px; } .cmap .minor { display: none; } }
+
+/* Range sliders */
+.slider { appearance: none; width: 100%; height: 44px; background: transparent; cursor: grab; touch-action: pan-y; }
+.slider:active { cursor: grabbing; }
+.slider::-webkit-slider-runnable-track { height: 14px; border-radius: 99px; background: var(--track); }
+.slider::-moz-range-track { height: 14px; border-radius: 99px; background: var(--track); }
+.slider::-webkit-slider-thumb { appearance: none; width: 34px; height: 34px; margin-top: -10px; border-radius: 99px; border: 4px solid #fff; background: var(--thumb); box-shadow: 0 3px 14px rgb(11 29 46 / .45); }
+.slider::-moz-range-thumb { width: 27px; height: 27px; border-radius: 99px; border: 4px solid #fff; background: var(--thumb); box-shadow: 0 3px 14px rgb(11 29 46 / .45); }
+
+@layer components {
+  .scroller { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
+  .scroller > * { flex: none; min-width: 0; scroll-snap-align: start; }
+}
+main:has(> section:last-child) + footer { margin-top: 0; }
+dialog::backdrop { background: rgb(11 29 46 / .6); }
+.no-list-bullets { list-style: none; }
+
+@media print {
+  .site-head, .bottom-nav, .no-print, footer, .preview-bar { display: none !important; }
+  body { background: #fff; padding: 0; }
+  [data-hero] { margin-top: 0; }
+  .print-plain { background: #fff !important; color: #000 !important; }
+  .print-plain * { color: #000 !important; -webkit-text-fill-color: #000; }
+}

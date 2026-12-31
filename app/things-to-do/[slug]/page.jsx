@@ -6,7 +6,9 @@ import { attractionTitle, attractionDescription, attractionLd } from '../../../l
 import Hero from '../../../components/Hero';
 import Byline from '../../../components/Byline';
 import AttractionBadges from '../../../components/AttractionBadges';
-import Photo from '../../../components/Photo';
+import Gallery from '../../../components/Gallery';
+import SaveButton from '../../../components/SaveButton';
+import { galleryPhotos } from '../../../lib/data';
 import FactTable from '../../../components/FactTable';
 import HoursTable from '../../../components/HoursTable';
 import OsmMap from '../../../components/OsmMap';
@@ -41,7 +43,7 @@ function Planner({ guide }) {
     <div className="grid gap-4 sm:grid-cols-3">
       {items.map(([k, v]) => (
         <div key={k} className="border-t border-atlantic-950/15 pt-4">
-          <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-atlantic-950/50">{k}</p>
+          <p className="text-[14px] font-medium text-atlantic-950/60">{k}</p>
           <p className="mt-2 font-[family-name:var(--font-display)] text-xl leading-snug">{v[0].toUpperCase() + v.slice(1)}</p>
         </div>
       ))}
@@ -64,8 +66,8 @@ export default async function AttractionPage({ params }) {
   return (
     <article>
       <JsonLd data={attractionLd(a, `/things-to-do/${a.slug}/`)} />
-      <Hero crumbs={[['Home', '/'], ['Things to do', '/things-to-do/'], [town.name, `/towns/${town.slug}/`], [name]]} lastChecked={a.lastChecked} image={hero} title={name} kicker={`${a.category} · ${a.townDistanceKm < 1 ? 'in' : `${a.townDistanceKm} km from`} ${town.name}`} lat={a.lat} lng={a.lng}>
-        <AttractionBadges a={a} className="mt-6" />
+      <Hero crumbs={[['Home', '/'], ['Things to do', '/things-to-do/'], [town.name, `/towns/${town.slug}/`], [name]]} lastChecked={a.lastChecked} image={hero} title={name} kicker={`${a.category} · ${a.townDistanceKm < 1 ? 'in' : `${a.townDistanceKm} km from`} ${town.name}`} lat={a.lat} lng={a.lng} actions={<><SaveButton wide k="t" s={a.slug} name={name} />{a.website ? <a href={a.website} rel="nofollow noopener" target="_blank" className="btn-ghost">Official website</a> : null}</>}>
+        <AttractionBadges a={a} />
       </Hero>
 
       <Container className="mt-8 grid gap-12 lg:grid-cols-[minmax(0,1fr)_340px]">
@@ -73,31 +75,23 @@ export default async function AttractionPage({ params }) {
           <WeVisited place={a} />
           {e ? <EnrichedOverview e={e} /> : <p className="max-w-[60ch] font-[family-name:var(--font-display)] text-[1.6rem] leading-[1.45] text-atlantic-950">{a.customDescription || a.description}</p>}
           <EnrichedNote e={e} />
-          {a.website ? (
-            <p className="mt-5">
-              <a href={a.website} rel="nofollow noopener" target="_blank" className="inline-block rounded-full bg-atlantic-900 px-5 py-2.5 font-semibold text-white no-underline hover:bg-atlantic-700 hover:text-white">
-                Official website ↗
-              </a>
-            </p>
-          ) : null}
-
           <EnrichedExpect e={e} title="What you’ll find" />
           <EnrichedWeek e={e} nearby={pairLookup(a, e)} />
           <EnrichedGoodToKnow e={e} />
           <EnrichedTips e={e} />
 
-          {!e?.week ? <h2 className="mt-16 mb-6 text-3xl">Planning your visit</h2> : null}
+          {!e?.week ? <h2 className="mt-16 mb-6 text-3xl sm:text-4xl">Planning your visit</h2> : null}
           {!e?.week ? <Planner guide={a.guide} /> : null}
-          {!e?.week && a.guide?.method ? <p className="mt-2 text-xs text-atlantic-950/50">{a.guide.method}</p> : null}
+          {!e?.week && a.guide?.method ? <p className="mt-2 text-xs text-atlantic-950/60">{a.guide.method}</p> : null}
 
           {a.hours?.value === 'listed' ? (
             <>
-              <h2 className="mt-16 mb-6 text-3xl">Opening hours</h2>
+              <h2 className="mt-16 mb-6 text-3xl sm:text-4xl">Opening hours</h2>
               <HoursTable hours={a.hours} />
             </>
           ) : null}
 
-          <h2 className="mt-16 mb-6 text-3xl">The facts</h2>
+          <h2 className="mt-16 mb-6 text-3xl sm:text-4xl">The facts</h2>
           <FactTable
             rows={[
               ['Indoor or outdoor', withMethod(a.setting)],
@@ -110,14 +104,10 @@ export default async function AttractionPage({ params }) {
           />
 
           {gallery.length ? (
-            <>
-              <h2 className="mt-16 mb-6 text-3xl">More photos</h2>
-              <div className="grid gap-5 sm:grid-cols-2">
-                {gallery.map((i) => (
-                  <Photo key={i.file} image={i} alt={`${name}: ${i.title}`} />
-                ))}
-              </div>
-            </>
+            <section className="mt-16">
+              <h2 className="mb-6 text-3xl sm:text-4xl">Have a look round</h2>
+              <Gallery photos={galleryPhotos(gallery)} />
+            </section>
           ) : null}
 
           <StayNearby place={a} />

@@ -45,7 +45,7 @@ export default function PlaceMap({ points, kinds, label = 'Map', className = '' 
       await import('leaflet.markercluster');
       if (cancelled || !box.current) return;
       leaflet.current = L;
-      const m = L.map(box.current, { scrollWheelZoom: false, zoomSnap: 0.5 });
+      const m = L.map(box.current, { scrollWheelZoom: false, zoomSnap: 0.25 });
       m.fitBounds(CORNWALL);
       L.tileLayer(TILES, { attribution: ATTRIBUTION, maxZoom: 19 }).addTo(m);
       // Scroll-wheel zoom only once someone has clicked into the map, so the page still scrolls.
@@ -83,8 +83,8 @@ export default function PlaceMap({ points, kinds, label = 'Map', className = '' 
 
   return (
     <div className={className}>
-      <div ref={box} role="region" aria-label={label} className="relative z-0 h-[380px] w-full overflow-hidden rounded-3xl border border-atlantic-950/10 bg-sand-100 sm:h-[520px]">
-        {!ready ? <p className="absolute inset-0 grid place-items-center text-sm text-atlantic-950/50">Loading map…</p> : null}
+      <div ref={box} role="region" aria-label={label} className="relative z-0 h-[380px] w-full overflow-hidden rounded-[2rem] bg-sand-100 sm:h-[560px]">
+        {!ready ? <p className="absolute inset-0 grid place-items-center text-sm text-atlantic-950/60">Loading map…</p> : null}
       </div>
       <ul className="mt-3 flex flex-wrap gap-x-5 gap-y-2 text-sm text-atlantic-950/70">
         {Object.entries(kinds).map(([k, v]) => (
@@ -93,7 +93,7 @@ export default function PlaceMap({ points, kinds, label = 'Map', className = '' 
             {v.label}
           </li>
         ))}
-        <li className="text-atlantic-950/50">Numbered circles group nearby places: zoom in or click to split them.</li>
+        <li className="text-atlantic-950/60">Numbered circles group nearby places: zoom in or click to split them.</li>
       </ul>
     </div>
   );
