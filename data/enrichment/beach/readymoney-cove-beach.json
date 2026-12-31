@@ -1,0 +1,88 @@
+{
+  "slug": "readymoney-cove-beach",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Fowey’s own beach is a small sandy cove near the mouth of the river, with cliffs for shelter and a ruined Tudor fort on the headland. It’s a stroll from the town, so you can combine a paddle with lunch and a look at the boats.",
+    "Daphne du Maurier once lived just behind the beach. It’s an easy place to like, though at under 80 metres wide it doesn’t take many families to fill it."
+  ],
+  "expect": [
+    {
+      "title": "St Catherine’s Castle",
+      "text": "Built for Henry VIII to defend the river mouth, the ruins are now looked after by English Heritage and stand right above the cove.",
+      "source": 0
+    },
+    {
+      "title": "River views",
+      "text": "You look across the estuary to Polruan, its hill and its own castle ruins.",
+      "source": 0
+    },
+    {
+      "title": "Sheltered sand",
+      "text": "The cliffs keep the wind off, which helps on a breezy day.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Parking",
+      "text": "The nearest mapped car park is about 300 metres away, so expect a short walk with the bags.",
+      "source": 1
+    },
+    {
+      "label": "Dogs",
+      "text": "Not allowed from 1 July to 31 August between 10am and 6pm.",
+      "source": 2
+    },
+    {
+      "label": "Facilities",
+      "text": "There are toilets and a small café and shop.",
+      "source": 0
+    },
+    {
+      "label": "Lifeguards",
+      "text": "None are listed for the cove.",
+      "source": null
+    }
+  ],
+  "week": {
+    "slot": "Half a day with Fowey",
+    "text": "Walk out from the town, climb up to the castle, then let the children loose on the sand. It faces south-east, so the morning is likely to be the sunnier half.",
+    "pairWith": [
+      {
+        "kind": "attraction",
+        "slug": "st-catherines-castle",
+        "why": "the fort above the beach"
+      },
+      {
+        "kind": "town",
+        "slug": "fowey",
+        "why": "for lunch and the waterfront"
+      },
+      {
+        "kind": "attraction",
+        "slug": "fowey-aquarium",
+        "why": "a small extra for children"
+      }
+    ]
+  },
+  "tips": [
+    "Leave the car where it is if you’re staying in Fowey.",
+    "In August come early, or wait until families start drifting home for tea."
+  ],
+  "sources": [
+    {
+      "label": "Visit Cornwall",
+      "url": "https://www.visitcornwall.com/things-to-do/beaches/readymoney-cove-beach"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/58964869",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    }
+  ]
+}

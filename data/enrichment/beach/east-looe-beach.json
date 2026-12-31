@@ -1,0 +1,93 @@
+{
+  "slug": "east-looe-beach",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "This is Looe’s town beach: golden sand and gentle waves a short walk from the centre, sheltered by the Banjo Pier. You can have breakfast in a café, be on the sand a few minutes later and never need the car.",
+    "Being that handy has its price, and the beach gets packed in the height of summer. The sea defences behind it, known locally as ‘the blocks’, are where people perch to eat and watch the world go by when the sand is full."
+  ],
+  "expect": [
+    {
+      "title": "Calm water",
+      "text": "The pier shelters the bay, so the sea is usually kind to paddlers and new swimmers.",
+      "source": 0
+    },
+    {
+      "title": "Rock pools to the east",
+      "text": "Follow the tide out on the east side of the beach and pools appear among the rocks.",
+      "source": 0
+    },
+    {
+      "title": "Seaside history",
+      "text": "Looe had a bathing machine as early as about 1800. It didn’t catch on until visitors began to arrive by train later in the century.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Parking",
+      "text": "The nearest mapped public car park is about 300 metres away. Drop the bags first if you’ve small children in tow.",
+      "source": 1
+    },
+    {
+      "label": "Dogs",
+      "text": "Visit Cornwall says dogs are banned here all year. The beach isn’t on Cornwall Council’s list, so check the signs, but plan on leaving the dog out of this one.",
+      "source": 0
+    },
+    {
+      "label": "Access",
+      "text": "Sand chairs for disabled visitors can be hired, so get in touch with the East Looe Town Trust before your visit.",
+      "source": 0
+    },
+    {
+      "label": "Facilities",
+      "text": "Toilets are mapped at the beach, along with around ten cafés or kiosks close by.",
+      "source": 1
+    },
+    {
+      "label": "Lifeguards",
+      "text": "None are listed for this beach, so look for flags or notices when you arrive.",
+      "source": null
+    }
+  ],
+  "week": {
+    "slot": "Half a day, or an hour after tea",
+    "text": "If you’re staying in Looe this will probably be your everyday beach. In August go early or late, and use the middle of the day for somewhere else.",
+    "pairWith": [
+      {
+        "kind": "town",
+        "slug": "polperro",
+        "why": "a fishing village a short drive away"
+      },
+      {
+        "kind": "beach",
+        "slug": "talland-sand",
+        "why": "a quieter cove between Looe and Polperro"
+      },
+      {
+        "kind": "town",
+        "slug": "seaton",
+        "why": "for its beach and the country park behind it"
+      }
+    ]
+  },
+  "tips": [
+    "Head for the east side at low tide if the children are bored of digging.",
+    "For a quieter hour, try the evening, once the day trippers have gone home."
+  ],
+  "sources": [
+    {
+      "label": "Visit Cornwall",
+      "url": "https://www.visitcornwall.com/things-to-do/beaches/east-looe-beach"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/59458726",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    }
+  ]
+}

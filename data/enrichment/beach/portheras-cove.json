@@ -1,0 +1,85 @@
+{
+  "slug": "portheras-cove",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Portheras is a remote sandy cove between Morvah and Pendeen, reached on foot, with a waterfall beside the path down. Seals often visit. It’s a wonderful place to look at and one to treat with real caution.",
+    "The cliffs are unstable, the currents are strong, and there have been reports of sharp metal in the sand from a wreck that was blown up here in the 1980s. There are no lifeguards and no phone signal. For experienced walkers it can be a memorable trip; it isn’t a beach for barefoot toddlers."
+  ],
+  "expect": [
+    {
+      "title": "The walk in",
+      "text": "The coast path passes above, and steep rocky steps lead down beside a waterfall.",
+      "source": 0
+    },
+    {
+      "title": "Seals and wildlife",
+      "text": "The area is protected as a Site of Special Scientific Interest. If there are seals about, keep your distance.",
+      "source": 0
+    },
+    {
+      "title": "Pendeen lighthouse",
+      "text": "It was built in 1891, and you can leave the car beside it and walk to the cove.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Metal in the sand",
+      "text": "Pieces of the wreck of the Alacrity may still be buried, mainly around the low-tide line. Keep your shoes on, even for a paddle.",
+      "source": 0
+    },
+    {
+      "label": "Cliffs",
+      "text": "There have been rockfalls. Don’t sit beneath or near the cliffs.",
+      "source": 0
+    },
+    {
+      "label": "Swimming",
+      "text": "There are strong undercurrents, rips and offshore winds, and no lifeguards. If you do go in, never go alone.",
+      "source": 0
+    },
+    {
+      "label": "Facilities",
+      "text": "No toilets, no bins and no phone or wifi signal. Take all your rubbish away.",
+      "source": 0
+    },
+    {
+      "label": "Parking",
+      "text": "There’s parking beside Pendeen lighthouse, and you walk from there.",
+      "source": 0
+    }
+  ],
+  "week": {
+    "slot": "Half a day, in good weather",
+    "text": "Give it a clear, dry day with adults and older children who’ll listen to instructions. If that isn’t your family this year, do Geevor and the lighthouse, and swim somewhere with lifeguards.",
+    "pairWith": [
+      {
+        "kind": "attraction",
+        "slug": "geevor-tin-mine-museum",
+        "why": "tin mining history a short drive away"
+      },
+      {
+        "kind": "attraction",
+        "slug": "men-an-tol",
+        "why": "ancient stones up on the moor"
+      },
+      {
+        "kind": "town",
+        "slug": "pendeen",
+        "why": "for food after the walk"
+      }
+    ]
+  },
+  "tips": [
+    "Tell someone where you’re going, since you can’t phone from the beach.",
+    "Wear shoes in the sea as well as on the sand.",
+    "Pick a spot in the open, well out from the cliff foot."
+  ],
+  "sources": [
+    {
+      "label": "Visit Cornwall",
+      "url": "https://www.visitcornwall.com/things-to-do/beaches/portheras-cove-beach"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "slug": "porthcurnick",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Porthcurnick is a sandy, south-east-facing cove just north of Portscatho on the Roseland. Families like it for its rock pools, which can easily take care of a whole morning.",
+    "The National Trust owns it. There’s a slipway, so it’s handy for launching paddleboards and small boats, and Portscatho is close enough to walk to for supplies."
+  ],
+  "expect": [
+    {
+      "title": "Rock pools",
+      "text": "They’re full of life, so give the children time to look properly.",
+      "source": 0
+    },
+    {
+      "title": "Getting on the water",
+      "text": "The slipway makes light work of carrying boards and kayaks to the sea.",
+      "source": 0
+    },
+    {
+      "title": "A short hop to the village",
+      "text": "Portscatho is mapped less than a kilometre away.",
+      "source": 1
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Parking",
+      "text": "The New Road car park is mapped about 250 metres from the beach.",
+      "source": 1
+    },
+    {
+      "label": "Food and toilets",
+      "text": "The Hidden Hut is one of several places to eat mapped nearby; check when it opens. Public toilets are mapped at the beach.",
+      "source": 1
+    },
+    {
+      "label": "Lifeguards",
+      "text": "None are listed for this beach.",
+      "source": null
+    },
+    {
+      "label": "Dogs",
+      "text": "It’s not on the Council’s list of beaches with restrictions, but look for signs.",
+      "source": 2
+    }
+  ],
+  "week": {
+    "slot": "Half a day",
+    "text": "A good choice for a Roseland base when you want something simple close by. Facing south-east, it should get its sun early, so make it a morning beach.",
+    "pairWith": [
+      {
+        "kind": "town",
+        "slug": "portscatho",
+        "why": "for food and a wander"
+      },
+      {
+        "kind": "beach",
+        "slug": "carne-and-pendower-beach",
+        "why": "a longer walk on the sand at low tide"
+      },
+      {
+        "kind": "town",
+        "slug": "st-mawes",
+        "why": "for a look round after the beach"
+      }
+    ]
+  },
+  "tips": [
+    "Bring a net and a clear-sided bucket for the pools.",
+    "Keep the slipway clear when you choose your spot."
+  ],
+  "sources": [
+    {
+      "label": "Visit Cornwall",
+      "url": "https://www.visitcornwall.com/things-to-do/beaches/porthcurnick-beach"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/164638846",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "slug": "truro",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Truro is Cornwall’s only city, and staying here is a decision to put convenience ahead of the sea. In return you get a cathedral, a theatre, a museum, six supermarkets, a main line station and shorter drives to both coasts than you’d have from the far west.",
+    "It sits in a bowl where two rivers meet, with Georgian and Victorian houses up Lemon Street from its days as a wealthy tin town. Think of it as a hub for a week of day trips, with shops and indoor things to fall back on."
+  ],
+  "suits": [
+    "people who want to see a lot of Cornwall from one place",
+    "anyone arriving by train",
+    "shoppers and theatre-goers",
+    "families who like a different beach each day"
+  ],
+  "thinkTwice": [
+    "There isn’t a beach within 5 km: Perranporth, for example, is about 20 minutes’ drive.",
+    "There are more than twice as many jobs as local workers, and commuter traffic is a known problem, so avoid setting off at rush hour.",
+    "It’s a county town going about its business, so it won’t give you the harbour-and-cottages holiday."
+  ],
+  "onFoot": {
+    "text": "The cathedral and the Plaza cinema are both within 200 metres or so of the centre, with the museum about as close and Victoria Gardens half a kilometre off. More than twenty places to eat are mapped within a 15-minute walk.",
+    "source": 1
+  },
+  "parking": {
+    "text": "Moorfield, Lemon Quay multi-storey and Old Bridge Street (short stay) are all pay car parks within about 220 metres of the centre. Edward Street is the closest named long-stay. There’s also a park and ride.",
+    "source": 1
+  },
+  "gettingAround": {
+    "text": "The station is on the main line between Penzance and Plymouth, with a branch to Falmouth. Driving, Falmouth is about 22 minutes, Newquay 29, the Eden Project 37, and Padstow, St Ives and Penzance each a little over 40.",
+    "source": 1
+  },
+  "week": {
+    "slot": "A see-it-all week",
+    "text": "Plan one long trip, two or three beach days on different coasts and one day by boat or train. Keep the cathedral and museum for whichever morning turns out wet.",
+    "pairWith": [
+      {
+        "kind": "attraction",
+        "slug": "truro-cathedral",
+        "why": "right in the centre and easy to fit around anything else"
+      },
+      {
+        "kind": "attraction",
+        "slug": "national-trust-trelissick-garden",
+        "why": "gardens down the river from the city"
+      },
+      {
+        "kind": "town",
+        "slug": "perranporth",
+        "why": "a north-coast beach day"
+      }
+    ]
+  },
+  "tips": [
+    "Take the train to Falmouth instead of driving, or see if the tide allows the boat one way.",
+    "If you’re staying in the middle, ask about parking before you book.",
+    "Use the park and ride if you’re only coming in for the day."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – Truro",
+      "url": "https://en.wikipedia.org/wiki/Truro",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/relation/5821558",
+      "licence": "ODbL"
+    }
+  ]
+}

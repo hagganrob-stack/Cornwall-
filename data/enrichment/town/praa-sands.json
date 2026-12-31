@@ -1,0 +1,68 @@
+{
+  "slug": "praa-sands",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Everything here points at the beach: a long, wide, south-facing stretch of pale sand with shallow water, seasonal lifeguards and bigger waves than you might expect in Mount’s Bay. The village behind it exists largely for holidays.",
+    "That makes it an easy week with children or surfboards. You’re also about halfway between Helston and Penzance, just off the A394, which is handier for days out than being right at the tip of the county."
+  ],
+  "suits": [
+    "families who want one big sandy beach as the whole plan",
+    "surfers and bodyboarders",
+    "campers and caravanners, with several sites mapped"
+  ],
+  "thinkTwice": [
+    "It’s a holiday settlement, not an old fishing village, so choose Porthleven if you want a harbour outside the door.",
+    "Only two places to eat are mapped within a 15-minute walk.",
+    "There’s no supermarket nearer than Porthleven or Helston, both around 11 or 12 minutes’ drive, and no station nearby."
+  ],
+  "onFoot": {
+    "text": "The beach is about 400 metres away and a Londis is in the village centre. Stonesreef and the Welloe are the two mapped places to eat. A petrol station is about a kilometre off.",
+    "source": 1
+  },
+  "parking": {
+    "text": "Praa Sands Long Term Car Park is about 300 metres from the centre and Maggies Patch, which charges, about 450. Several other parking areas are mapped nearby.",
+    "source": 1
+  },
+  "gettingAround": {
+    "text": "Perranuthnoe is about 8 minutes’ drive, Porthleven and Marazion 11, Helston 12 and Penzance 15. Falmouth is about 34 minutes and St Ives 28.",
+    "source": 1
+  },
+  "week": {
+    "slot": "A beach-first week",
+    "text": "Leave most days empty and let the weather decide. When you need a break from sand, Godolphin and Porthleven are both under a quarter of an hour away.",
+    "pairWith": [
+      {
+        "kind": "beach",
+        "slug": "rinsey",
+        "why": "a smaller sandy cove just along the coast"
+      },
+      {
+        "kind": "attraction",
+        "slug": "national-trust-godolphin",
+        "why": "an estate and gardens for a cooler day"
+      },
+      {
+        "kind": "town",
+        "slug": "porthleven",
+        "why": "a harbour town for dinner out"
+      }
+    ]
+  },
+  "tips": [
+    "Look for the wartime pillbox near the south-eastern end of the beach, which has slid down from the cliff above.",
+    "Dogs are restricted here in July and August; Rinsey and Kenneggy have no Council restriction."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – Praa Sands",
+      "url": "https://en.wikipedia.org/wiki/Praa_Sands",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/29164648",
+      "licence": "ODbL"
+    }
+  ]
+}

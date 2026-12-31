@@ -56,6 +56,8 @@
   .hairline { @apply border-atlantic-950/10; }
   .link-arrow { @apply inline-flex items-center gap-1.5 text-sm font-semibold text-atlantic-950 no-underline; }
   .link-arrow:hover { @apply text-seaglass-600; }
+  .btn-primary { @apply inline-flex h-12 items-center rounded-full bg-white px-6 font-semibold text-atlantic-950 no-underline; }
+  .btn-primary:hover { @apply bg-seaglass-300 text-atlantic-950; }
   .btn-ghost { @apply inline-flex h-12 items-center rounded-full bg-atlantic-950/50 px-6 font-semibold text-white no-underline; }
   .btn-ghost:hover { @apply bg-atlantic-950/85 text-white; }
   .hero-tags .chip { @apply border-white/45 bg-atlantic-950/35 text-[14px] text-white; }
@@ -131,3 +133,5 @@ dialog::backdrop { background: rgb(11 29 46 / .6); }
   .print-plain { background: #fff !important; color: #000 !important; }
   .print-plain * { color: #000 !important; -webkit-text-fill-color: #000; }
 }
+
+.walk-end span { display: block; width: 64px; border-radius: 99px; background: #0b1d2e; color: #fff; font: 600 13px/26px var(--font-inter), sans-serif; text-align: center; }

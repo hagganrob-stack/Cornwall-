@@ -7,7 +7,8 @@ import SearchDialog from './SearchDialog';
 import WeekToast from './WeekToast';
 import { useWeek } from '../lib/week';
 
-const NAV = [['Beaches', '/beaches/'], ['Things to do', '/things-to-do/'], ['Food & drink', '/food-and-drink/'], ['Towns', '/towns/']];
+const NAV = [['Beaches', '/beaches/'], ['Things to do', '/things-to-do/'], ['Food & drink', '/food-and-drink/'], ['Towns', '/towns/'], ['Guides', '/guides/']];
+const GUIDES = /^\/(weeks|walks|months|events|where-to-stay|raining|compare)\//;
 const TABS = [['Beaches', '/beaches/', 'beach'], ['Days out', '/things-to-do/', 'things'], ['Eat', '/food-and-drink/', 'food'], ['Towns', '/towns/', 'towns']];
 
 function Count({ n }) {
@@ -35,7 +36,7 @@ export default function SiteHeader({ logo }) {
     return () => window.removeEventListener('keydown', f);
   }, []);
   useEffect(() => setSearch(false), [path]);
-  const on = (h) => (path?.startsWith(h) ? 'page' : undefined);
+  const on = (h) => (path?.startsWith(h) || (h === '/guides/' && GUIDES.test(path || '')) ? 'page' : undefined);
 
   return (
     <>

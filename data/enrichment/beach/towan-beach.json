@@ -1,0 +1,92 @@
+{
+  "slug": "towan-beach",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Towan is Newquay’s town-centre beach, tucked beside the harbour and overlooked by a house on a rock. That tall outcrop is called the Island, and it’s joined to the mainland by its own suspension footbridge.",
+    "The harbour gives shelter, so the waves are smaller here than on Newquay’s other beaches, which makes it the one for paddlers and little ones. You’re in the middle of a lively town, though, so expect noise and company."
+  ],
+  "expect": [
+    {
+      "title": "The Island",
+      "text": "The house was built in 1901 for Alexander Lodge, inventor of the spark plug, and Sir Arthur Conan Doyle is believed to have stayed. It’s now a holiday let, so admire it from below.",
+      "source": 0
+    },
+    {
+      "title": "Gentler waves",
+      "text": "Good for younger children and nervous swimmers, thanks to the harbour.",
+      "source": 0
+    },
+    {
+      "title": "Low-tide wandering",
+      "text": "When the tide is out you can walk along the sand to Great Western and Tolcarne.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Getting down",
+      "text": "The beach is at the bottom of a steep hill. It’s fine on the way there and slower on the way back.",
+      "source": 0
+    },
+    {
+      "label": "Lifeguards",
+      "text": "RNLI lifeguards patrol in season.",
+      "source": 3
+    },
+    {
+      "label": "Parking and facilities",
+      "text": "The harbour car park is mapped next to the beach. Toilets are at the beach and there are lots of cafés nearby.",
+      "source": 1
+    },
+    {
+      "label": "Dogs",
+      "text": "It isn’t on the Council’s list of beaches with restrictions, but check for signs.",
+      "source": 2
+    }
+  ],
+  "week": {
+    "slot": "A few hours in town",
+    "text": "It’s the easy answer when half the family wants a beach and the rest want the shops. If the clouds roll in, the aquarium is right there.",
+    "pairWith": [
+      {
+        "kind": "attraction",
+        "slug": "blue-reef-aquarium-newquay",
+        "why": "beside the beach, for wet spells"
+      },
+      {
+        "kind": "beach",
+        "slug": "fistral-beach",
+        "why": "for bigger surf"
+      },
+      {
+        "kind": "attraction",
+        "slug": "trenance-gardens",
+        "why": "for a quieter hour"
+      }
+    ]
+  },
+  "tips": [
+    "If you walk to the next beach at low tide, check the time so you aren’t stranded by the returning sea.",
+    "With a pushchair, plan your route back up the hill before you go down."
+  ],
+  "sources": [
+    {
+      "label": "Visit Cornwall",
+      "url": "https://www.visitcornwall.com/things-to-do/beaches/towan-beach-newquay"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/relation/1015399",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    },
+    {
+      "label": "RNLI",
+      "url": "https://rnli.org/find-my-nearest/lifeguarded-beaches/Newquay-Towan-Beach"
+    }
+  ]
+}

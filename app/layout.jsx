@@ -26,6 +26,10 @@ const NAV = [
   ['Things to do', '/things-to-do/'],
   ['Food & drink', '/food-and-drink/'],
   ['Towns', '/towns/'],
+  ['Guides and tools', '/guides/'],
+  ['Where to stay', '/where-to-stay/'],
+  ['Walks', '/walks/'],
+  ['When to go', '/months/'],
 ];
 
 export default function RootLayout({ children }) {
@@ -79,7 +83,7 @@ export default function RootLayout({ children }) {
             </div>
             <p className="mt-20 border-t border-white/15 pt-6 text-[13px] leading-relaxed text-white/70">
               Map and facility data ©{' '}
-              <a className="text-inherit decoration-white/30 hover:text-white" href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> (ODbL). Dog rules: Cornwall Council. Lifeguard units: RNLI open data. Coastline: Office for National Statistics, licensed under the Open Government Licence v3.0; contains OS data © Crown copyright and database right 2023. Photos credited individually. Always check signs and the RNLI page on the day.
+              <a className="text-inherit decoration-white/30 hover:text-white" href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> (ODbL). Dog rules: Cornwall Council. Lifeguard units: RNLI open data. Tides: predicted from TICON-4 (CC BY 4.0). Walk heights: OS Terrain 50. Climate averages: Met Office. Coastline: Office for National Statistics, licensed under the Open Government Licence v3.0; contains OS data © Crown copyright and database right 2023. Photos credited individually. Always check signs and the RNLI page on the day.
             </p>
           </div>
         </footer>

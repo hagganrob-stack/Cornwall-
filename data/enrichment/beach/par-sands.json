@@ -1,0 +1,88 @@
+{
+  "slug": "par-sands",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Par Sands is a wide beach with low dunes behind it, close to the village of Par and a short drive from the Eden Project. At about a kilometre long it gives everyone room to run about, throw a ball or fly a kite.",
+    "It’s more about space than scenery, which is just what some families want. The south-westerly wind can whip across it, which is good news for kitesurfers and less good for your sandwiches."
+  ],
+  "expect": [
+    {
+      "title": "Wind sports",
+      "text": "South-westerlies bring out kitesurfers and windsurfers, who are fun to watch from the dunes.",
+      "source": 0
+    },
+    {
+      "title": "Room for everyone",
+      "text": "The sand is broad and backed by low dunes, with space for games even when others have the same idea.",
+      "source": 0
+    },
+    {
+      "title": "Dog walkers",
+      "text": "People bring their dogs here in every season.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Parking",
+      "text": "A car park is mapped close to the beach, so you don’t have far to carry the kit.",
+      "source": 1
+    },
+    {
+      "label": "Facilities",
+      "text": "Public toilets are mapped about 200 metres away, and there’s a café or kiosk near the sand.",
+      "source": 1
+    },
+    {
+      "label": "Lifeguards",
+      "text": "None are listed for Par Sands, so stay close to children in the water.",
+      "source": null
+    },
+    {
+      "label": "Dogs",
+      "text": "The beach isn’t on the Council’s list of those with a seasonal ban.",
+      "source": 2
+    }
+  ],
+  "week": {
+    "slot": "A couple of hours either side of something else",
+    "text": "It’s well placed for burning off energy after the Eden Project. On a windless summer day it’s a good picnic spot; on a windy one, bring the kite.",
+    "pairWith": [
+      {
+        "kind": "attraction",
+        "slug": "eden-project",
+        "why": "the obvious other half of the day"
+      },
+      {
+        "kind": "town",
+        "slug": "fowey",
+        "why": "for a harbour town and supper"
+      },
+      {
+        "kind": "attraction",
+        "slug": "kidzworld-adventure-play",
+        "why": "if it rains"
+      }
+    ]
+  },
+  "tips": [
+    "Give kitesurfers plenty of room, both on the sand and in the sea.",
+    "Tuck in by the dunes if the wind gets up."
+  ],
+  "sources": [
+    {
+      "label": "Visit Cornwall",
+      "url": "https://www.visitcornwall.com/things-to-do/beaches/par-sands-beach"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/917173856",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    }
+  ]
+}

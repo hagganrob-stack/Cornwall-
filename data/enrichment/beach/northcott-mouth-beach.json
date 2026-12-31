@@ -1,0 +1,92 @@
+{
+  "slug": "northcott-mouth-beach",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Just up the coast from Bude, Northcott Mouth is a rocky cove that turns sandy as the tide goes out. A small stream runs across the beach, there are pools to search, and now and then the remains of a shipwreck show at low water.",
+    "It’s a National Trust place without town comforts: there are no toilets, and at high tide you’ll be looking at rocks. Come at low tide and it’s a lovely spot for children who like damming, splashing and exploring."
+  ],
+  "expect": [
+    {
+      "title": "The stream",
+      "text": "Water runs across the beach, which can keep children busy for longer than the sea does.",
+      "source": 0
+    },
+    {
+      "title": "The wreck of the SS Belem",
+      "text": "She was wrecked in November 1917 and parts can be seen at low tide. Her propeller shaft was reused to support Barrel Rock at the end of Bude’s breakwater.",
+      "source": 0
+    },
+    {
+      "title": "Surf over the reefs",
+      "text": "Rocky reefs offshore shape the waves, and surfers come for them.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Toilets",
+      "text": "There aren’t any, so stop in Bude first.",
+      "source": 0
+    },
+    {
+      "label": "Parking",
+      "text": "The National Trust car park close to the beach is a small one, so have a plan B in high summer.",
+      "source": 0
+    },
+    {
+      "label": "Lifeguards",
+      "text": "RNLI cover is seasonal.",
+      "source": 2
+    },
+    {
+      "label": "Dogs",
+      "text": "The beach isn’t on the Council’s list of those with restrictions.",
+      "source": 1
+    },
+    {
+      "label": "Refreshments",
+      "text": "A tea caravan has set up near the beach in summer. Don’t count on it at other times.",
+      "source": 0
+    }
+  ],
+  "week": {
+    "slot": "A low-tide half-day",
+    "text": "A good step up from Bude’s town beaches when the family wants somewhere wilder but not too remote. Sandy Mouth is close enough to compare on the same day.",
+    "pairWith": [
+      {
+        "kind": "town",
+        "slug": "bude",
+        "why": "for lunch and toilets"
+      },
+      {
+        "kind": "beach",
+        "slug": "maer-high-cliff-beach",
+        "why": "a cove on the Bude side"
+      },
+      {
+        "kind": "attraction",
+        "slug": "the-castle-bude",
+        "why": "for a look round in town"
+      }
+    ]
+  },
+  "tips": [
+    "Low tide is the only time to look for the wreck. Look, but don’t let anyone climb on it.",
+    "If you wander along the sand to the next beach, keep checking how fast the tide is coming in."
+  ],
+  "sources": [
+    {
+      "label": "Visit Cornwall",
+      "url": "https://www.visitcornwall.com/things-to-do/beaches/northcott-mouth-beach"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    },
+    {
+      "label": "RNLI",
+      "url": "https://rnli.org/find-my-nearest/lifeguarded-beaches/northcott-beach"
+    }
+  ]
+}

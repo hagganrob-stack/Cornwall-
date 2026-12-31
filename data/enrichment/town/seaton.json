@@ -1,0 +1,72 @@
+{
+  "slug": "seaton",
+  "written": "2026-12-31",
+  "overview": [
+    "Seaton is small and simple: a shingle beach where a little river meets the sea, a shop, a couple of pubs and a country park running up the wooded valley behind. In season there are RNLI lifeguards on the beach.",
+    "You’d stay for an uncomplicated week, with the beach one way and the nature trail the other. Looe is about 15 minutes away for a sandy beach, shops and the train. The village runs along the shore towards Downderry, a mile to the east."
+  ],
+  "suits": [
+    "families who like a beach and a woodland walk side by side",
+    "dog owners, as the Council lists no seasonal dog restriction on the beach",
+    "people who don’t need much laid on"
+  ],
+  "thinkTwice": [
+    "The beach is mostly shingle, so bring something to sit on and head to Looe or Millendreath for sandcastles.",
+    "Two places to eat are mapped within a 15-minute walk, the Smugglers Inn and the Beach House, so choice is limited.",
+    "The nearest supermarket and pharmacy are in Looe, about 15 minutes’ drive."
+  ],
+  "onFoot": {
+    "text": "The beach is about 300 yards from the centre, and Seaton Stores is a similar distance. Seaton Valley Countryside Park starts immediately north of the village, with a nature trail you can follow for nearly two miles towards Hessenford.",
+    "source": 0
+  },
+  "parking": {
+    "text": "Four parking areas are mapped in Seaton, the closest about 70 yards from the centre. None is named in the map data, so check the signs before you leave the car.",
+    "source": 1
+  },
+  "gettingAround": {
+    "text": "Looe has the closest station and is about 15 minutes’ drive. Liskeard, on the main line, is about 17 minutes. The Eden Project is about 43 minutes and Truro just over an hour.",
+    "source": 1
+  },
+  "week": {
+    "slot": "A beach-and-valley week",
+    "text": "On breezy days swap the beach for the country park, which is home to otters, kingfishers and dormice, though you’d be lucky to see them. Port Eliot and Adrenalin Quarry are both about 13 minutes’ drive and suit very different moods.",
+    "pairWith": [
+      {
+        "kind": "beach",
+        "slug": "downderry-beach",
+        "why": "the next beach along the same stretch of shore"
+      },
+      {
+        "kind": "town",
+        "slug": "looe",
+        "why": "the nearest supermarket, station and sandy beach"
+      },
+      {
+        "kind": "attraction",
+        "slug": "port-eliot-house-and-gardens",
+        "why": "a historic house within a short drive"
+      }
+    ]
+  },
+  "tips": [
+    "Bring beach shoes for the shingle.",
+    "Swim when the lifeguards are on duty, and check the RNLI’s dates before you travel."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – Seaton",
+      "url": "https://en.wikipedia.org/wiki/Seaton,_Cornwall",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/1624608735",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Cornwall Council – Seaton Valley Countryside Park",
+      "url": "https://www.cornwall.gov.uk/parks-leisure-and-culture/parks-and-open-spaces/country-parks/seaton-valley-countryside-park/"
+    }
+  ],
+  "reviewedByRob": false
+}

@@ -1,0 +1,89 @@
+{
+  "slug": "bessys-cove",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Bessy’s Cove is the main cove of the little cluster known as Prussia Cove, and it comes with a smuggling story attached. It’s thought to be named after Bessie Burrow, who is said to have kept an alehouse on the cliff above, and this stretch of coast was the base of the Carter family, well-known smugglers of the 1700s.",
+    "Come for rocks, calm water and a bit of history rather than a day of sandcastles. It’s only about 60 metres across and more rugged than sandy, so it suits confident swimmers, snorkellers and anyone happy with a book on a flat rock."
+  ],
+  "expect": [
+    {
+      "title": "Swimming around high tide",
+      "text": "On calm days people swim and snorkel here when the tide is well in. Stay in the main channel, as there are rocks further out.",
+      "source": 0
+    },
+    {
+      "title": "The King of Prussia",
+      "text": "John Carter, who led the family, was nicknamed the ‘King of Prussia’ as a boy, and that’s how Prussia Cove got its name. Nobody agrees on why he was called it.",
+      "source": 0
+    },
+    {
+      "title": "Coastguard terraces",
+      "text": "After Carter’s day the coastguard put up terraces overlooking the cove in 1826, to stop the smuggling starting again.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Parking",
+      "text": "One small car park serves all the Prussia Cove beaches, about five minutes’ walk up the road. Spaces run out in summer, so come early.",
+      "source": 0
+    },
+    {
+      "label": "Safety",
+      "text": "No lifeguards. There is some rescue equipment at the cove, but nobody is watching the water.",
+      "source": 0
+    },
+    {
+      "label": "Facilities",
+      "text": "No toilets or café are mapped at the cove, so sort both out before you arrive.",
+      "source": 1
+    },
+    {
+      "label": "Dogs",
+      "text": "Bessy’s isn’t on Cornwall Council’s list of beaches with dog restrictions, but look for signs when you get there.",
+      "source": 2
+    }
+  ],
+  "week": {
+    "slot": "A couple of hours",
+    "text": "Save it for a still, warm day and time it for the top of the tide if you want to swim. If the sea is rough, treat it as a stop on a coast walk and do your bathing somewhere with lifeguards.",
+    "pairWith": [
+      {
+        "kind": "beach",
+        "slug": "perranuthnoe-beach",
+        "why": "a sandier beach with seasonal lifeguards"
+      },
+      {
+        "kind": "beach",
+        "slug": "praa-sands",
+        "why": "for the day the children want a proper stretch of sand"
+      },
+      {
+        "kind": "attraction",
+        "slug": "st-michaels-mount",
+        "why": "an easy second half to the day"
+      }
+    ]
+  },
+  "tips": [
+    "Bring shoes that grip: you’ll be clambering over rocks to find a spot.",
+    "Have a second beach in mind in case the car park is full.",
+    "Look at the water from above before you get in, so you know where the rocks are."
+  ],
+  "sources": [
+    {
+      "label": "Visit Cornwall",
+      "url": "https://www.visitcornwall.com/things-to-do/beaches/prussia-cove"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/relation/14000585",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    }
+  ]
+}

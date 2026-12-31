@@ -17,13 +17,13 @@ const shingles = (s) => {
   for (let i = 0; i + N <= w.length; i++) out.add(w.slice(i, i + N).join(' '));
   return out;
 };
-const ourText = (e) => [...(e.overview || []), ...(e.expect || []).flatMap((x) => [x.title, x.text]), ...(e.goodToKnow || []).flatMap((x) => [x.label, x.text]), e.week?.slot || '', e.week?.text || '', ...(e.week?.pairWith || []).map((p) => p.why), ...(e.tips || [])].join('\n');
+const ourText = (e) => [...(e.overview || []), ...(e.expect || []).flatMap((x) => [x.title, x.text]), ...(e.goodToKnow || []).flatMap((x) => [x.label, x.text]), e.week?.slot || '', e.week?.text || '', ...(e.week?.pairWith || []).map((p) => p.why), ...(e.tips || []), ...(e.suits || []), ...(e.thinkTwice || []), ...['onFoot', 'parking', 'gettingAround'].map((k) => e[k]?.text || '')].join('\n');
 const FIRST_PERSON = /\b(we|we're|we've|our|us|i|i'm|my)\b/i;
 const SUPERLATIVE = /\b(best|stunning|breathtaking|must-see|must see|hidden gem|unmissable|world-class|iconic|perfect|amazing|incredible|spectacular)\b/i;
 
 let failed = 0;
 let checked = 0;
-for (const kind of ['attraction', 'beach']) {
+for (const kind of ['attraction', 'beach', 'town']) {
   const dir = `data/enrichment/${kind}`;
   const files = await fs.readdir(dir).catch(() => []);
   for (const f of files.filter((x) => x.endsWith('.json'))) {
@@ -42,7 +42,7 @@ for (const kind of ['attraction', 'beach']) {
       const m = line.match(SUPERLATIVE);
       if (m) problems.push(`superlative "${m[0]}": "${line.slice(0, 80)}"`);
     }
-    const bad = (e.goodToKnow || []).concat(e.expect || []).filter((x) => x.source != null && !e.sources?.[x.source]);
+    const bad = (e.goodToKnow || []).concat(e.expect || [], ['onFoot', 'parking', 'gettingAround'].map((k) => e[k]).filter(Boolean)).filter((x) => x.source != null && !e.sources?.[x.source]);
     if (bad.length) problems.push(`${bad.length} items point at a missing source`);
     checked++;
     if (problems.length) {

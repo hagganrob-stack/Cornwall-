@@ -1,0 +1,88 @@
+{
+  "slug": "porth-joke",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Locals call it Polly Joke. It’s a sandy cove squeezed between the headlands south-west of Newquay, and because every car park is a walk away it feels far more remote than it is.",
+    "The National Trust looks after it, and there’s nothing here apart from sand, rock and sea. That’s the whole appeal, but it does mean carrying in everything you want, including lunch."
+  ],
+  "expect": [
+    {
+      "title": "Sand and rocky corners",
+      "text": "A north-west-facing cove with craggy sides and lots of small inlets to investigate.",
+      "source": 0
+    },
+    {
+      "title": "The headland walks",
+      "text": "The coast path links it with its neighbours, Crantock and Holywell.",
+      "source": 0
+    },
+    {
+      "title": "The name",
+      "text": "It’s thought to come from a Cornish name, Pol Lejouack, meaning Jackdaw Cove.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Getting there",
+      "text": "You walk in. The Polly Joke car park is mapped about 350 metres from the beach in a straight line.",
+      "source": 1
+    },
+    {
+      "label": "Facilities",
+      "text": "No toilets or café are mapped at the beach.",
+      "source": 1
+    },
+    {
+      "label": "Lifeguards",
+      "text": "None are listed, so choose Crantock or Holywell if you want an easier beach for swimmers, and check for patrols there.",
+      "source": null
+    },
+    {
+      "label": "Dogs",
+      "text": "It isn’t on the Council’s restricted list, which makes it useful for summer dog walks.",
+      "source": 2
+    }
+  ],
+  "week": {
+    "slot": "Half a day with a picnic",
+    "text": "Good for the middle of a Newquay week, when you’ve had enough of crowds and car parks. It also works as the lunch stop on a coast walk between Holywell and Crantock.",
+    "pairWith": [
+      {
+        "kind": "beach",
+        "slug": "holywell-beach",
+        "why": "a big beach to the south"
+      },
+      {
+        "kind": "beach",
+        "slug": "crantock-beach",
+        "why": "a big beach to the north"
+      },
+      {
+        "kind": "town",
+        "slug": "crantock",
+        "why": "for a drink after the walk"
+      }
+    ]
+  },
+  "tips": [
+    "Go to the toilet before you leave the car behind.",
+    "Pack light enough to carry it all in one trip."
+  ],
+  "sources": [
+    {
+      "label": "Visit Cornwall",
+      "url": "https://www.visitcornwall.com/things-to-do/beaches/porth-joke-beach"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/relation/1021928",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    }
+  ]
+}

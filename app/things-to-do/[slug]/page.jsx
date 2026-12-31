@@ -1,3 +1,4 @@
+import { away } from '../../../lib/driveServer';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { attractions, attractionBySlug, townBySlug, regionBySlug, heroImage, imgSrc, has } from '../../../lib/data';
@@ -66,17 +67,17 @@ export default async function AttractionPage({ params }) {
   return (
     <article>
       <JsonLd data={attractionLd(a, `/things-to-do/${a.slug}/`)} />
-      <Hero crumbs={[['Home', '/'], ['Things to do', '/things-to-do/'], [town.name, `/towns/${town.slug}/`], [name]]} lastChecked={a.lastChecked} image={hero} title={name} kicker={`${a.category} · ${a.townDistanceKm < 1 ? 'in' : `${a.townDistanceKm} km from`} ${town.name}`} lat={a.lat} lng={a.lng} actions={<><SaveButton wide k="t" s={a.slug} name={name} />{a.website ? <a href={a.website} rel="nofollow noopener" target="_blank" className="btn-ghost">Official website</a> : null}</>}>
+      <Hero crumbs={[['Home', '/'], ['Things to do', '/things-to-do/'], [town.name, `/towns/${town.slug}/`], [name]]} lastChecked={a.lastChecked} image={hero} title={name} kicker={`${a.category} · ${a.townDistanceKm < 1 ? `in ${town.name}` : `${away(`w/${town.slug}`, `t/${a.slug}`, a.townDistanceKm).replace(' away', '')} from ${town.name}`}`} lat={a.lat} lng={a.lng} actions={<><SaveButton wide k="t" s={a.slug} name={name} />{a.website ? <a href={a.website} rel="nofollow noopener" target="_blank" className="btn-ghost">Official website</a> : null}</>}>
         <AttractionBadges a={a} />
       </Hero>
 
-      <Container className="mt-8 grid gap-12 lg:grid-cols-[minmax(0,1fr)_340px]">
+      <Container className="mt-8 grid grid-cols-1 gap-12 lg:grid-cols-[minmax(0,1fr)_340px]">
         <div>
           <WeVisited place={a} />
           {e ? <EnrichedOverview e={e} /> : <p className="max-w-[60ch] font-[family-name:var(--font-display)] text-[1.6rem] leading-[1.45] text-atlantic-950">{a.customDescription || a.description}</p>}
           <EnrichedNote e={e} />
           <EnrichedExpect e={e} title="What you’ll find" />
-          <EnrichedWeek e={e} nearby={pairLookup(a, e)} />
+          <EnrichedWeek e={e} nearby={pairLookup(a, e, `t/${a.slug}`)} />
           <EnrichedGoodToKnow e={e} />
           <EnrichedTips e={e} />
 
@@ -116,9 +117,9 @@ export default async function AttractionPage({ params }) {
 
         <aside className="space-y-6 lg:sticky lg:top-24 lg:self-start">
           <OsmMap lat={a.lat} lng={a.lng} label={name} />
-          <Nearby title="Beaches nearby" items={a.nearbyBeaches?.slice(0, 5)} base="/beaches/" />
-          <Nearby title="More things to do nearby" items={a.nearbyAttractions?.slice(0, 5)} base="/things-to-do/" />
-          <Nearby title="Towns and villages nearby" items={a.nearbyTowns} base="/towns/" />
+          <Nearby title="Beaches nearby" items={a.nearbyBeaches?.slice(0, 5)} from={`t/${a.slug}`} base="/beaches/" />
+          <Nearby title="More things to do nearby" items={a.nearbyAttractions?.slice(0, 5)} from={`t/${a.slug}`} base="/things-to-do/" />
+          <Nearby title="Towns and villages nearby" items={a.nearbyTowns} from={`t/${a.slug}`} base="/towns/" />
           {inRoundups.length ? (
             <div className="flex flex-wrap gap-2">
               {inRoundups.map((r) => (

@@ -1,0 +1,68 @@
+{
+  "slug": "crantock",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Crantock is only a couple of miles from Newquay, but the River Gannel keeps the two apart. You get a village shop, the Old Albion Inn, a church with Norman origins and a wide sandy beach backed by dunes.",
+    "It’s a good compromise if half the family wants surf and the other half wants peace. Newquay’s zoo and shops are about 10 minutes away by road."
+  ],
+  "suits": [
+    "families who want a big beach and a small village",
+    "walkers, with the coast path to Porth Joke and Holywell",
+    "visitors who’d like Newquay near but not next door"
+  ],
+  "thinkTwice": [
+    "The Old Albion is the only place to eat mapped within a 15-minute walk.",
+    "The river has shifted across the beach since 2014 and has been eating into the dunes, and part of the beach was closed after a dune collapse in 2023. Obey any signs and keep children off the dune edges.",
+    "No supermarket is mapped in the village. Newquay’s look close on a map but are across the river, so allow about 10 minutes to drive round."
+  ],
+  "onFoot": {
+    "text": "Crantock Beach is about 1.1 km from the village and has RNLI lifeguards in season. Crantock Village Stores and the Old Albion Inn are both close to the centre, and two playgrounds are mapped within a kilometre.",
+    "source": 1
+  },
+  "parking": {
+    "text": "Crantock Beach Car Park is about 600 m from the village. There is another car park out at West Pentire.",
+    "source": 0
+  },
+  "gettingAround": {
+    "text": "Newquay is about 10 minutes’ drive, Holywell 7 and Perranporth 16; Truro is about 26 and the Eden Project 40. In season a small ferry runs between Crantock Beach and Fern Pit on the Newquay side.",
+    "source": 0
+  },
+  "week": {
+    "slot": "A beach-and-headland week",
+    "text": "Give the first good day to Crantock Beach and the second to the walk round West Pentire to Porth Joke. Newquay is there for the wet day.",
+    "pairWith": [
+      {
+        "kind": "beach",
+        "slug": "porth-joke",
+        "why": "a cove surrounded by National Trust land"
+      },
+      {
+        "kind": "beach",
+        "slug": "holywell-beach",
+        "why": "the next big beach along the coast path"
+      },
+      {
+        "kind": "attraction",
+        "slug": "newquay-zoo",
+        "why": "for a day when the beach won’t do"
+      }
+    ]
+  },
+  "tips": [
+    "Ask locally where the river channel is running before you let children paddle.",
+    "At low tide, look on the left side of the beach for the face and verse carved into the rock."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – Crantock",
+      "url": "https://en.wikipedia.org/wiki/Crantock",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/relation/5891964",
+      "licence": "ODbL"
+    }
+  ]
+}

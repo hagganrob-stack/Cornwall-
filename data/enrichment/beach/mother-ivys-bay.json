@@ -1,0 +1,88 @@
+{
+  "slug": "mother-ivys-bay",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Mother Ivey’s Bay sits between Trevose Head and Harlyn, a privately owned sandy beach that you’re free to reach from the coast path. The water is generally calm, so it’s a good one for swimmers and paddleboarders.",
+    "You can’t park at the beach, which helps to keep it peaceful. The walk in is around twenty minutes from Trevose Head, so bring what you need, and bring the children the tale of the witch it’s named after."
+  ],
+  "expect": [
+    {
+      "title": "Gentle water, mostly",
+      "text": "It suits swimming and paddleboarding on a calm day. When the wind is up there’s enough swell for beginner surfers.",
+      "source": 0
+    },
+    {
+      "title": "Mother Ivey’s curse",
+      "text": "The story goes that a 16th-century witch cursed a family of fish processors who wouldn’t share leftover pilchards with the hungry, and warned of death if their field was ever dug.",
+      "source": 0
+    },
+    {
+      "title": "The lifeboat station",
+      "text": "Padstow’s lifeboat is based here, at the bay’s northern end. The station has welcomed visitors on weekdays, so check with the RNLI before you go.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Parking",
+      "text": "There’s none for visitors at the bay. Your choices are Trevose Head, where the National Trust has a car park, or Harlyn Bay, about a mile’s walk away.",
+      "source": 0
+    },
+    {
+      "label": "Toilets",
+      "text": "Public toilets are mapped about 200 metres from the beach.",
+      "source": 1
+    },
+    {
+      "label": "Lifeguards",
+      "text": "None are listed for this bay. Look at Harlyn if you want patrolled water in season.",
+      "source": null
+    },
+    {
+      "label": "Dogs",
+      "text": "The beach isn’t on the Council’s restricted list, but it’s private and can set its own rules, so read the signs about leads.",
+      "source": 2
+    }
+  ],
+  "week": {
+    "slot": "Half a day",
+    "text": "Choose it for a still, sunny day when you’re happy to carry a picnic. Combine it with the walk around Trevose Head and you won’t mind being so far from the car.",
+    "pairWith": [
+      {
+        "kind": "beach",
+        "slug": "harlyn-bay",
+        "why": "a bigger beach along the coast path"
+      },
+      {
+        "kind": "attraction",
+        "slug": "trevose-head-lighthouse",
+        "why": "on the headland above"
+      },
+      {
+        "kind": "beach",
+        "slug": "boobys-bay",
+        "why": "on the western side of the head"
+      }
+    ]
+  },
+  "tips": [
+    "Take food and drink with you, as no café is mapped at the beach.",
+    "It faces north, so pack a jumper for the late afternoon."
+  ],
+  "sources": [
+    {
+      "label": "Visit Cornwall",
+      "url": "https://www.visitcornwall.com/things-to-do/beaches/mother-ivey-s-bay"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/66380618",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    }
+  ]
+}

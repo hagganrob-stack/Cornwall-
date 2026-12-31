@@ -1,0 +1,88 @@
+{
+  "slug": "finnygook-beach",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Finnygook is the beach on the east side of Portwrinkle, where the long sweep of Whitsand Bay begins. It’s a sand and shingle cove, and of the village’s two main beaches it’s the one that experienced surfers prefer.",
+    "It’s a low-key place with parking, toilets and a small café close at hand. Portwrinkle was once a fishing village, and the walls of its 17th-century pilchard cellars are still standing."
+  ],
+  "expect": [
+    {
+      "title": "Waves for people who know what they’re doing",
+      "text": "Surfers with some experience head here; the more sheltered Hoodny Cove is on the other side of the harbour.",
+      "source": 0
+    },
+    {
+      "title": "Rock pools",
+      "text": "There are lots of them between the village’s two coves.",
+      "source": 0
+    },
+    {
+      "title": "Portwrinkle harbour",
+      "text": "A tiny harbour and the old pilchard cellar walls are a few minutes along the shore.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Parking and toilets",
+      "text": "Both are mapped right by the beach.",
+      "source": 1
+    },
+    {
+      "label": "Lifeguards",
+      "text": "None are listed here. With surf about, that matters, so think twice before letting children go in deep.",
+      "source": null
+    },
+    {
+      "label": "Dogs",
+      "text": "Finnygook isn’t on the Council’s restricted list, but Portwrinkle’s harbour beach next door has a July and August daytime ban. Check the signs to be sure where it starts.",
+      "source": 2
+    },
+    {
+      "label": "Food",
+      "text": "There’s a small café behind the beach.",
+      "source": 0
+    }
+  ],
+  "week": {
+    "slot": "Half a day",
+    "text": "Pick it for a pottering sort of day: pools at low tide, a look round the harbour and something from the café. If the family wants a longer stretch of sand, carry on along Whitsand Bay.",
+    "pairWith": [
+      {
+        "kind": "beach",
+        "slug": "tregantle-beach",
+        "why": "a much bigger beach further along the bay"
+      },
+      {
+        "kind": "beach",
+        "slug": "hoodny-cove",
+        "why": "the sheltered side of the village"
+      },
+      {
+        "kind": "beach",
+        "slug": "downderry-beach",
+        "why": "a village beach to the west"
+      }
+    ]
+  },
+  "tips": [
+    "Beginners and small children are likely to be happier at Hoodny Cove.",
+    "Low tide is the time to explore between the two coves."
+  ],
+  "sources": [
+    {
+      "label": "Visit Cornwall",
+      "url": "https://www.visitcornwall.com/things-to-do/beaches/portwrinkle-beach"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/511848346",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    }
+  ]
+}

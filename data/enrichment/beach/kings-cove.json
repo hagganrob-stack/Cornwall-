@@ -1,0 +1,84 @@
+{
+  "slug": "kings-cove",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Next door to Bessy’s Cove, on the eastern side, King’s Cove is one of the smallest pieces of the group of inlets called Prussia Cove. It’s under 50 metres across on the map, so think rocks and a view more than a beach day.",
+    "The interest is in the story. This was the patch of the Carter family, 18th-century smugglers led by John Carter, whose boyhood nickname, the ‘King of Prussia’, gave Prussia Cove its name."
+  ],
+  "expect": [
+    {
+      "title": "Smuggling history",
+      "text": "Prussia Cove was the Carters’ home and hideout. It all came to an end in 1803, after John Carter’s death and the sale of the cove.",
+      "source": 0
+    },
+    {
+      "title": "Cellars and cottages",
+      "text": "At what’s known as Coules Cove, on the east side of Prussia Cove, you can still see bricked-up cellars linked to the smugglers, with a row of Victorian coastguard cottages looking down on them.",
+      "source": 0
+    },
+    {
+      "title": "Rocky shore",
+      "text": "This side of Prussia Cove is mostly rock, so it’s more for scrambling and looking than for spreading out a rug.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Getting down",
+      "text": "The path down on this side of Prussia Cove is described as narrow, so take care. If you can’t see a clear route to the shore, don’t try to make one.",
+      "source": 0
+    },
+    {
+      "label": "Safety",
+      "text": "There are no lifeguards at Prussia Cove. Swimmers should look out for rocks away from the main channel.",
+      "source": 0
+    },
+    {
+      "label": "Parking",
+      "text": "The small car park for Prussia Cove is about five minutes’ walk up the road and fills early in summer.",
+      "source": 0
+    },
+    {
+      "label": "Facilities",
+      "text": "No toilets or café are mapped at the cove, and the nearest mapped steps are over 200 metres away.",
+      "source": 1
+    }
+  ],
+  "week": {
+    "slot": "Half an hour on a coast walk",
+    "text": "See it as part of a wander round all the coves at Prussia Cove. On its own it won’t fill an afternoon, but as a stop between Praa Sands and Perranuthnoe it adds a good story.",
+    "pairWith": [
+      {
+        "kind": "beach",
+        "slug": "bessys-cove",
+        "why": "the main cove, and the one for a swim"
+      },
+      {
+        "kind": "beach",
+        "slug": "kenneggy-cove",
+        "why": "a low-tide sandy beach along the path"
+      },
+      {
+        "kind": "town",
+        "slug": "marazion",
+        "why": "for food and a wider beach"
+      }
+    ]
+  },
+  "tips": [
+    "Tell the children the smuggling story first; it makes the bricked-up cellars far more exciting.",
+    "Wear proper shoes rather than beach sandals."
+  ],
+  "sources": [
+    {
+      "label": "Visit Cornwall",
+      "url": "https://www.visitcornwall.com/things-to-do/beaches/prussia-cove"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/1182175688",
+      "licence": "ODbL"
+    }
+  ]
+}

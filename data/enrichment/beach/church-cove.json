@@ -1,0 +1,92 @@
+{
+  "slug": "church-cove",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Not many beaches have a medieval church built into the rocks beside them. St Wynwallow, originally known as the ‘Church of the Storms’, stands on the headland at the north side of Church Cove, with a bell tower that is separate from the main building.",
+    "The beach itself is golden sand backed by grassy dunes, looked after by the National Trust. It’s lovely for a walk, a picnic and a look at the church, but strong rip currents mean it isn’t one for swimming or even paddling."
+  ],
+  "expect": [
+    {
+      "title": "The church in the rocks",
+      "text": "Take a few minutes to look at the separate bell tower and at how close the building sits to the sea.",
+      "source": 0
+    },
+    {
+      "title": "Dunes and sand",
+      "text": "Grass-topped dunes sit behind a medium-sized beach that is valued for its archaeology and geology as well as its looks.",
+      "source": 0
+    },
+    {
+      "title": "Poldark country",
+      "text": "The cove was used as a location in early episodes of the television series Poldark.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Swimming",
+      "text": "Strong rip currents run here and the advice is not to swim or paddle. If children want to get wet, choose another beach.",
+      "source": 0
+    },
+    {
+      "label": "Lifeguards",
+      "text": "RNLI lifeguards patrol in season only.",
+      "source": 3
+    },
+    {
+      "label": "Dogs",
+      "text": "Not allowed between 10am and 6pm from 1 July to 31 August; fine at other times.",
+      "source": 2
+    },
+    {
+      "label": "Parking and toilets",
+      "text": "A car park is mapped about 150 metres from the sand and public toilets about 200 metres away.",
+      "source": 1
+    }
+  ],
+  "week": {
+    "slot": "An hour or two",
+    "text": "This is more of a wander than a full beach day: see the church, walk the sand, then move on to one of the neighbouring coves. It makes sense as part of a day around Mullion.",
+    "pairWith": [
+      {
+        "kind": "beach",
+        "slug": "poldhu-cove",
+        "why": "the next beach down the coast"
+      },
+      {
+        "kind": "attraction",
+        "slug": "the-marconi-centre",
+        "why": "where early radio history was made"
+      },
+      {
+        "kind": "attraction",
+        "slug": "mullion-cove",
+        "why": "for a harbour to finish the day"
+      }
+    ]
+  },
+  "tips": [
+    "Bring buckets for the sand rather than bodyboards for the sea.",
+    "In July and August, walk the dog here before 10am or after 6pm."
+  ],
+  "sources": [
+    {
+      "label": "Visit Cornwall",
+      "url": "https://www.visitcornwall.com/things-to-do/beaches/gunwalloe-church-cove-beach"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/221913963",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    },
+    {
+      "label": "RNLI",
+      "url": "https://rnli.org/find-my-nearest/lifeguarded-beaches/gunwalloe-beach"
+    }
+  ]
+}

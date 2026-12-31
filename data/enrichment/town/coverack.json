@@ -1,0 +1,70 @@
+{
+  "slug": "coverack",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Coverack is a small harbour village on the east side of the Lizard, and it draws people who like being on or under the water. Windsurfing, sailing and diving are the local specialities, with the wreck-strewn Manacles rocks not far away.",
+    "There’s a shop, a playground and a church overlooking the cove. You get here over Goonhilly Downs, and once you’ve arrived you’ll probably want to stay put for a day or two at a time."
+  ],
+  "suits": [
+    "divers, sailors and windsurfers",
+    "families who want a small harbour village and don’t need nightlife",
+    "campers, with half a dozen sites mapped in the area",
+    "people interested in geology"
+  ],
+  "thinkTwice": [
+    "This is one of the more remote bases on the Lizard: about 44 minutes’ drive to Falmouth, 47 to Penzance and 52 to Truro.",
+    "The map shows only one place to eat, the Paris Hotel, within a 15-minute walk, so check what else is open for your dates.",
+    "The nearest supermarket is the Co-op in Mullion, about 24 minutes away."
+  ],
+  "onFoot": {
+    "text": "Coverack Village Stores is about 150 metres from the centre and there’s a playground, the Battery, close by. The Paris Hotel is the mapped place to eat. The village beach is beside the harbour.",
+    "source": 1
+  },
+  "parking": {
+    "text": "Five parking areas are mapped within a kilometre, the nearest about 280 metres from the centre. None is named, so ask your host what’s normal for guests.",
+    "source": 1
+  },
+  "gettingAround": {
+    "text": "St Keverne is about 6 minutes’ drive, Cadgwith 19 and Mullion 24. No station is within sensible reach by road; the closest on the map is across the water in Falmouth.",
+    "source": 1
+  },
+  "week": {
+    "slot": "A week on, in and under the water",
+    "text": "Book any diving or lessons for early in the week so there’s room to rearrange. On rough days, go inland to a garden or over to the other side of the peninsula.",
+    "pairWith": [
+      {
+        "kind": "beach",
+        "slug": "kennack-sands",
+        "why": "the nearest large sandy beach, lifeguarded in season"
+      },
+      {
+        "kind": "attraction",
+        "slug": "terence-coventry-sculpture-park",
+        "why": "outdoor sculpture close to the village"
+      },
+      {
+        "kind": "town",
+        "slug": "st-keverne",
+        "why": "a second set of pubs and a big old church"
+      }
+    ]
+  },
+  "tips": [
+    "Bring groceries for the first couple of days; the shop will do for top-ups.",
+    "If the hostel’s your choice, look for the grand staircase that came off the SS Mohegan, wrecked on the Manacles in 1898.",
+    "Watch for local notices about the harbour swim if you’re here at Christmas."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – Coverack",
+      "url": "https://en.wikipedia.org/wiki/Coverack",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/29285196",
+      "licence": "ODbL"
+    }
+  ]
+}

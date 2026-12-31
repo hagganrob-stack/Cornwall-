@@ -11,8 +11,14 @@ import PlaceCard, { CardGrid } from '../../../components/PlaceCard';
 import OsmMap from '../../../components/OsmMap';
 import FoodBadges from '../../../components/FoodBadges';
 import Rating from '../../../components/Rating';
+import { away, drive } from '../../../lib/driveServer';
 import Nearby from '../../../components/Nearby';
-import { Container, Crumbs, SectionHeading, WeVisited, StayNearby, Sources, AuthorBio } from '../../../components/Blocks';
+import { Container, SectionHeading, WeVisited, Sources, AuthorBio } from '../../../components/Blocks';
+import TownGuide, { Stays, WalksHere } from '../../../components/TownGuide';
+import { EnrichedOverview, EnrichedWeek, EnrichedTips } from '../../../components/Enriched';
+import { enrichment, pairLookup } from '../../../lib/enrichment';
+import { staysIn } from '../../../lib/townStats';
+import { walksNearTown } from '../../../lib/walks';
 import JsonLd from '../../../components/JsonLd';
 import { townTitle, townDescription, townLd } from '../../../lib/seo';
 import { imgSrc } from '../../../lib/data';
@@ -34,7 +40,9 @@ export default async function TownPage({ params }) {
   const t = townBySlug((await params).slug);
   if (!t) notFound();
   const region = regionBySlug(t.region);
-  const near = (t.beachesNearby || []).map((n) => ({ ...n, b: beachBySlug(n.slug) })).filter((n) => n.b);
+  const near = (t.beachesNearby || []).map((n) => ({ ...n, b: beachBySlug(n.slug) })).filter((n) => n.b)
+    // Nearest by road, so beaches across an estuary come last.
+    .sort((x, y) => (drive(`w/${t.slug}`, `b/${x.slug}`) ?? x.km * 2) - (drive(`w/${t.slug}`, `b/${y.slug}`) ?? y.km * 2) || x.km - y.km);
   const combos = [
     ...Object.values(ROUNDUPS).map((r) => ({ r, n: townRoundupBeaches(t, r).length, href: townRoundupPath(t, r), what: 'beaches' })).filter((x) => x.n >= MIN_TOWN_ROUNDUP),
     ...Object.values(TTD_ROUNDUPS).map((r) => ({ r, n: townTtdItems(t, r).length, href: townTtdPath(t, r), what: 'things to do' })).filter((x) => x.n >= MIN_TOWN_TTD),
@@ -42,14 +50,16 @@ export default async function TownPage({ params }) {
   ];
   const eat = (t.foodNearby || []).map((n) => ({ ...n, v: foodBySlug(n.slug) })).filter((n) => n.v);
   const ttd = (t.attractionsNearby || []).map((n) => ({ ...n, a: attractionBySlug(n.slug) })).filter((n) => n.a);
+  const e = enrichment('town', t.slug);
+  const stays = staysIn(t.slug);
   return (
     <article>
       <JsonLd data={townLd(t, `/towns/${t.slug}/`)} />
       <Hero crumbs={[['Home', '/'], [region.name, `/regions/${region.slug}/`], [t.name]]} lastChecked={t.lastChecked} image={heroImage(t)} title={t.name} kicker={`${region.name} · ${near.length} beaches within 5 km`} lat={t.lat} lng={t.lng} />
-      <Container className="mt-8 grid gap-12 lg:grid-cols-[minmax(0,1fr)_340px]">
+      <Container className="mt-8 grid grid-cols-1 gap-12 lg:grid-cols-[minmax(0,1fr)_340px]">
         <div>
           <WeVisited place={t} />
-          <p className="max-w-[60ch] font-[family-name:var(--font-display)] text-[1.6rem] leading-[1.45] text-atlantic-950">{t.description}</p>
+          {e ? <EnrichedOverview e={e} /> : <p className="max-w-[60ch] font-[family-name:var(--font-display)] text-[1.6rem] leading-[1.45] text-atlantic-950">{t.description}</p>}
           {combos.length ? (
             <div className="mt-6 flex flex-wrap gap-2">
               {combos.map(({ r, n, href, what }) => (
@@ -59,10 +69,13 @@ export default async function TownPage({ params }) {
               ))}
             </div>
           ) : null}
+          <TownGuide e={e} name={t.name} />
+          <EnrichedWeek e={e} nearby={pairLookup(t, e, `w/${t.slug}`)} />
+          <EnrichedTips e={e} />
         </div>
-        <aside className="space-y-6 ">
+        <aside className="space-y-6 lg:sticky lg:top-24 lg:self-start">
           <OsmMap lat={t.lat} lng={t.lng} zoomDeg={0.03} label={t.name} />
-          <Nearby title="Other places to stay nearby" items={t.nearbyTowns?.slice(0, 5)} base="/towns/" />
+          <Nearby title="Other places to stay nearby" items={t.nearbyTowns?.slice(0, 5)} from={`w/${t.slug}`} base="/towns/" />
         </aside>
       </Container>
       <Container>
@@ -71,7 +84,7 @@ export default async function TownPage({ params }) {
             {near.length ? (
               <CardGrid cols={3}>
                 {near.map(({ b, km }) => (
-                  <PlaceCard key={b.slug} place={b} beach href={`/beaches/${b.slug}/`} meta={`${km} km from ${t.name}`} />
+                  <PlaceCard key={b.slug} place={b} beach href={`/beaches/${b.slug}/`} meta={away(`w/${t.slug}`, `b/${b.slug}`, km)} />
                 ))}
               </CardGrid>
             ) : (
@@ -83,7 +96,7 @@ export default async function TownPage({ params }) {
             {ttd.length ? (
               <CardGrid cols={4}>
                 {ttd.slice(0, 8).map(({ a, km }) => (
-                  <PlaceCard key={a.slug} place={a} attraction href={`/things-to-do/${a.slug}/`} meta={`${a.category} · ${km} km`} />
+                  <PlaceCard key={a.slug} place={a} attraction href={`/things-to-do/${a.slug}/`} meta={`${a.category} · ${away(`w/${t.slug}`, `t/${a.slug}`, km)}`} />
                 ))}
               </CardGrid>
             ) : (
@@ -99,7 +112,7 @@ export default async function TownPage({ params }) {
                   <li key={v.slug} className="border-t border-atlantic-950/10">
                     <Link href={`/food-and-drink/${v.slug}/`} className="group block h-full py-4 text-atlantic-950 no-underline">
                       <span className="block font-[family-name:var(--font-display)] text-xl group-hover:text-seaglass-600">{v.name}</span>
-                      <span className="text-sm text-atlantic-950/60">{v.category} · {km} km</span>
+                      <span className="text-sm text-atlantic-950/60">{v.category} · {away(`w/${t.slug}`, `f/${v.slug}`, km)}</span>
                       <Rating rating={v.rating} compact className="ml-2" />
                       <FoodBadges v={v} className="mt-2.5" max={2} kind={false} />
                     </Link>
@@ -111,9 +124,11 @@ export default async function TownPage({ params }) {
             )}
             {eat.length > 12 ? <p className="mt-4"><Link href="/food-and-drink/">See all {eat.length} nearby in the food and drink finder →</Link></p> : null}
           </section>
-          <StayNearby place={t} />
+          <Stays list={stays} name={t.name} slug={t.slug} />
+          <WalksHere walks={walksNearTown(t)} title={`Coast path walks from ${t.name}`} />
+          <p className="mt-14 text-[17px]">Still deciding? <Link href={`/compare/#w=${t.slug}`}>Compare {t.name} with somewhere else</Link> or <Link href="/where-to-stay/">take the quiz</Link>.</p>
           <AuthorBio />
-          <Sources sources={t.sources} lastChecked={t.lastChecked} />
+          <Sources sources={[...(e?.sources || []), ...t.sources.filter((s) => !e?.sources?.some((x) => x.url === s.url))]} lastChecked={t.lastChecked} />
       </Container>
     </article>
   );

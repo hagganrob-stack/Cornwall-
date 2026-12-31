@@ -1,0 +1,68 @@
+{
+  "slug": "downderry",
+  "written": "2026-12-31",
+  "overview": [
+    "Downderry is strung along a beach of light shingle, with Looe Island in view one way and Rame Head the other. There’s a village shop, a primary school, a hall and a pub right on the shore. It’s a lived-in village as well as a seaside one.",
+    "Come for a simple beach week in south-east Cornwall. You can walk the shore, eat by the sea and reach Seaton in a couple of minutes by car. Looe, about 17 minutes away, covers supermarkets and sandcastles."
+  ],
+  "suits": [
+    "people who want the beach at the end of the road",
+    "dog owners, as dogs are allowed on the beach",
+    "couples after somewhere low-key near Looe"
+  ],
+  "thinkTwice": [
+    "The beach is shingle, not soft sand.",
+    "The tide can cut off the shore east of the village beyond the cliffs, so you need to know the times before you walk that way.",
+    "No places to stay appear in the map data for the village, so you’ll probably be looking at private holiday lets."
+  ],
+  "onFoot": {
+    "text": "The Shop is in the centre, and four places to eat are mapped within a 15-minute walk, including the Inn on the Shore and the Smugglers Inn. You can walk down to the beach by the slipway, though a locked gate keeps vehicles off it.",
+    "source": 0
+  },
+  "parking": {
+    "text": "There’s a village car park about 90 yards from the centre, mapped as pay parking. Another is mapped under the Inn on the Shore’s name, so check before using it if you’re not a customer.",
+    "source": 1
+  },
+  "gettingAround": {
+    "text": "St Germans has the nearest station on the map, about three and a half miles away in a straight line. By car, Portwrinkle is about ten minutes, Looe 17, Liskeard 19 and the Eden Project 45.",
+    "source": 1
+  },
+  "week": {
+    "slot": "A shingle-and-sea-air week",
+    "text": "Balance the beach days with short trips. Port Eliot is about 13 minutes’ drive. Seaton has lifeguards in season, so it’s the better choice for swimming with children. On a clear day, look for the Eddystone Lighthouse out at sea.",
+    "pairWith": [
+      {
+        "kind": "beach",
+        "slug": "seaton-beach",
+        "why": "lifeguards in season, just along the shore"
+      },
+      {
+        "kind": "attraction",
+        "slug": "port-eliot-house-and-gardens",
+        "why": "a house and gardens inland"
+      },
+      {
+        "kind": "town",
+        "slug": "portwrinkle",
+        "why": "a tiny harbour to the east"
+      }
+    ]
+  },
+  "tips": [
+    "Check the tide times before walking east along the beach.",
+    "The far eastern end is used by naturists, so turn back sooner if that’s not for you."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – Downderry",
+      "url": "https://en.wikipedia.org/wiki/Downderry",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/338474254",
+      "licence": "ODbL"
+    }
+  ],
+  "reviewedByRob": false
+}

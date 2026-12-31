@@ -14,8 +14,8 @@ export default function MyWeek() {
         <section id="sources" className="border-t border-atlantic-950/10 pt-8">
           <h2 className="text-2xl">How the planner works</h2>
           <div className="mt-4 grid gap-x-12 gap-y-4 text-[16px] leading-relaxed text-atlantic-950/75 md:grid-cols-2">
-            <p>A draft picks from the places nearest your base, going a little further each day. It chooses medium and large beaches with a photo and a mapped car park. If you’re bringing children it sticks to beaches with RNLI lifeguards in season and toilets nearby. Places to eat have a Google rating of 4.4 or more from at least 100 reviews. It skips anywhere listed as closed that weekday.</p>
-            <p>Dog warnings come from Cornwall Council’s dates and hours. With a dog, it only suggests places to eat whose own website welcomes them. Distances are straight lines, so roads will be longer. Closing days come from Google Maps listings and change by season, so check before you set off. Your plan is saved in this browser only.</p>
+            <p>A draft picks from the places nearest your base, going a few minutes further by road each day. It chooses medium and large beaches with a photo and a mapped car park. If you’re bringing children it sticks to beaches with RNLI lifeguards in season and toilets nearby. Places to eat have a Google rating of 4.4 or more from at least 100 reviews. It skips anywhere listed as closed that weekday.</p>
+            <p>Dog warnings come from Cornwall Council’s dates and hours. With a dog, it only suggests places to eat whose own website welcomes them. Drive times follow the mapped roads at typical speeds, without traffic, and include the Torpoint, King Harry and Bodinnick ferries. Tide times are predictions for the first beach of the day. Closing days come from Google Maps listings and change by season, so check before you set off. Your plan is saved in this browser only.</p>
           </div>
           <Byline lastChecked={latestChecked(beaches)} sourcesHref="/editorial-policy/" className="mt-6" />
         </section>

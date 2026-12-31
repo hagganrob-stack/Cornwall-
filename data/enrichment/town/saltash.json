@@ -1,0 +1,68 @@
+{
+  "slug": "saltash",
+  "written": "2026-12-31",
+  "overview": [
+    "Two great bridges define Saltash: Brunel’s Royal Albert Bridge, carrying the railway since 1859, and the Tamar road bridge beside it. Plymouth is on the other side. It’s known as the Gateway to Cornwall, and it’s easy to treat it as just that and keep going.",
+    "Staying makes sense if Plymouth is part of your plan, or if you’re here to see family and want a town with a station, shops and a pool. As a seaside base it’s hard to recommend, and you should go in knowing that."
+  ],
+  "suits": [
+    "people combining Plymouth and south-east Cornwall",
+    "train travellers",
+    "visitors with family or business in the area"
+  ],
+  "thinkTwice": [
+    "There’s no seaside beach within about three miles; Portwrinkle, about 24 minutes’ drive, is one of the nearer places for one.",
+    "Very little visitor accommodation is mapped here beyond a couple of campsites.",
+    "The rest of Cornwall is a long way west: Newquay is about 65 minutes and Penzance about 93."
+  ],
+  "onFoot": {
+    "text": "The Co-op, a pharmacy and the station are all within about 250 yards of the centre, and Saltash Leisure Centre, with a pool, is about half a mile away. No places to eat show up in the map data, which looks like a gap in the data, so check for yourself before you book.",
+    "source": 1
+  },
+  "parking": {
+    "text": "There’s pay parking by the Co-op and at two Belle Vue Road car parks, all within about 250 yards of the centre.",
+    "source": 1
+  },
+  "gettingAround": {
+    "text": "Saltash is on the main line, with the station near the town centre. Buses go to Plymouth, Looe, Polperro and Liskeard. The Tamar Bridge is a toll bridge. By car, Port Eliot is about 15 minutes, Cotehele 20, Looe 30 and the Eden Project 48.",
+    "source": 0
+  },
+  "week": {
+    "slot": "A Plymouth-and-Tamar week",
+    "text": "Leave the car behind for a day in Plymouth. Use another for Cotehele and the river. Antony and Mount Edgcumbe look close on the map but are around half an hour or more by road, so do them together.",
+    "pairWith": [
+      {
+        "kind": "attraction",
+        "slug": "national-trust-cotehele",
+        "why": "a historic house up the Tamar"
+      },
+      {
+        "kind": "attraction",
+        "slug": "port-eliot-house-and-gardens",
+        "why": "a house and gardens to the west"
+      },
+      {
+        "kind": "town",
+        "slug": "calstock",
+        "why": "a riverside village with its own viaduct"
+      }
+    ]
+  },
+  "tips": [
+    "Check the current bridge toll and how to pay it before you travel.",
+    "Compare the drive to Looe or Portwrinkle with your ideal beach day before you commit to a week here."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – Saltash",
+      "url": "https://en.wikipedia.org/wiki/Saltash",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/relation/5758275",
+      "licence": "ODbL"
+    }
+  ],
+  "reviewedByRob": false
+}

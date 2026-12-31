@@ -1,0 +1,97 @@
+{
+  "slug": "perranuthnoe-beach",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "About a mile east of Marazion and St Michael’s Mount, Perranuthnoe has a broad beach of sand and shingle that vanishes entirely at high tide. Get the timing right and it’s one of the easier beaches along this coast; get it wrong and you’ll be looking at the sea from the slipway.",
+    "It has the things families need: a car park, toilets, cafés nearby and lifeguards in season. It faces south, with flowery headlands on either side."
+  ],
+  "expect": [
+    {
+      "title": "Sand that comes and goes",
+      "text": "At low water there’s lots of it. At high water there’s none.",
+      "source": 0
+    },
+    {
+      "title": "Steps or a slipway",
+      "text": "You can take either from the car park, so there’s an option if steps are awkward.",
+      "source": 0
+    },
+    {
+      "title": "Headland walks",
+      "text": "Rolling, flower-covered headlands lie on both sides if you want to stretch your legs.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Tide",
+      "text": "The whole beach goes under at high tide. Plan to arrive as the water is falling.",
+      "source": 0
+    },
+    {
+      "label": "Parking",
+      "text": "The car park by the beach is a small one.",
+      "source": 0
+    },
+    {
+      "label": "Lifeguards",
+      "text": "RNLI lifeguards patrol in season.",
+      "source": 3
+    },
+    {
+      "label": "Dogs",
+      "text": "Not allowed between 10am and 6pm from 1 July to 31 August.",
+      "source": 2
+    },
+    {
+      "label": "Facilities",
+      "text": "Toilets are mapped about 100 metres away, with two cafés or kiosks within 300 metres.",
+      "source": 1
+    }
+  ],
+  "week": {
+    "slot": "Half a day",
+    "text": "St Michael’s Mount also runs on the tide, so look at the times for both before you decide which comes first. It’s a good pairing for a family that likes a beach with something else attached.",
+    "pairWith": [
+      {
+        "kind": "attraction",
+        "slug": "st-michaels-mount",
+        "why": "the island castle along the shore"
+      },
+      {
+        "kind": "town",
+        "slug": "marazion",
+        "why": "for lunch with a view of the Mount"
+      },
+      {
+        "kind": "beach",
+        "slug": "bessys-cove",
+        "why": "a rocky smugglers’ cove"
+      }
+    ]
+  },
+  "tips": [
+    "Set up near the steps or slipway on a rising tide, so packing up is quick.",
+    "Come early in August: a small car park doesn’t stay empty for long."
+  ],
+  "sources": [
+    {
+      "label": "Visit Cornwall",
+      "url": "https://www.visitcornwall.com/things-to-do/beaches/perranuthnoe-beach"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/428804250",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    },
+    {
+      "label": "RNLI",
+      "url": "https://rnli.org/find-my-nearest/lifeguarded-beaches/perranuthnoe-beach"
+    }
+  ]
+}

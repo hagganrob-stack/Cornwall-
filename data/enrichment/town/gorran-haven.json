@@ -1,0 +1,68 @@
+{
+  "slug": "gorran-haven",
+  "written": "2026-12-31",
+  "overview": [
+    "Tucked into a cove with sand on either side, Gorran Haven is about two miles south of Mevagissey and a good deal smaller. Its pier has a long history: the first was built in the 15th century, when this was already a fishing harbour.",
+    "You’d come for the beaches. Nine are listed within about two and a half miles, and the closest are under half a mile from the centre. Mevagissey, seven minutes away by car, fills in the shops, pubs and restaurants that the village is short of."
+  ],
+  "suits": [
+    "families and couples who want sand close to the door",
+    "campers, with half a dozen campsites mapped in the area",
+    "people who’d like Mevagissey nearby without sleeping in it"
+  ],
+  "thinkTwice": [
+    "Only one place to eat is mapped here, the Mermaid Beach Cafe, so evening meals out will probably mean driving to Mevagissey.",
+    "The nearest shop on the map is over a mile away, and the nearest supermarket is near St Austell, about 20 minutes’ drive away.",
+    "Great Perhaver and Vault, the beaches on either side of the village, are both used by naturists, which is worth knowing before you set out with the family."
+  ],
+  "onFoot": {
+    "text": "The cove, the pier and the Mermaid Beach Cafe are all close together. Little Perhaver is about a quarter of a mile off, and Vault Beach lies about half a mile south. There are also two playgrounds mapped within reach.",
+    "source": 1
+  },
+  "parking": {
+    "text": "Two car parks are mapped in the village, the nearest about 200 yards from the centre. Neither is named in the map data, so look for signs as you come in.",
+    "source": 1
+  },
+  "gettingAround": {
+    "text": "St Austell has the nearest railway station and is about 20 minutes’ drive. Mevagissey is about seven minutes, the Eden Project 29 and Truro 36. St Ives and Penzance are each about an hour and a quarter.",
+    "source": 1
+  },
+  "week": {
+    "slot": "A beach week with gardens nearby",
+    "text": "Alternate days on the sand with short trips north. Heligan is about 11 minutes’ drive, so you can be home again by mid-afternoon. For a different beach, try Hemmick or Porthluney, both under ten minutes away. Save the Eden Project for a wet day.",
+    "pairWith": [
+      {
+        "kind": "town",
+        "slug": "mevagissey",
+        "why": "for shops, a pharmacy and a choice of places to eat"
+      },
+      {
+        "kind": "beach",
+        "slug": "hemmick-beach",
+        "why": "a small sandy cove a short drive away"
+      },
+      {
+        "kind": "attraction",
+        "slug": "the-lost-gardens-of-heligan",
+        "why": "a garden morning close to home"
+      }
+    ]
+  },
+  "tips": [
+    "Shop in St Austell on your way in, as there’s little in the village.",
+    "Look for the plaque to Charles Peach, the naturalist and geologist who lived here in the 1800s."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – Gorran Haven",
+      "url": "https://en.wikipedia.org/wiki/Gorran_Haven",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/29285520",
+      "licence": "ODbL"
+    }
+  ],
+  "reviewedByRob": false
+}

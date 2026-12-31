@@ -1,0 +1,68 @@
+{
+  "slug": "portloe",
+  "written": "2026-12-31",
+  "overview": [
+    "Two full-time fishing boats still work out of Portloe, bringing in crab and lobster, and there’s not a great deal else going on. That’s the appeal. This is a small cove village on the Roseland with a pub, a handful of places to stay and the coast path passing through.",
+    "It makes a quiet week for walking, reading and slow meals rather than a week of ticking off attractions. You may recognise it: the Lugger Hotel turns up in the 1964 film Crooks in Cloisters, and the BBC comedy Wild West was filmed here too."
+  ],
+  "suits": [
+    "couples and walkers after a very quiet base",
+    "anyone who’d rather look at a fishing cove than a seafront",
+    "people happy to drive to the beach and the shops"
+  ],
+  "thinkTwice": [
+    "The map shows just one place to eat within a 15-minute walk, the Ship Inn, so you’ll be cooking or driving some evenings.",
+    "There’s no food shop mapped in Portloe; the nearest is the stores and post office at Veryan, over a mile away, and the nearest supermarket is about seven miles off in a straight line.",
+    "Sandy beaches need the car: Carne and Pendower is about nine minutes’ drive, and Porthluney about 16."
+  ],
+  "onFoot": {
+    "text": "The Ship Inn, the harbour and the South West Coast Path are what you have on the doorstep. Everything else, including milk and bread, means a longer walk or a short drive.",
+    "source": 0
+  },
+  "parking": {
+    "text": "Portloe Car Park is about 300 yards from the centre and is mapped as pay parking. If your accommodation doesn’t come with a space, ask where they suggest you leave the car.",
+    "source": 1
+  },
+  "gettingAround": {
+    "text": "Truro has the nearest station on the map and is about 29 minutes’ drive. Allow about 16 minutes to Portscatho, 26 to Mevagissey, 39 to the Eden Project and over an hour to St Ives or Penzance.",
+    "source": 1
+  },
+  "week": {
+    "slot": "A slow week by a tiny harbour",
+    "text": "Use Portloe for the days when you don’t want to do much, and group your trips out. The Lost Gardens of Heligan and Mevagissey are in the same direction, so they fit into one day. Broom Parc, the clifftop house just south of the village that starred in The Camomile Lawn, gives you something to look out for on a walk.",
+    "pairWith": [
+      {
+        "kind": "beach",
+        "slug": "carne-and-pendower-beach",
+        "why": "the nearest big stretch of sand"
+      },
+      {
+        "kind": "attraction",
+        "slug": "the-lost-gardens-of-heligan",
+        "why": "a full garden day in easy reach"
+      },
+      {
+        "kind": "town",
+        "slug": "portscatho",
+        "why": "more places to eat and a village shop"
+      }
+    ]
+  },
+  "tips": [
+    "Book a table at the pub before you arrive if you’re staying in high season, as there’s no second choice mapped in the village.",
+    "Bring groceries for the first couple of days."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – Portloe",
+      "url": "https://en.wikipedia.org/wiki/Portloe",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/29285395",
+      "licence": "ODbL"
+    }
+  ],
+  "reviewedByRob": false
+}

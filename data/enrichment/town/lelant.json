@@ -1,0 +1,69 @@
+{
+  "slug": "lelant",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Lelant is a village on the west bank of the Hayle Estuary, with two stops on the St Ives branch line. That’s its great advantage: you can stay outside St Ives and take the train in, instead of hunting for a parking space.",
+    "The coast path follows the estuary, then carries on above Porth Kidney Sands, a large sandy beach with no Council dog restriction listed."
+  ],
+  "suits": [
+    "St Ives visitors who’d rather not drive in",
+    "dog owners after a big beach",
+    "golfers, with the West Cornwall club on the towans",
+    "walkers starting St Michael’s Way"
+  ],
+  "thinkTwice": [
+    "Don’t trust the straight-line distances. Hayle’s supermarket shows as a kilometre away, but it is over the estuary and the town is about 8 minutes by car.",
+    "No food shop is mapped in the village itself, so you’ll be shopping in Hayle or Carbis Bay.",
+    "Several of the restaurants that seem close are also in Hayle, so check on which bank a place is before you set off on foot."
+  ],
+  "onFoot": {
+    "text": "Lelant station is right by the village and Porth Kidney Sands is about 1.2 km away. The Old Forge and The Watermill are among the places to eat mapped nearby.",
+    "source": 1
+  },
+  "parking": {
+    "text": "Lelant Saltings Car Park, about 700 m away, is the named one on the map. The old park and ride there closed in 2019, so check the current arrangements before you rely on it.",
+    "source": 0
+  },
+  "gettingAround": {
+    "text": "Trains run from Lelant to Carbis Bay and St Ives. By car, Carbis Bay is about 5 minutes, St Ives 11, Penzance 15 and Truro 33; the Eden Project is just under an hour.",
+    "source": 1
+  },
+  "week": {
+    "slot": "A St Ives week without the parking",
+    "text": "Go into St Ives by train two or three times and keep the car for Penzance and Marazion. Porth Kidney is the place for a long walk when the tide is out.",
+    "pairWith": [
+      {
+        "kind": "beach",
+        "slug": "porth-kidney-sands",
+        "why": "the big beach below the village"
+      },
+      {
+        "kind": "town",
+        "slug": "st-ives",
+        "why": "a short train ride away"
+      },
+      {
+        "kind": "attraction",
+        "slug": "trencrom-hill",
+        "why": "a hill walk inland"
+      }
+    ]
+  },
+  "tips": [
+    "Check the branch-line timetable before you book, and see which of the two stations is closer to your accommodation.",
+    "St Michael’s Way starts at the church and runs 12.5 miles to St Michael’s Mount; walk just the first stretch if that’s too much."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – Lelant",
+      "url": "https://en.wikipedia.org/wiki/Lelant",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/29172761",
+      "licence": "ODbL"
+    }
+  ]
+}

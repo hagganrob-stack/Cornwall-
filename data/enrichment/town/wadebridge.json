@@ -1,0 +1,68 @@
+{
+  "slug": "wadebridge",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Wadebridge is an inland town on the River Camel, five miles upstream from Padstow, and that’s the point of it. You get supermarkets, a cinema, a leisure centre and a good spread of places to eat, with Padstow, Rock, Polzeath and Port Isaac all under 20 minutes’ drive.",
+    "Choose it if you’d like to see plenty of north Cornwall without driving far each day. Cyclists get a bonus: the Camel Trail follows the old railway line through here."
+  ],
+  "suits": [
+    "people who want to explore a different place each day",
+    "cyclists and families with bikes",
+    "groups who like a town with shops and a cinema for wet days"
+  ],
+  "thinkTwice": [
+    "There is no beach on the doorstep: none is listed within 5 km, and the nearest good sand is around a quarter of an hour’s drive.",
+    "The passenger trains stopped in 1967, so don’t plan on arriving by rail.",
+    "If waking up to the sea is what you’re after, you’d be happier in Polzeath, Rock or Padstow."
+  ],
+  "onFoot": {
+    "text": "Two supermarkets, bakeries, pharmacies, three playgrounds and the Regal cinema are all mapped within a kilometre of the centre, along with about 16 places to eat within a 15-minute walk. The leisure centre is about 700 m away.",
+    "source": 1
+  },
+  "parking": {
+    "text": "Seven parking areas are mapped within a kilometre of the centre. Piggy Lane Car Park, about 500 m out, is the one named on the map.",
+    "source": 1
+  },
+  "gettingAround": {
+    "text": "Allow about 14 minutes’ drive to Rock, 16 to Polzeath, 17 to Padstow and 18 to Port Isaac. The Eden Project and Newquay are both a little over half an hour, and Truro just under 40 minutes.",
+    "source": 1
+  },
+  "week": {
+    "slot": "A see-it-all north coast week",
+    "text": "Pick your beach each morning according to the wind and tide, because several are about the same distance away. Keep one day for the Camel Trail and one inland at Pencarrow or in Bodmin.",
+    "pairWith": [
+      {
+        "kind": "attraction",
+        "slug": "pencarrow-house-and-garden",
+        "why": "a house and garden close to town"
+      },
+      {
+        "kind": "town",
+        "slug": "padstow",
+        "why": "harbour, seafood and the ferry"
+      },
+      {
+        "kind": "town",
+        "slug": "polzeath",
+        "why": "a big surf beach for the children"
+      }
+    ]
+  },
+  "tips": [
+    "If you’re coming in June, check the dates of the Royal Cornwall Show, which is held on the showground nearby, before you book.",
+    "Walk over the old bridge, known as the Bridge on Wool: the story says it stands on wool sacks, though it’s really on bedrock."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – Wadebridge",
+      "url": "https://en.wikipedia.org/wiki/Wadebridge",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/relation/5844030",
+      "licence": "ODbL"
+    }
+  ]
+}

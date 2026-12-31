@@ -1,0 +1,76 @@
+{
+  "slug": "portwrinkle",
+  "written": "2026-12-31",
+  "overview": [
+    "Portwrinkle is tiny: a little harbour at the western end of Whitsand Bay with a cove on each side and rock pools in between. The walls of its 17th-century pilchard cellars are still standing, built into later houses.",
+    "There’s a café by the beach car park and no shop, so this is a week for people who are happy to stock the fridge and then stay put. You get two beaches within a few hundred yards and bigger sands a short drive along the bay."
+  ],
+  "suits": [
+    "couples and families who want a very small seaside place",
+    "rock-poolers and experienced surfers",
+    "people who’ll cook most nights"
+  ],
+  "thinkTwice": [
+    "There are no shops in the village; the post office is in nearby Crafthole, and the nearest supermarket is over four miles away.",
+    "Somewhere to stay may be hard to find, as the Whitsand Bay Hotel closed in 2018 and only a couple of hotels are mapped.",
+    "Only one place to eat is mapped, Silas Cove, so evenings are quiet unless you drive."
+  ],
+  "onFoot": {
+    "text": "Finnygook Beach, the harbour beach and Hoodny Cove are all within about a quarter of a mile. Hoodny is the more sheltered, while Finnygook is the one surfers use. Silas Cove is the café on the seafront.",
+    "source": 2
+  },
+  "parking": {
+    "text": "There are two car parks on the seafront. The bigger one belongs to the parish council; the one beside the café is private and has its own machine. The council machine takes coins only, or you can pay by app or phone. Overnight sleeping in campervans isn’t allowed.",
+    "source": 3
+  },
+  "gettingAround": {
+    "text": "St Germans has the nearest station, a little over two miles away in a straight line. By car, Downderry is about ten minutes, Torpoint 14, Looe 25 and the Eden Project 47.",
+    "source": 1
+  },
+  "week": {
+    "slot": "A tucked-away week",
+    "text": "Let the tide decide the day: rock pools when it’s out, a drive when it’s in. Freathy, about nine minutes away, has RNLI lifeguards in season. For a change from the sea, Port Eliot is about 11 minutes’ drive and Antony 13.",
+    "pairWith": [
+      {
+        "kind": "beach",
+        "slug": "hoodny-cove",
+        "why": "the sheltered cove beside the harbour"
+      },
+      {
+        "kind": "beach",
+        "slug": "freathy-beach",
+        "why": "lifeguards in season, along Whitsand Bay"
+      },
+      {
+        "kind": "attraction",
+        "slug": "port-eliot-house-and-gardens",
+        "why": "a historic house inland"
+      }
+    ]
+  },
+  "tips": [
+    "Bring coins for the car park, as mobile signal can be weak.",
+    "Check the July and August dog restriction before you choose a cove."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – Portwrinkle",
+      "url": "https://en.wikipedia.org/wiki/Portwrinkle",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/1120474102",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Visit Cornwall – Portwrinkle Beach",
+      "url": "https://www.visitcornwall.com/things-to-do/beaches/portwrinkle-beach"
+    },
+    {
+      "label": "Sheviock Parish Council – Portwrinkle car park",
+      "url": "https://www.sheviockparishcouncil.gov.uk/portwrinkle-car-park.php"
+    }
+  ],
+  "reviewedByRob": false
+}

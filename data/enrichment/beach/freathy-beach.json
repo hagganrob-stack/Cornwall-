@@ -1,0 +1,88 @@
+{
+  "slug": "freathy-beach",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Freathy is one of the beaches that make up Whitsand Bay, the three-mile run of sand between Rame Head and Portwrinkle. It faces south-west and measures a little under 400 metres on the map, between Sharrow on one side and Tregonhawke on the other.",
+    "The bay as a whole is known for being uncrowded, and the climb must have something to do with it: the beaches sit at the bottom of steep paths and steps. If you can manage that, you get a lot of sand for your trouble, plus lifeguards in season."
+  ],
+  "expect": [
+    {
+      "title": "Low-tide walking",
+      "text": "When the tide is out, Whitsand Bay becomes one long stretch of sand, good for a proper leg-stretch.",
+      "source": 0
+    },
+    {
+      "title": "Surf",
+      "text": "The bay picks up a steady swell all year round and surfers make the most of it.",
+      "source": 0
+    },
+    {
+      "title": "Rock pools",
+      "text": "They’re dotted all along the bay.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Getting down",
+      "text": "Expect a steep path and steps, as with the rest of the bay. Pack light, because it all has to come back up.",
+      "source": 0
+    },
+    {
+      "label": "Parking",
+      "text": "A car park is mapped about 200 metres from the beach.",
+      "source": 1
+    },
+    {
+      "label": "Facilities",
+      "text": "No toilets or café are mapped at Freathy, so bring food and plenty of water.",
+      "source": 1
+    },
+    {
+      "label": "Lifeguards",
+      "text": "RNLI lifeguards patrol in season.",
+      "source": 2
+    }
+  ],
+  "week": {
+    "slot": "Half a day or more",
+    "text": "The climb means you won’t want to do it twice, so come prepared to stay. It’s one for families with older children, or a day when nobody needs a nap or a pushchair.",
+    "pairWith": [
+      {
+        "kind": "town",
+        "slug": "cawsand",
+        "why": "a village with a beach of its own"
+      },
+      {
+        "kind": "beach",
+        "slug": "tregonhawke-beach",
+        "why": "the next stretch of sand, with cafés mapped nearby"
+      },
+      {
+        "kind": "attraction",
+        "slug": "national-trust-antony",
+        "why": "a house and garden for a change of scene"
+      }
+    ]
+  },
+  "tips": [
+    "Check the tide times before you walk along the bay, and turn round while there’s still plenty of beach.",
+    "Use the toilet before you set off."
+  ],
+  "sources": [
+    {
+      "label": "Visit Cornwall",
+      "url": "https://www.visitcornwall.com/things-to-do/beaches/whitsand-bay"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/225176331",
+      "licence": "ODbL"
+    },
+    {
+      "label": "RNLI",
+      "url": "https://rnli.org/find-my-nearest/lifeguarded-beaches/freathy-beach"
+    }
+  ]
+}

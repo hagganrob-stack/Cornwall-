@@ -1,0 +1,68 @@
+{
+  "slug": "tintagel",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "The big draw at Tintagel is the castle and the King Arthur stories attached to it. Stay the week and you also get a village with more everyday services than Boscastle: a Spar, a pharmacy, a launderette, bakeries and about ten places to eat.",
+    "That makes it a practical base for this stretch of coast. Boscastle, the waterfalls and Trebarwith Strand are all within about 10 minutes’ drive."
+  ],
+  "suits": [
+    "families with children who love castles and legends",
+    "visitors who want food shops and cafés on the doorstep",
+    "anyone with Boscastle and the waterfalls on the list"
+  ],
+  "thinkTwice": [
+    "The village is a tourist attraction in its own right, with nine car parks mapped around the centre, so don’t come expecting to have it to yourself.",
+    "The beach isn’t on the doorstep. Trebarwith Strand, the nearest with lifeguards listed, is about 8 minutes’ drive away.",
+    "Truro is more than an hour by car and St Ives about an hour and a half, so this isn’t the place to stay if you want to see the far west."
+  ],
+  "onFoot": {
+    "text": "The Old Post Office is about 100 m from the centre and the castle about 500 m. A Spar, a pharmacy, three bakeries and pasty shops, and about ten places to eat are mapped within a 15-minute walk.",
+    "source": 1
+  },
+  "parking": {
+    "text": "Nine car parks are mapped within a kilometre. King Arthur’s Car Park (about 120 spaces), Old Tintagel Country Club, The Castle Car Park and Central Car Park are all within about 150 m of the centre, and the Visitor Centre car park is a little further out.",
+    "source": 1
+  },
+  "gettingAround": {
+    "text": "Boscastle is about 11 minutes’ drive, Port Isaac 25, Bude 35 and Padstow just over 40. The Eden Project takes about an hour. No station is mapped within 15 miles.",
+    "source": 1
+  },
+  "week": {
+    "slot": "A week of castles and coves",
+    "text": "Because you’re sleeping here, you can visit the castle at the start or end of the day and leave the middle to the day trippers. Use the other days for Boscastle, the waterfall walks and an afternoon at Trebarwith.",
+    "pairWith": [
+      {
+        "kind": "beach",
+        "slug": "trebarwith-strand",
+        "why": "the nearest beach with seasonal lifeguards"
+      },
+      {
+        "kind": "town",
+        "slug": "boscastle",
+        "why": "a harbour village for a half day"
+      },
+      {
+        "kind": "attraction",
+        "slug": "rocky-valley",
+        "why": "a short stop on the way to Boscastle"
+      }
+    ]
+  },
+  "tips": [
+    "Have a rainy-day plan ready: King Arthur’s Great Halls, built in the 1930s, are in the village and open to visitors.",
+    "Check tide times and current access before planning a visit to Merlin’s Cave."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – Tintagel",
+      "url": "https://en.wikipedia.org/wiki/Tintagel",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/relation/5818328",
+      "licence": "ODbL"
+    }
+  ]
+}

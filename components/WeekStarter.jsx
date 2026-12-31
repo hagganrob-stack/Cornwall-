@@ -29,8 +29,9 @@ export default function WeekStarter({ towns, onDone }) {
     setState('busy');
     try {
       const places = await loadPlaces();
+      const items = await draftWeek(places, v);
       const before = getWeek();
-      setWeek({ ...v, items: draftWeek(places, v) });
+      setWeek({ ...v, items });
       if (before.items.length) toast({ text: 'New draft made', undo: () => setWeek(before) });
       setState('');
       if (onDone) onDone(); else router.push('/my-week/');

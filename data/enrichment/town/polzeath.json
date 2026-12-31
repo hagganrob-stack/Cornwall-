@@ -1,0 +1,74 @@
+{
+  "slug": "polzeath",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Polzeath has its shops on the seafront and its sand right across the road. It is a surf-and-bodyboard village through and through, with a Spar, surf shops and a few places to eat facing a flat, wide beach that shrinks to very little at high water.",
+    "It’s an easy place to spend a week with children who want to be in the sea all day. It is also a popular one, and in the school holidays you’ll be sharing it."
+  ],
+  "suits": [
+    "families who want to walk from bed to beach",
+    "surfers and bodyboarders",
+    "campers, with camping and caravan sites close to the sand"
+  ],
+  "thinkTwice": [
+    "The RNLI itself describes the beach as often extremely crowded, so don’t expect peace in August.",
+    "Rowdy late-night teenage parties on the beach led to a short police curfew in July 2022, and CCTV followed a year later. Ask your host about noise if you’re staying close to the front.",
+    "The road climbs steeply out of the village at both ends, which matters if you’re pushing a buggy back to a house on the hill."
+  ],
+  "onFoot": {
+    "text": "The main beach begins at the seafront, and Greenaway Beach is about a kilometre along the coast. A Spar, two surf shops and four restaurants and bars are mapped within a 15-minute walk.",
+    "source": 1
+  },
+  "parking": {
+    "text": "Eight parking areas are mapped within a kilometre, including Tristram Cliff Top Car Park about 400 m from the centre. The one at the top of the beach can flood on exceptionally high spring tides.",
+    "source": 0
+  },
+  "gettingAround": {
+    "text": "Rock is about 6 minutes’ drive, Port Isaac 14 and Wadebridge 16. Padstow looks close on a map but is about half an hour by road; the foot ferry from Rock saves you driving round the estuary. The Eden Project is about 47 minutes.",
+    "source": 2
+  },
+  "week": {
+    "slot": "A full-on beach week",
+    "text": "Plan your days round low tide, when there’s most sand. Swap to Daymer Bay when Polzeath is heaving, and keep one day for Padstow by ferry from Rock.",
+    "pairWith": [
+      {
+        "kind": "beach",
+        "slug": "daymer-bay",
+        "why": "a large sandy beach for a change of scene"
+      },
+      {
+        "kind": "beach",
+        "slug": "greenaway-beach",
+        "why": "a small beach between Polzeath and Daymer"
+      },
+      {
+        "kind": "town",
+        "slug": "rock",
+        "why": "for the ferry across to Padstow"
+      }
+    ]
+  },
+  "tips": [
+    "Check the tide table before parking at the top of the beach.",
+    "Dogs are restricted on the main beach from mid-May to the end of September, but no Council restriction is listed at Daymer Bay.",
+    "Look out to sea now and then, as dolphins are sometimes seen in the bay."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – Polzeath",
+      "url": "https://en.wikipedia.org/wiki/Polzeath",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/1595260024",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Wikipedia – Rock, Cornwall",
+      "url": "https://en.wikipedia.org/wiki/Rock,_Cornwall",
+      "licence": "CC BY-SA 4.0"
+    }
+  ]
+}

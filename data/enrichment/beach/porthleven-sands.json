@@ -1,0 +1,93 @@
+{
+  "slug": "porthleven-sands",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "A long, steep beach of golden sand and shingle runs east from Porthleven’s harbour towards Loe Bar. It’s a tremendous place to walk and to watch the sea throw itself about, and a bad place to swim.",
+    "This coast was once notorious for shipwrecks, and the harbour was built in the early 1800s as a refuge from it. Think of the beach as a big outdoor view with a very good walk through the middle, not as somewhere for inflatables."
+  ],
+  "expect": [
+    {
+      "title": "The walk to Loe Bar",
+      "text": "When the tide is out you can follow the shore all the way to the sandbar that holds back the Loe, Cornwall’s largest natural freshwater lake.",
+      "source": 0
+    },
+    {
+      "title": "Wild seas",
+      "text": "This is a rough stretch of coast, so on a stormy day there’s drama to watch from a safe distance.",
+      "source": 0
+    },
+    {
+      "title": "Porthleven harbour",
+      "text": "The beach starts beside the harbour, and several places to eat are mapped in the town.",
+      "source": 1
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Swimming",
+      "text": "Not recommended along here. The sea is rough and dangerous and the shingle shelves steeply.",
+      "source": 0
+    },
+    {
+      "label": "Lifeguards",
+      "text": "RNLI lifeguards patrol in season, but that doesn’t make it a swimming beach.",
+      "source": 3
+    },
+    {
+      "label": "Dogs",
+      "text": "Not allowed from 1 July to 31 August between 10am and 6pm.",
+      "source": 2
+    },
+    {
+      "label": "Parking and toilets",
+      "text": "The Parc-An-Als car park is mapped next to the beach, with public toilets about 250 metres away.",
+      "source": 1
+    }
+  ],
+  "week": {
+    "slot": "A walk before lunch",
+    "text": "Set off along the sand at low tide, turn round at Loe Bar and be back in Porthleven when you’re hungry. In rough weather, stay on the path and off the beach.",
+    "pairWith": [
+      {
+        "kind": "beach",
+        "slug": "loe-bar",
+        "why": "the turning point of the walk"
+      },
+      {
+        "kind": "town",
+        "slug": "porthleven",
+        "why": "for lunch by the harbour"
+      },
+      {
+        "kind": "attraction",
+        "slug": "coronation-park",
+        "why": "in Helston, for children who want to play"
+      }
+    ]
+  },
+  "tips": [
+    "Check the tide before walking to Loe Bar along the shore.",
+    "Keep back from the water: on a steep beach, waves can run up further than you expect.",
+    "Bring boots or trainers for the shingle."
+  ],
+  "sources": [
+    {
+      "label": "Visit Cornwall",
+      "url": "https://www.visitcornwall.com/things-to-do/beaches/porthleven-beach"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/25382323",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    },
+    {
+      "label": "RNLI",
+      "url": "https://rnli.org/find-my-nearest/lifeguarded-beaches/porthleven-beach"
+    }
+  ]
+}

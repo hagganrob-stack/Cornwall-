@@ -1,0 +1,89 @@
+{
+  "slug": "mousehole-beach",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "At low tide two small patches of sand appear inside the harbour walls at Mousehole. At high tide they’re gone. In between you have a snug little beach with a fishing village wrapped around it.",
+    "It isn’t somewhere to spend a whole day with a windbreak. It’s for an hour of digging while someone fetches coffee, with the lanes, cafés and rock pool to fill the rest of the visit."
+  ],
+  "expect": [
+    {
+      "title": "Harbour sand",
+      "text": "Two little beaches inside the quays, reachable only when the tide is out.",
+      "source": 0
+    },
+    {
+      "title": "Mousehole Rock Pool",
+      "text": "A natural tidal pool where keen swimmers go for a sea dip, sometimes with seals out in the bay.",
+      "source": 0
+    },
+    {
+      "title": "The pebble beach",
+      "text": "A long stretch of pebbles runs from the village towards Penlee Point.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Tide",
+      "text": "Check it before you travel, because there’s no sand at high water.",
+      "source": 0
+    },
+    {
+      "label": "Parking",
+      "text": "There are car parks in and around the harbour, including one right beside the beach, and some parking on the road into the village.",
+      "source": 0
+    },
+    {
+      "label": "Bus",
+      "text": "Penzance has a good bus service to the village, which saves driving in.",
+      "source": 0
+    },
+    {
+      "label": "Dogs",
+      "text": "Not allowed between 10am and 6pm from 1 July to 31 August.",
+      "source": 1
+    },
+    {
+      "label": "Lifeguards",
+      "text": "None are listed for the harbour or the rock pool.",
+      "source": null
+    }
+  ],
+  "week": {
+    "slot": "A couple of hours around low tide",
+    "text": "It fits neatly into a day around Penzance and Newlyn. Go to the beach first if the tide is out, or have lunch first and wait for it to drop.",
+    "pairWith": [
+      {
+        "kind": "town",
+        "slug": "newlyn",
+        "why": "the next town up the road"
+      },
+      {
+        "kind": "attraction",
+        "slug": "penlee-house-gallery-and-museum",
+        "why": "a gallery and museum in Penzance"
+      },
+      {
+        "kind": "attraction",
+        "slug": "penzance-promenade",
+        "why": "for a flat walk by the sea"
+      }
+    ]
+  },
+  "tips": [
+    "Come by bus from Penzance on a busy day.",
+    "Bring a bucket and spade and leave the bodyboards behind.",
+    "Tidal pools can be slippery, so take care getting in and out."
+  ],
+  "sources": [
+    {
+      "label": "Visit Cornwall",
+      "url": "https://www.visitcornwall.com/things-to-do/beaches/mousehole-harbour-and-beach"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    }
+  ]
+}

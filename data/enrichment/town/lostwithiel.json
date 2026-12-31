@@ -1,0 +1,68 @@
+{
+  "slug": "lostwithiel",
+  "written": "2026-12-31",
+  "overview": [
+    "For a time in the Middle Ages, Lostwithiel was the most important town in Cornwall. It’s far quieter now: a small riverside place with an early 14th-century bridge, the remains of a Stannary Palace and Restormel Castle about a mile up the valley.",
+    "Base yourself here if you want to be central rather than coastal. The Eden Project is about 12 minutes’ drive, Lanhydrock nine and Fowey 14, and the railway station is just across the bridge. You’ll come home to a proper little town, not a resort."
+  ],
+  "suits": [
+    "visitors using the train, with a station in the town itself",
+    "people who prefer castles, gardens and history to sand",
+    "couples or families who want to reach both coasts"
+  ],
+  "thinkTwice": [
+    "There’s no beach within about three miles, so a day on the sand means driving, most likely to Par, about 11 minutes away.",
+    "Few places to stay are mapped here, so start looking early.",
+    "It’s a small town, with around nine places to eat within a 15-minute walk and one supermarket."
+  ],
+  "onFoot": {
+    "text": "A Co-op, a pharmacy and several playgrounds are all close to the centre. The nine or so mapped places to eat include two Indian restaurants and a few pubs. You can walk to the medieval bridge, the local museum in the Guildhall and the Shirehall Moor nature reserve south of town.",
+    "source": 1
+  },
+  "parking": {
+    "text": "Old Cattle Market Car Park is about 100 yards from the centre. There are several other mapped parking areas around it, not all of them public, so check the signs.",
+    "source": 1
+  },
+  "gettingAround": {
+    "text": "One or two trains an hour stop here on the line between Plymouth and Penzance. By car, allow about 32 minutes to Looe, 39 to Newquay, 41 to Padstow and just over an hour to St Ives.",
+    "source": 0
+  },
+  "week": {
+    "slot": "A central week",
+    "text": "Pick a direction each morning. South for Fowey, west for Eden, north for Lanhydrock and Cardinham Woods. Restormel Castle is only about four minutes’ drive, so it slots into an afternoon when you’ve run out of energy for anything bigger.",
+    "pairWith": [
+      {
+        "kind": "attraction",
+        "slug": "restormel-castle",
+        "why": "the town’s own castle, just up the river"
+      },
+      {
+        "kind": "attraction",
+        "slug": "national-trust-lanhydrock-house-and-garden",
+        "why": "a country house and garden nearby"
+      },
+      {
+        "kind": "town",
+        "slug": "fowey",
+        "why": "the harbour town at the river’s mouth"
+      }
+    ]
+  },
+  "tips": [
+    "Look up the summer carnival and the autumn food festivals if you’d like your week to coincide with one.",
+    "Take the train for one of your days out to save on parking."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – Lostwithiel",
+      "url": "https://en.wikipedia.org/wiki/Lostwithiel",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/relation/5847019",
+      "licence": "ODbL"
+    }
+  ],
+  "reviewedByRob": false
+}

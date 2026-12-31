@@ -1,0 +1,68 @@
+{
+  "slug": "portreath",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Portreath grew up shipping copper ore, and the harbour from those days still sits beside the beach. Around it you’ll find a Costcutter, a bakery, several pubs and three playgrounds, so a week here needs less planning than in most small coves.",
+    "It’s also where the Coast to Coast cycle route sets off for the south coast, 15 miles away along old tramway lines."
+  ],
+  "suits": [
+    "cyclists and families with bikes",
+    "families who want a beach with pubs and a bakery close by",
+    "visitors planning days in both Truro and St Ives"
+  ],
+  "thinkTwice": [
+    "Rainy-day choices in the village are few, so you’ll be driving inland to the mining museums.",
+    "Dogs are restricted on the main beach in July and August.",
+    "Padstow, Bude and the north are a long way off: about 50 minutes to Padstow and nearly an hour and a half to Bude."
+  ],
+  "onFoot": {
+    "text": "Portreath Beach is about 500 m from the mapped centre and has seasonal lifeguards; little Amy’s Cove is about the same distance. A Costcutter, a bakery and six pubs and cafés are within a 15-minute walk.",
+    "source": 1
+  },
+  "parking": {
+    "text": "Three parking areas are mapped within a kilometre, the nearest about 200 m from the centre. An overflow car park is marked about 750 m away.",
+    "source": 1
+  },
+  "gettingAround": {
+    "text": "Porthtowan is about 11 minutes’ drive, Gwithian 12, Truro 26 and St Ives and Penzance about half an hour. The Eden Project is just over 50 minutes. Redruth is the nearest station.",
+    "source": 1
+  },
+  "week": {
+    "slot": "A bikes-and-beach week",
+    "text": "Do the cycle route on a dry, cool day, going only as far as everyone’s legs allow. The rest of the week splits neatly between the beach, Godrevy and one trip west to St Ives.",
+    "pairWith": [
+      {
+        "kind": "attraction",
+        "slug": "national-trust-godrevy",
+        "why": "National Trust coast to the west"
+      },
+      {
+        "kind": "attraction",
+        "slug": "national-trust-east-pool-mine",
+        "why": "the mining story, inland"
+      },
+      {
+        "kind": "town",
+        "slug": "gwithian",
+        "why": "a village by a much longer beach"
+      }
+    ]
+  },
+  "tips": [
+    "You don’t have to ride the whole trail: turn round when you’ve had enough.",
+    "Look out at low water for traces of the first quay, which sometimes show when the sea strips the sand away."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – Portreath",
+      "url": "https://en.wikipedia.org/wiki/Portreath",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/relation/5869799",
+      "licence": "ODbL"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "slug": "constantine-bay",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Stay at Constantine Bay and you can choose between two large sandy beaches, Constantine and Treyarnon, each about a kilometre from the village. Booby’s Bay is just beyond, and all three have seasonal lifeguards and no Council dog restriction listed.",
+    "There isn’t much of a village to go with them. It’s a place for surfing, golf, walking and cooking your own supper."
+  ],
+  "suits": [
+    "surfers who want a choice of beaches",
+    "dog owners visiting in high summer",
+    "golfers, with Trevose Golf Club right here"
+  ],
+  "thinkTwice": [
+    "Eating out mostly means driving. The one restaurant mapped within a 15-minute walk is The Pig, over at Harlyn.",
+    "There’s a beach shop, but the nearest supermarket is in Padstow, about 11 minutes away by car.",
+    "Few places to stay are mapped beyond two holiday parks and a hostel, so start looking for a cottage early."
+  ],
+  "onFoot": {
+    "text": "Constantine Bay and Treyarnon beaches are each about a kilometre away. Gary’s Beach Shop is about 800 m from the centre, and a playground is mapped about 300 m off.",
+    "source": 1
+  },
+  "parking": {
+    "text": "Eight parking areas are mapped within a kilometre, the closest about 170 m from the centre, but none has a name on the map. Check which are public before you leave the car.",
+    "source": 1
+  },
+  "gettingAround": {
+    "text": "Harlyn is about 4 minutes’ drive, Porthcothan 7 and Padstow 11. Allow about half an hour to Newquay and 45 minutes to Truro or the Eden Project. Newquay has the closest station.",
+    "source": 1
+  },
+  "week": {
+    "slot": "A surf, dog and golf week",
+    "text": "Most days will be beach days. Break them up with Trevose Head on a clear morning, the National Trust’s Carnewas at Bedruthan another day, and Padstow when it rains or nobody wants to cook.",
+    "pairWith": [
+      {
+        "kind": "beach",
+        "slug": "treyarnon-beach",
+        "why": "the neighbouring sandy beach"
+      },
+      {
+        "kind": "attraction",
+        "slug": "trevose-head-lighthouse",
+        "why": "the headland to the north"
+      },
+      {
+        "kind": "attraction",
+        "slug": "national-trust-carnewas-at-bedruthan",
+        "why": "National Trust coast to the south"
+      }
+    ]
+  },
+  "tips": [
+    "Stick to the marked paths through the dunes, which are being worn away by visitors’ feet.",
+    "A public path crosses the golf course to St Constantine’s Well; watch out for golfers."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – Constantine Bay",
+      "url": "https://en.wikipedia.org/wiki/Constantine_Bay",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/1745986253",
+      "licence": "ODbL"
+    }
+  ]
+}

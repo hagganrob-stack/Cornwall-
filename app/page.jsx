@@ -12,6 +12,8 @@ import SunMap from '../components/SunMap';
 import TodayPanel from '../components/TodayPanel';
 import WeekStarter from '../components/WeekStarter';
 import Waves from '../components/Waves';
+import { weeks } from '../lib/weeks';
+import { walks } from '../lib/walks';
 import { Container, SectionHeading } from '../components/Blocks';
 
 const FEATURED = ['porthcurno', 'kynance-cove', 'summerleaze-beach', 'godrevy-beach', 'sennen-cove', 'porthgwidden-beach'];
@@ -106,6 +108,13 @@ export default function Home() {
         </div>
       </Container>
 
+      <Container className="mt-24 sm:mt-28">
+        <SectionHeading action={<Link href="/weeks/" className="link-arrow !text-base">All six weeks</Link>}>Or borrow a ready-made week</SectionHeading>
+        <div className="scroller -mx-4 gap-4 px-4 sm:mx-0 sm:grid sm:grid-cols-2 sm:gap-5 sm:px-0 lg:grid-cols-3">
+          {weeks.map((w) => <Tile key={w.slug} className="w-[78vw] sm:w-auto min-h-[330px]" href={`/weeks/${w.slug}/`} title={w.short} sub={`Seven days from ${w.town.name}`} img={w.img} />)}
+        </div>
+      </Container>
+
       <section className="mt-28 bg-atlantic-950 text-white">
         <div className="grid lg:grid-cols-[1fr_1.15fr]">
           <div className="relative min-h-[340px] overflow-hidden lg:min-h-[640px]">
@@ -130,6 +139,15 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      <Container className="mt-24 sm:mt-28">
+        <SectionHeading action={<Link href="/guides/" className="link-arrow !text-base">All guides and tools</Link>}>Settle the big questions</SectionHeading>
+        <ul className="grid grid-cols-1 gap-x-12 md:grid-cols-2">
+          {[['/where-to-stay/', 'Where should we stay?', 'A few questions, then three towns with reasons.'], ['/months/', 'When should we go?', 'Weather, crowds and dog rules, month by month.'], ['/raining/', 'It’s raining, now what?', 'Indoor places near you that should be open.'], ['/walks/', 'Shall we walk?', `${walks.length} coast path walks with the hills drawn in.`], ['/compare/', 'This beach or that one?', 'Put up to three side by side.'], ['/events/', 'Anything on?', 'Festivals, regattas and feast days for 2027.']].map(([h, t, d]) => (
+            <li key={h} className="border-t border-atlantic-950/15"><Link href={h} className="group block py-6 text-atlantic-950 no-underline hover:text-atlantic-950"><span className="font-[family-name:var(--font-display)] text-[2rem] leading-tight group-hover:text-seaglass-600 sm:text-4xl">{t}</span><span className="mt-1 block text-[17px] text-atlantic-950/75">{d}</span></Link></li>
+          ))}
+        </ul>
+      </Container>
 
       <Container className="mt-24 sm:mt-28">
         <div id="regions" />

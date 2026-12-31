@@ -1,0 +1,69 @@
+{
+  "slug": "zennor",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "One pub, one church, one guesthouse next door to the pub, and a lot of granite and sea. Zennor is a base for people who want to be out walking by day and off the main holiday trail at night.",
+    "It sits about 110 metres above the sea on the B3306 between St Ives and Land’s End. The church has a medieval bench end carved with a mermaid, who is said to have lured away a local singer, and D. H. Lawrence finished Women in Love while living nearby during the First World War."
+  ],
+  "suits": [
+    "walkers and readers who want a quiet village",
+    "couples happy to eat at the same pub more than once",
+    "people interested in ancient sites, with several within about 15 minutes’ drive"
+  ],
+  "thinkTwice": [
+    "There’s no food shop mapped in the village: the nearest supermarkets are around St Ives, about 12 minutes’ drive away.",
+    "The Tinners Arms is the only place to eat mapped within a 15-minute walk, so you’ll be driving on the other nights.",
+    "The small coves nearby lie below cliffs that rise more than 60 metres, so don’t picture an easy stroll to the sand with a pushchair."
+  ],
+  "onFoot": {
+    "text": "The Tinners Arms and St Senara’s Church are in the village. Pendour and Porthzennor coves are under a kilometre away on the map, but the cliffs matter more than the distance. For a shop, pharmacy or playground you’ll need the car.",
+    "source": 1
+  },
+  "parking": {
+    "text": "One car park is mapped, about 100 metres from the middle of the village. With no others nearby, check that wherever you stay has a space of its own.",
+    "source": 1
+  },
+  "gettingAround": {
+    "text": "There’s no station: St Ives (about 12 minutes’ drive) and Penzance (about 18) are the nearest useful ones. Pendeen is about 14 minutes west along the coast road, and Truro about 48.",
+    "source": 1
+  },
+  "week": {
+    "slot": "A week on the wild side of St Ives",
+    "text": "Mix coast walks with short drives to the moorland monuments, then use St Ives for beaches, shopping and wet days.",
+    "pairWith": [
+      {
+        "kind": "town",
+        "slug": "st-ives",
+        "why": "sandy beaches, shops and plenty of choice for dinner"
+      },
+      {
+        "kind": "attraction",
+        "slug": "men-an-tol",
+        "why": "ancient stones that pair well with nearby Lanyon Quoit"
+      },
+      {
+        "kind": "attraction",
+        "slug": "chysauster-ancient-village",
+        "why": "a settlement that was lived in during Roman times"
+      }
+    ]
+  },
+  "tips": [
+    "Do a proper food shop in St Ives or Penzance on the way in.",
+    "Look for the mermaid bench end in the church before you hear the story in the pub.",
+    "Pack for wind: the village and the headland are both high and close to the sea."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – Zennor",
+      "url": "https://en.wikipedia.org/wiki/Zennor",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/29171765",
+      "licence": "ODbL"
+    }
+  ]
+}

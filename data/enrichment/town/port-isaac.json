@@ -1,0 +1,68 @@
+{
+  "slug": "port-isaac",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "If you watched Doc Martin, you already know Port Isaac: it played Portwenn for ten series. Away from the cameras it is still a fishing village, with boats landing crab and lobster on the Platt and narrow streets of 18th- and 19th-century houses behind.",
+    "A week here is about the village itself, good seafood and the coast path. For a big sandy beach you’ll be getting in the car."
+  ],
+  "suits": [
+    "Doc Martin and Fisherman’s Friends fans",
+    "people who plan holidays around seafood",
+    "walkers who want the coast path straight from the village"
+  ],
+  "thinkTwice": [
+    "The only beach listed within 5 km is small Port Gaverne, next door. For wide sand and lifeguards, Polzeath is about 14 minutes’ drive.",
+    "The old streets are very narrow, one alley famously so at 18 inches, so think about pushchairs, luggage and where the car will go before you book.",
+    "There’s no pharmacy mapped in the village and the nearest towns, Wadebridge and Camelford, are about ten miles away."
+  ],
+  "onFoot": {
+    "text": "Port Gaverne Beach is about 500 m away. A Co-op, a pasty shop and a dozen places to eat are mapped within a 15-minute walk, with several of them specialising in fish.",
+    "source": 1
+  },
+  "parking": {
+    "text": "New Road Car Park (about 99 spaces) is the closer of the two named car parks, about 150 m from the mapped centre. Main Car Park, with 100 or more spaces, is about 650 m away.",
+    "source": 1
+  },
+  "gettingAround": {
+    "text": "Allow about 14 minutes’ drive to Polzeath, 18 to Wadebridge, 25 to Tintagel and 32 to Padstow, which is on the other side of the Camel estuary. The Eden Project is about 50 minutes. No station is mapped nearby.",
+    "source": 1
+  },
+  "week": {
+    "slot": "A week by a fishing harbour",
+    "text": "Spend unhurried mornings in the village, then use the car for a Polzeath beach day, a Tintagel day and a trip to Padstow. Clear, dry days are the ones to keep for the coast path.",
+    "pairWith": [
+      {
+        "kind": "beach",
+        "slug": "port-gaverne-beach",
+        "why": "the small neighbouring cove"
+      },
+      {
+        "kind": "town",
+        "slug": "polzeath",
+        "why": "for surf and a proper sandy beach"
+      },
+      {
+        "kind": "attraction",
+        "slug": "tintagel-castle",
+        "why": "an easy day out up the coast"
+      }
+    ]
+  },
+  "tips": [
+    "Ask your host exactly where you can unload and where you can leave the car.",
+    "Look for Temple Bar, the alley locals call Squeeze-belly, once listed by Guinness as the narrowest thoroughfare anywhere."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – Port Isaac",
+      "url": "https://en.wikipedia.org/wiki/Port_Isaac",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/280487798",
+      "licence": "ODbL"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "slug": "passage-cove-sand-and-shingle-tidal-area",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "This is the little beach at Helford Passage, on the north bank of the Helford estuary. It’s sand and shingle, about 100 metres long, and the tide decides how much of it there is. A 300-year-old pub, the Ferry Boat Inn, stands right beside it.",
+    "You come here for boats and the river more than for the beach: watching the small ferry cross to Helford village, launching a small boat or walking to the gardens nearby. It’s sheltered and pretty, but it isn’t a bucket-and-spade day out."
+  ],
+  "expect": [
+    {
+      "title": "The passenger ferry",
+      "text": "A small ferry crosses the river from here to Helford village on the south side.",
+      "source": 0
+    },
+    {
+      "title": "On the water",
+      "text": "It’s a favourite launching place for small boats, and there are boats to hire in the village.",
+      "source": 0
+    },
+    {
+      "title": "The path to the gardens",
+      "text": "The coast path leads east along the estuary to Trebah and Glendurgan, both known for their sub-tropical planting.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Tide",
+      "text": "The beach is a low-tide one, so check before you bring the buckets.",
+      "source": 0
+    },
+    {
+      "label": "Parking",
+      "text": "The nearest mapped car park is marked for the inn’s residents only. Work out where you’ll leave the car before you set off.",
+      "source": 1
+    },
+    {
+      "label": "Boats",
+      "text": "It’s a busy launching spot, so keep swimmers and paddlers clear of anything coming in or out.",
+      "source": 0
+    },
+    {
+      "label": "Lifeguards and toilets",
+      "text": "Neither is listed for the beach.",
+      "source": null
+    }
+  ],
+  "week": {
+    "slot": "Half a day with a garden or a ferry ride",
+    "text": "Choose one of the big gardens in the morning, then walk along the river for a drink and a paddle. If the ferry is running, the trip over to Helford is an outing in itself.",
+    "pairWith": [
+      {
+        "kind": "attraction",
+        "slug": "glendurgan",
+        "why": "a sub-tropical garden along the path"
+      },
+      {
+        "kind": "town",
+        "slug": "helford",
+        "why": "the village across the river"
+      },
+      {
+        "kind": "beach",
+        "slug": "trebah",
+        "why": "another beach along the estuary"
+      }
+    ]
+  },
+  "tips": [
+    "Check that the ferry is running before you plan around it, as weather and season can both stop it.",
+    "Bring shoes for the shingle."
+  ],
+  "sources": [
+    {
+      "label": "Visit Cornwall",
+      "url": "https://www.visitcornwall.com/things-to-do/beaches/helford-passage-beach"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/52999083",
+      "licence": "ODbL"
+    }
+  ]
+}

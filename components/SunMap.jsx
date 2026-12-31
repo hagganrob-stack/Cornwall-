@@ -6,7 +6,9 @@ import CoastBase from './CoastBase';
 import SaveButton from './SaveButton';
 import Icon from './Icons';
 import { sunPosition, sunTimes, at, clock, todayISO, niceDate, facesSun, sheltered, compassName, COMPASS } from '../lib/sun';
-import { inMonth, hour } from '../lib/dogs';
+import { inMonth, hours } from '../lib/dogs';
+import { useWeather } from '../lib/useWeather';
+import { MetCredit } from './Forecast';
 
 const W = 1200, H = 1120;
 const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
@@ -31,6 +33,18 @@ export default function SunMap({ rows, labels }) {
   const [active, setActive] = useState(null);
   const [playing, setPlaying] = useState(false);
   const wrap = useRef(null);
+  // Live wind: the average of the ten forecast points for this hour, used until someone picks a direction.
+  const weather = useWeather();
+  const live = useMemo(() => {
+    if (!weather) return null;
+    const h = Math.floor(Date.now() / 3600e3);
+    const now = weather.points.filter(Boolean).map((p) => p.hours.find((x) => x[0] === h) || p.hours[0]).filter(Boolean);
+    if (!now.length) return null;
+    const sum = (f) => now.reduce((t, x) => t + f(x), 0) / now.length;
+    const from = (Math.atan2(sum((x) => x[3] * Math.sin((x[2] * Math.PI) / 180)), sum((x) => x[3] * Math.cos((x[2] * Math.PI) / 180))) * 180) / Math.PI;
+    return { from: (Math.round(from / 45) * 45 + 360) % 360, mph: Math.round(sum((x) => x[3])), temp: Math.round(sum((x) => x[1])) };
+  }, [weather]);
+  useEffect(() => { if (live) setWind(live.from); }, [live]);
 
   useEffect(() => {
     const d = todayISO(), t = sunTimes(d);
@@ -113,13 +127,13 @@ export default function SunMap({ rows, labels }) {
               </>
             ) : lens === 'wind' ? (
               <div className="mt-4">
-                <p className="mb-2 text-[15px] text-white/85">Wind coming from the…</p>
+                <p className="mb-2 text-[15px] text-white/85">{live ? `Right now it’s blowing ${live.mph} mph from the ${compassName(live.from)}. Try another direction:` : 'Wind coming from the…'}</p>
                 <div role="radiogroup" aria-label="Wind direction" className="grid max-w-[380px] grid-cols-4 gap-2">
                   {COMPASS.map((c, i) => (
                     <button key={c} type="button" role="radio" aria-checked={wind === i * 45} onClick={() => setWind(i * 45)} className={`h-11 rounded-xl text-[15px] font-semibold ${wind === i * 45 ? 'bg-seaglass-300 text-atlantic-950' : 'bg-white/12 hover:bg-white/22'}`}>{c.split('-').map((x) => x[0].toUpperCase() + (c.includes('-') ? '' : x.slice(1))).join('')}</button>
                   ))}
                 </div>
-                <p className="mt-3 text-[14px] text-white/80">Check today’s on the <a href="https://www.metoffice.gov.uk/weather/forecast/gbumumz5g" rel="noopener" target="_blank" className="text-inherit hover:text-white">Met Office forecast</a>.</p>
+                {live ? <p className="mt-3 text-[14px] text-white/80"><MetCredit className="text-inherit hover:text-white" />, <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener" target="_blank" className="text-inherit hover:text-white">CC BY 4.0</a>. Averaged across ten places.</p> : <p className="mt-3 text-[14px] text-white/80">Check today’s on the <a href="https://www.metoffice.gov.uk/weather/forecast/gbumumz5g" rel="noopener" target="_blank" className="text-inherit hover:text-white">Met Office forecast</a>.</p>}
               </div>
             ) : (
               <div className="mt-4">
@@ -175,7 +189,7 @@ export default function SunMap({ rows, labels }) {
             <div data-card className="absolute z-20 w-[240px] rounded-2xl bg-white p-4 text-atlantic-950 shadow-2xl" style={{ left: `clamp(0px, calc(${(active.x / W) * 100}% - ${active.x > W * 0.62 ? 260 : active.x < W * 0.3 ? -22 : 120}px), calc(100% - 240px))`, top: `calc(${(active.y / H) * 100}% ${active.y > H * 0.55 ? '- 26px' : '+ 24px'})`, transform: active.y > H * 0.55 ? 'translateY(-100%)' : 'none' }}>
               <Link href={`/beaches/${active.s}/`} className="font-[family-name:var(--font-display)] text-xl leading-tight text-atlantic-950">{active.n}</Link>
               <p className="mt-1 text-[14px] text-atlantic-950/70">Near {active.t}{active.f != null ? `, faces ${compassName(active.f)}` : ''}</p>
-              <p className="mt-1 text-[14px] text-atlantic-950/70">{active.dog ? `${active.dog.type === 'leads' ? 'Dogs on leads' : 'No dogs'} ${niceDate(`2027-${active.dog.from}`, { day: 'numeric', month: 'short' })} to ${niceDate(`2027-${active.dog.to}`, { day: 'numeric', month: 'short' })}, ${hour(active.dog.hf)} to ${hour(active.dog.ht)}` : 'No Council dog restriction'}</p>
+              <p className="mt-1 text-[14px] text-atlantic-950/70">{active.dog ? `${active.dog.type === 'leads' ? 'Dogs on leads' : 'No dogs'} ${niceDate(`2027-${active.dog.from}`, { day: 'numeric', month: 'short' })} to ${niceDate(`2027-${active.dog.to}`, { day: 'numeric', month: 'short' })}${hours(active.dog)}` : 'No Council dog restriction'}</p>
             </div>
           ) : null}
         </div>

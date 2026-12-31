@@ -1,0 +1,68 @@
+{
+  "slug": "mawgan-porth",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "At Mawgan Porth a river valley opens on to a big sandy beach with dunes behind it and cliffs at either end. The settlement is small, but it has the holiday basics: a shop, a pub, a few restaurants, and hotels as well as campsites.",
+    "Its position is its other strength. Newquay and Padstow are each around 20 minutes’ drive, so you can sleep somewhere small and still have two busy towns for days out."
+  ],
+  "suits": [
+    "families who want a surf beach without staying in a big resort",
+    "mixed groups, as there are hotels, holiday parks and campsites",
+    "people splitting their time between Newquay and Padstow"
+  ],
+  "thinkTwice": [
+    "There’s a village shop, but the closest supermarket and pharmacy on the map are more than 5 km away.",
+    "Evening choices are limited, with about five places to eat mapped within a 15-minute walk.",
+    "The far west is a stretch: about an hour each way to St Ives or Penzance."
+  ],
+  "onFoot": {
+    "text": "The beach is about 400 m from the centre, with RNLI lifeguards in season. The Cornish Fresh shop is about 100 m away, and The Merrymoor Inn, Catch and Dough Donnys are among the places to eat nearby.",
+    "source": 1
+  },
+  "parking": {
+    "text": "Six parking areas are mapped within a kilometre, with the nearest right in the centre of the village. In peak weeks, staying somewhere with its own parking saves you the hunt.",
+    "source": 1
+  },
+  "gettingAround": {
+    "text": "Bedruthan is about 4 minutes’ drive, St Mawgan 6, Newquay 17 and Padstow 20. The Eden Project is just under 40 minutes. Newquay has the nearest station.",
+    "source": 1
+  },
+  "week": {
+    "slot": "A beach week between two towns",
+    "text": "Give the beach the calm, sunny days. Save Newquay’s zoo and aquarium for wet ones, and fit Bedruthan in around the tides on the beach, since it’s so close.",
+    "pairWith": [
+      {
+        "kind": "attraction",
+        "slug": "national-trust-carnewas-at-bedruthan",
+        "why": "National Trust coast up the road"
+      },
+      {
+        "kind": "attraction",
+        "slug": "the-japanese-garden",
+        "why": "a calm hour inland at St Mawgan"
+      },
+      {
+        "kind": "beach",
+        "slug": "watergate-beach",
+        "why": "a larger stretch of sand to the south"
+      }
+    ]
+  },
+  "tips": [
+    "Ask how far your campsite or holiday park is from the sand, as some are nearer than others.",
+    "No Council dog restriction is listed for the beach here, which is useful in high summer."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – Mawgan Porth",
+      "url": "https://en.wikipedia.org/wiki/Mawgan_Porth",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/10701492534",
+      "licence": "ODbL"
+    }
+  ]
+}

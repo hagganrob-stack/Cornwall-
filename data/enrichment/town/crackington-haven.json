@@ -1,0 +1,69 @@
+{
+  "slug": "crackington-haven",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Crackington Haven is a handful of buildings at the head of a cove: a pub, two cafés and a beach, with a headland on either side. The cliffs are known for their folded layers of rock, which is why geology students turn up alongside the walkers.",
+    "It makes a slow, walking-boots sort of week. High Cliff, the tallest in Cornwall at 735 feet, is only a mile south of the village."
+  ],
+  "suits": [
+    "walkers who want cliffs at the door",
+    "couples or families happy with one beach and one pub",
+    "anyone curious about rocks and cliffs"
+  ],
+  "thinkTwice": [
+    "You’ll need the car for almost everything. The nearest supermarkets are in Bude, about 20 minutes’ drive away, and the closest general store is about 1.7 km from the cove.",
+    "This is the only beach listed within 5 km, and it is stony until the tide drops, so small children may be waiting for their sand.",
+    "It’s a long way from the rest of Cornwall: more than an hour to the Eden Project, Truro or Newquay."
+  ],
+  "onFoot": {
+    "text": "The beach is about 400 m from the middle of the village and has lifeguards in season. The Coombe Barton Inn, The Cabin Cafe and The Haven Beach Shop & Cafe are all mapped within a 15-minute walk.",
+    "source": 1
+  },
+  "parking": {
+    "text": "Two car parks are mapped close to the cove. The named one is Burden Trust Car Park, about 200 m from the village centre.",
+    "source": 1
+  },
+  "gettingAround": {
+    "text": "Boscastle is about 13 minutes’ drive, Bude 20 and Tintagel 25; Padstow takes about 50. No railway station is mapped within 20 miles.",
+    "source": 1
+  },
+  "week": {
+    "slot": "A walking week by one small cove",
+    "text": "Plan beach time around low water and use the rest of the tide for walking. On a day when the wind is up, Boscastle and its museum make an easy trip along the coast.",
+    "pairWith": [
+      {
+        "kind": "town",
+        "slug": "boscastle",
+        "why": "a harbour village with more places to eat"
+      },
+      {
+        "kind": "attraction",
+        "slug": "the-museum-of-witchcraft-and-magic",
+        "why": "somewhere indoors when the weather turns"
+      },
+      {
+        "kind": "attraction",
+        "slug": "penhallam-manor",
+        "why": "a historic site to visit away from the sea"
+      }
+    ]
+  },
+  "tips": [
+    "Do a full supermarket shop on the way in.",
+    "Leave the pebbles where they are: signs at the beach warn that taking stones can lead to prosecution.",
+    "Keep children and dogs well back from the edge on the clifftop paths."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – Crackington Haven",
+      "url": "https://en.wikipedia.org/wiki/Crackington_Haven",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/33796011",
+      "licence": "ODbL"
+    }
+  ]
+}

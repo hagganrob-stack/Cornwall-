@@ -1,0 +1,68 @@
+{
+  "slug": "widemouth-bay",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "You stay at Widemouth Bay for the beach. It is a wide sweep of sand about three miles south of Bude, with surf schools working on it and lifeguards in summer, and most of what’s around it is there for holidaymakers: hotels, campsites and caravan parks.",
+    "Don’t picture a fishing harbour. The village is mostly bungalows built in the last century, so the charm is in the bay itself, and Bude, a few minutes up the road, does the shopping and the evenings out."
+  ],
+  "suits": [
+    "families who want to be on a big sandy beach early and late",
+    "first-time surfers, with several schools teaching here",
+    "campers and caravanners"
+  ],
+  "thinkTwice": [
+    "The nearest mapped food shop is about 2.7 km away and the closest supermarket is in Bude, so stock up when you arrive.",
+    "Very little is mapped for eating out: the Bay View Inn is the one place shown within a 15-minute walk, although there are cafés around the beach too.",
+    "Dogs are restricted on Widemouth Sands from mid-May to the end of September."
+  ],
+  "onFoot": {
+    "text": "Widemouth Sands is about 400 m from the middle of the village. For food there are several cafés on and near the beach, plus a pub up on the hill behind.",
+    "source": 0
+  },
+  "parking": {
+    "text": "Five parking areas are mapped within a kilometre, the closest about 200 m from the centre of the village. None of them is named on the map, so follow the signs for the beach.",
+    "source": 1
+  },
+  "gettingAround": {
+    "text": "Bude is about 7 minutes’ drive, Crackington Haven 16 and Boscastle 22. Further afield, allow about 55 minutes to Padstow and just over an hour to the Eden Project. No station is mapped within 20 miles.",
+    "source": 1
+  },
+  "week": {
+    "slot": "A surf-and-sand week",
+    "text": "Book a surf lesson for the first couple of days, so there’s still time to practise. Save Bude for a grey day or an evening, and head south along the coast to Crackington Haven and Boscastle when you want a change from sand.",
+    "pairWith": [
+      {
+        "kind": "town",
+        "slug": "bude",
+        "why": "for supermarkets, places to eat and the canal"
+      },
+      {
+        "kind": "town",
+        "slug": "crackington-haven",
+        "why": "a much smaller cove with dramatic folded cliffs"
+      },
+      {
+        "kind": "attraction",
+        "slug": "penhallam-manor",
+        "why": "a historic stop away from the beach"
+      }
+    ]
+  },
+  "tips": [
+    "The waves are often gentle enough for learners but can also be big, so ask the lifeguards or a surf school about conditions first.",
+    "If you’re bringing a dog in summer, head for Compass Cove or Middle Beach in Bude, where no Council restriction is listed."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – Widemouth Bay",
+      "url": "https://en.wikipedia.org/wiki/Widemouth_Bay",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/33795979",
+      "licence": "ODbL"
+    }
+  ]
+}

@@ -16,6 +16,18 @@ const PAGES = [
   ['Free things to do', '/things-to-do/free/', 'free cheap'],
   ['Sunday roasts', '/food-and-drink/sunday-roast/', 'roast sunday pub'],
   ['Places to eat with sea views', '/food-and-drink/sea-views/', 'sea view restaurant'],
+  ['Ready-made weeks', '/weeks/', 'itinerary plan toddlers teenagers dog budget winter car'],
+  ['Coast path walks', '/walks/', 'walk hike walking coast path'],
+  ['When to go', '/months/', 'month weather season when january february march april may june july august september october november december'],
+  ['Where should we stay?', '/where-to-stay/', 'quiz hotel cottage campsite stay accommodation b&b'],
+  ['It’s raining, now what?', '/raining/', 'rain wet indoor today'],
+  ['Compare beaches or towns', '/compare/', 'compare versus side by side'],
+  ['Events', '/events/', 'festival regatta what’s on'],
+  ['Parking', '/guides/parking/', 'car park'],
+  ['Without a car', '/guides/without-a-car/', 'train bus rail public transport'],
+  ['Beach safety', '/guides/beach-safety/', 'lifeguard flags rip tide'],
+  ['Surf lessons', '/guides/surf-lessons/', 'surf school learn'],
+  ['Accessible beaches', '/guides/accessible-beaches/', 'wheelchair disabled access sand chair'],
 ].map(([n, href, c]) => ({ page: true, n, href, c: 'Guide', key: norm(`${n} ${c}`) }));
 
 export default function SearchDialog({ open, onClose }) {

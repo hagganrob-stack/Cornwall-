@@ -1,0 +1,70 @@
+{
+  "slug": "newquay",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Newquay is the big one: a town of about 24,500 people with a string of sandy beaches along its edge, a zoo, an aquarium, a cinema and more than 30 hotels on the map. If your family needs plenty to do, whatever the weather, this is where it’s easiest.",
+    "It also has its own railway station, and with so much within a walk you could manage a week here without a car."
+  ],
+  "suits": [
+    "families with children of different ages and interests",
+    "people arriving by train",
+    "surfers, with Fistral on the west side of town",
+    "groups who want bars and restaurants close together"
+  ],
+  "thinkTwice": [
+    "This is a large resort now, not the fishing village it began as. Look at Crantock or Mawgan Porth if that’s what you want.",
+    "Pubs and bars make up a good share of the places mapped in the centre, so check how close your accommodation is to them if you need an early night.",
+    "Penzance and St Ives are each a little under an hour’s drive, so the far west is a full day out."
+  ],
+  "onFoot": {
+    "text": "Towan Beach is about 300 m from the centre, Great Western and Harbour beaches about 500 m, and Fistral just over a kilometre. Three supermarkets and about 26 places to eat and drink are mapped within a 15-minute walk.",
+    "source": 1
+  },
+  "parking": {
+    "text": "Around 38 parking areas are mapped within a kilometre. The larger named ones are The Manor (about 246 spaces) and Mount Wise (about 173), with St Georges Road (about 95) close by; Fore Street is short stay only.",
+    "source": 1
+  },
+  "gettingAround": {
+    "text": "Newquay station is about 700 m from the centre. By car, Crantock is about 10 minutes, Mawgan Porth about 15, Truro just under half an hour, Padstow a little over, and the Eden Project just under 40 minutes.",
+    "source": 1
+  },
+  "week": {
+    "slot": "A week with something for everyone",
+    "text": "Mix beach mornings with the zoo, aquarium and gardens so nobody gets bored. Keep a couple of quieter days for Crantock or Holywell, which are far smaller places.",
+    "pairWith": [
+      {
+        "kind": "attraction",
+        "slug": "newquay-zoo",
+        "why": "an easy half day in town"
+      },
+      {
+        "kind": "beach",
+        "slug": "fistral-beach",
+        "why": "the surf beach on the west side"
+      },
+      {
+        "kind": "town",
+        "slug": "crantock",
+        "why": "a village and a big beach over the Gannel"
+      }
+    ]
+  },
+  "tips": [
+    "With small children, start at Towan Beach: it’s the closest to the centre and has seasonal lifeguards.",
+    "Walk up to the Huer’s Hut, where a lookout once shouted to the town when the pilchard shoals came in.",
+    "Porth Beach restricts dogs in July and August; the other town beaches have no Council restriction listed."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – Newquay",
+      "url": "https://en.wikipedia.org/wiki/Newquay",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/relation/5844073",
+      "licence": "ODbL"
+    }
+  ]
+}

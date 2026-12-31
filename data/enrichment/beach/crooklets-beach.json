@@ -1,0 +1,92 @@
+{
+  "slug": "crooklets-beach",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Of Bude’s town beaches, Crooklets is one of the easiest to manage with small children, a pushchair or a wheelchair. There’s level access, a viewing area, a big car park, showers, a café and a play area, all within a short walk of the town centre.",
+    "Low tide is when it opens out into a wide spread of golden sand with rocky edges for pooling. If somebody in the family doesn’t fancy the sea, there’s a skate park too."
+  ],
+  "expect": [
+    {
+      "title": "Rock pools at the edges",
+      "text": "The outcrops on either side of the sand are the place to take a bucket at low water.",
+      "source": 0
+    },
+    {
+      "title": "Play area and skate park",
+      "text": "Both are right by the beach, which helps on a day when the tide is in.",
+      "source": 0
+    },
+    {
+      "title": "Neighbouring coves",
+      "text": "Several smaller beaches are mapped within a few hundred metres to the north, and Summerleaze is a short way south.",
+      "source": 1
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Access",
+      "text": "Level access to the beach, and there’s a sand chair for disabled visitors. Contact the beach in advance to arrange it.",
+      "source": 0
+    },
+    {
+      "label": "Dogs",
+      "text": "Not allowed from 15 May to 30 September between 10am and 6pm, a longer ban than on many Cornish beaches.",
+      "source": 2
+    },
+    {
+      "label": "Lifeguards",
+      "text": "RNLI cover is seasonal. Swim between the flags when they’re on duty.",
+      "source": 3
+    },
+    {
+      "label": "Parking and toilets",
+      "text": "A car park is mapped about 80 metres from the beach, with public toilets just as close.",
+      "source": 1
+    }
+  ],
+  "week": {
+    "slot": "Any day you want an easy one",
+    "text": "Good for your first or last day, when you don’t want to carry everything down a cliff path. Spend the low-tide hours here, then walk into Bude for something to eat.",
+    "pairWith": [
+      {
+        "kind": "beach",
+        "slug": "summerleaze-beach",
+        "why": "for the sea pool"
+      },
+      {
+        "kind": "attraction",
+        "slug": "the-castle-bude",
+        "why": "a short stroll through town"
+      },
+      {
+        "kind": "attraction",
+        "slug": "compass-point",
+        "why": "for a walk with a view on the far side of town"
+      }
+    ]
+  },
+  "tips": [
+    "Go at low tide for the widest sand.",
+    "Travelling with a dog in summer? Summerleaze next door has a leads rule rather than a daytime ban."
+  ],
+  "sources": [
+    {
+      "label": "Visit Cornwall",
+      "url": "https://www.visitcornwall.com/things-to-do/beaches/crooklets-beach"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/619399211",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    },
+    {
+      "label": "RNLI",
+      "url": "https://rnli.org/find-my-nearest/lifeguarded-beaches/Bude-Crooklets-Beach"
+    }
+  ]
+}

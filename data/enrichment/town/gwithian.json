@@ -1,0 +1,68 @@
+{
+  "slug": "gwithian",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Gwithian is a small village set behind the dunes at the eastern end of St Ives Bay. The beach is the draw: three miles of it, running from the Hayle River to Godrevy.",
+    "It’s a base for surfers, windsurfers, campers and walkers who don’t mind having very little in the way of shops. St Ives is about 20 minutes’ drive when you want galleries and supper out."
+  ],
+  "suits": [
+    "surfers and windsurfers",
+    "campers, with five campsites mapped",
+    "nature lovers, between Godrevy and the dune reserve at Upton Towans"
+  ],
+  "thinkTwice": [
+    "No food shop is mapped in the village. Hayle, about 9 minutes away by car, is where you’ll find the supermarkets.",
+    "The village has a pub, the Red River Inn, but the map shows no cafés or restaurants within a 15-minute walk.",
+    "Gwithian, Godrevy and Hayle Towans beaches all restrict dogs in July and August."
+  ],
+  "onFoot": {
+    "text": "Gwithian Beach is about 800 m away and has lifeguards from Easter to September. There’s a pub, a playground and, about a kilometre off, the Atlantic Coast Shop.",
+    "source": 0
+  },
+  "parking": {
+    "text": "Gwithian Towans Long Stay Car Park has about 275 spaces and is about 700 m from the village, so it’s the one to use for the beach.",
+    "source": 1
+  },
+  "gettingAround": {
+    "text": "Godrevy is about 4 minutes’ drive, Hayle 9, Portreath 12, and St Ives and Penzance both about 21. Truro is about half an hour and the Eden Project 56 minutes. Hayle has the nearest station.",
+    "source": 1
+  },
+  "week": {
+    "slot": "A week on the big beach",
+    "text": "Surf or swim when the wind is light and walk to Godrevy when it isn’t. Keep a day for St Ives, and go early to make parking easier.",
+    "pairWith": [
+      {
+        "kind": "attraction",
+        "slug": "national-trust-godrevy",
+        "why": "the headland at the end of the beach"
+      },
+      {
+        "kind": "attraction",
+        "slug": "upton-towans-nature-reserve",
+        "why": "dunes for a quiet walk"
+      },
+      {
+        "kind": "town",
+        "slug": "st-ives",
+        "why": "galleries, harbour and more places to eat"
+      }
+    ]
+  },
+  "tips": [
+    "You can hire or buy surf gear from the shop near the beach, so there’s no need to bring everything.",
+    "Shop in Hayle on your way in."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – Gwithian",
+      "url": "https://en.wikipedia.org/wiki/Gwithian",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/29226342",
+      "licence": "ODbL"
+    }
+  ]
+}

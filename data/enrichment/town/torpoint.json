@@ -1,0 +1,68 @@
+{
+  "slug": "torpoint",
+  "written": "2026-12-31",
+  "overview": [
+    "The chain ferry is the thing in Torpoint. Three vessels haul themselves across the Hamoaze to Plymouth, a trip of about seven minutes, and the town grew up on the Cornish side as dockyard workers settled here. It was planned on a grid in the 1770s.",
+    "It’s a residential and naval town more than a holiday one, but it’s well placed for the Rame Peninsula. Antony is about five minutes’ drive, the beaches of Whitsand Bay about 14, and the villages of Kingsand and Cawsand about 17."
+  ],
+  "suits": [
+    "people who want both Plymouth and the beach in the same week",
+    "visitors with naval or family ties",
+    "self-caterers who like a supermarket nearby"
+  ],
+  "thinkTwice": [
+    "There’s hardly any visitor accommodation mapped in the town itself, so you may end up looking at the villages instead.",
+    "The nearest beaches are a drive away, not a walk.",
+    "There’s no railway station in the town, as the closest on the map is across the water in Devon, and Truro is about 75 minutes’ drive."
+  ],
+  "onFoot": {
+    "text": "Sainsbury’s is about 150 yards from the centre, with a pharmacy and other food shops nearby. No places to eat are listed in the map data, which looks like a gap in the data, so have a look for yourself before you book.",
+    "source": 1
+  },
+  "parking": {
+    "text": "Eighteen parking areas are mapped around the town, the nearest about 150 yards from the centre. They’re unnamed on the map, and some may be private.",
+    "source": 1
+  },
+  "gettingAround": {
+    "text": "The Torpoint Ferry is your link to Devonport and the rest of Plymouth. Staying on the Cornish side, allow about 14 minutes to Portwrinkle, 24 to Saltash, 32 to Looe and 54 to the Eden Project.",
+    "source": 0
+  },
+  "week": {
+    "slot": "A Rame Peninsula week",
+    "text": "Use the ferry for a Plymouth day, then turn your back on the city for the rest of the week. Antony makes an easy first outing. Tregonhawke is a large sandy beach with seasonal RNLI lifeguards, so go there when the sun’s out.",
+    "pairWith": [
+      {
+        "kind": "attraction",
+        "slug": "national-trust-antony",
+        "why": "the big house just outside town"
+      },
+      {
+        "kind": "beach",
+        "slug": "tregonhawke-beach",
+        "why": "a large sandy beach with lifeguards in season"
+      },
+      {
+        "kind": "town",
+        "slug": "kingsand",
+        "why": "an old fishing village on the bay"
+      }
+    ]
+  },
+  "tips": [
+    "Allow extra time for the ferry if you’ve a train or appointment to make in Plymouth.",
+    "If you want sea views from the door, look at Kingsand and Cawsand first."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – Torpoint",
+      "url": "https://en.wikipedia.org/wiki/Torpoint",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/29627060",
+      "licence": "ODbL"
+    }
+  ],
+  "reviewedByRob": false
+}

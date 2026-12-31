@@ -8,9 +8,13 @@ import Icon from '../../components/Icons';
 import { usePlaces, hrefOf } from '../../lib/usePlaces';
 import { useWeek, setWeek, addItem, moveItem, removeItem, toast, encodeWeek, decodeWeek } from '../../lib/week';
 import { addDays, niceDate, sunTimes, clock, at } from '../../lib/sun';
-import { inForce, hour } from '../../lib/dogs';
+import { inForce, hours } from '../../lib/dogs';
 import { closedOn } from '../../lib/draft';
 import { haversine } from '../../lib/geo';
+import { useDrive } from '../../lib/drive';
+import { mins } from '../../lib/minutes';
+import { useWeather, forecastFor, SKY } from '../../lib/useWeather';
+import { MetCredit } from '../../components/Forecast';
 import { project } from '../../lib/projection';
 
 const DAYS = [1, 2, 3, 4, 5, 6, 7];
@@ -19,7 +23,7 @@ const ICON = { b: 'beach', t: 'things', f: 'food' };
 // Things worth knowing about this place on this date.
 function notes(p, iso, week) {
   const out = [];
-  if (week.dog && p.k === 'b' && p.dog && (!iso || inForce(p.dog, iso.slice(5)))) out.push(p.dog.type === 'leads' ? `Dogs on leads ${hour(p.dog.hf)} to ${hour(p.dog.ht)}${iso ? '' : ' in season'}` : `No dogs ${hour(p.dog.hf)} to ${hour(p.dog.ht)}${iso ? '' : ' in season'}`);
+  if (week.dog && p.k === 'b' && p.dog && (!iso || inForce(p.dog, iso.slice(5)))) out.push(p.dog.type === 'leads' ? `Dogs on leads${hours(p.dog)}${iso ? '' : ' in season'}` : `No dogs${hours(p.dog)}${iso ? '' : ' in season'}`);
   if (closedOn(p, iso)) out.push(`Listed as closed on ${niceDate(iso, { weekday: 'long' })}s`);
   return out;
 }
@@ -53,13 +57,14 @@ function Card({ p, d, iso, week, drag, fixed }) {
 
 const ASKS = [['b', 'Beach', (p) => p.k === 'b'], ['t', 'Day out', (p) => p.k === 't'], ['f', 'Food', (p) => p.k === 'f'], ['r', 'If it rains', (p) => p.k === 't' && p.rain]];
 
-function Suggest({ d, iso, from, places, week }) {
+function Suggest({ d, iso, from, places, week, size }) {
   const [ask, setAsk] = useState(null);
+  const drive = useDrive(ask ? [from?.i] : [], size);
   const taken = new Set(week.items.map((i) => i.k + i.s));
   const test = ASKS.find(([k]) => k === ask)?.[2];
   const list = !test || !from ? [] : places
     .filter((p) => test(p) && !taken.has(p.k + p.s) && !closedOn(p, iso) && !(week.dog && ((p.k === 'b' && p.dog && inForce(p.dog, (iso || '2000-07-15').slice(5))) || (p.k === 'f' && !p.dogOk))) && (p.k !== 'f' || p.rate >= 4.3))
-    .map((p) => ({ p, km: haversine(from, p) })).sort((a, b) => a.km - b.km).slice(0, 4);
+    .map((p) => { const m = drive(from.i, p.i); return { p, m, by: m ?? 5 + haversine(from, p) * 1.8 }; }).sort((a, b) => a.by - b.by).slice(0, 4);
   return (
     <div className="no-print">
       <p className="mb-1.5 text-[14px] text-atlantic-950/70">Add something near {from.n}</p>
@@ -68,10 +73,10 @@ function Suggest({ d, iso, from, places, week }) {
       </div>
       {ask ? (
         <ul className="mt-2 overflow-hidden rounded-2xl bg-white">
-          {list.map(({ p, km }) => (
+          {list.map(({ p, m }) => (
             <li key={p.s}>
               <button type="button" onClick={() => { addItem(p.k, p.s, d); setAsk(null); }} className="flex w-full items-center gap-2 px-3 py-2.5 text-left hover:bg-seaglass-100">
-                <span className="min-w-0 flex-1"><span className="block text-[15px] leading-tight font-medium">{p.n}</span><span className="text-[13px] text-atlantic-950/65">{km.toFixed(1)} km{p.rate ? `, ★ ${p.rate.toFixed(1)}` : ''}</span></span>
+                <span className="min-w-0 flex-1"><span className="block text-[15px] leading-tight font-medium">{p.n}</span><span className="text-[13px] text-atlantic-950/65">{m == null ? p.c : `${mins(m)} by car`}{p.rate ? `, ★ ${p.rate.toFixed(1)}` : ''}</span></span>
                 <Icon name="plus" className="h-4 w-4 shrink-0" />
               </button>
             </li>
@@ -105,6 +110,18 @@ export default function WeekPlanner({ towns, labels }) {
   const on = (d) => items.filter((i) => i.d === d);
   const planned = items.filter((i) => i.d > 0);
   const empty = !week.items.length;
+  const size = useMemo(() => (places || []).filter((p) => p.i != null).length, [places]);
+  const drive = useDrive([base?.i, ...planned.map((i) => i.p.i)], size);
+  const weather = useWeather();
+  const [T, setT] = useState(null);
+  const tidal = !!week.start && planned.some((i) => i.p.k === 'b');
+  useEffect(() => { if (tidal && !T) import('../../lib/tides').then(setT, () => {}); }, [tidal, T]);
+  // Low tides in daylight at the day's first beach.
+  const lows = (beach, iso) => {
+    if (!T || !beach || !iso) return null;
+    const { rise, set } = sunTimes(iso, beach.lat, beach.lng);
+    return T.tides(T.tideSpot(beach.lat, beach.lng), at(iso, rise), at(iso, set)).filter((e) => !e.high).map((e) => clock(T.round5(e.ms)));
+  };
   const keep = () => { const before = mine; setWeek(shared); setShared(null); window.history.replaceState(null, '', window.location.pathname); toast({ text: 'Saved as your week', undo: before.items.length ? () => setWeek(before) : undefined }); };
   const share = async () => {
     const url = `${window.location.origin}/my-week/${encodeWeek(week)}`;
@@ -197,7 +214,11 @@ export default function WeekPlanner({ towns, labels }) {
                   const iso = week.start ? addDays(week.start, d - 1) : null;
                   const list = on(d);
                   const stops = [...(base ? [base] : []), ...list.map((i) => i.p), ...(base ? [base] : [])];
-                  const km = list.length ? stops.slice(1).reduce((s, p, i) => s + haversine(stops[i], p), 0) : 0;
+                  const legs = list.length ? stops.slice(1).map((p, i) => drive(stops[i].i, p.i)) : [];
+                  const road = legs.length && legs.every((m) => m != null) ? legs.reduce((a, b) => a + b, 0) : 0;
+                  const beach = list.find((i) => i.p.k === 'b')?.p;
+                  const low = lows(beach, iso);
+                  const wx = iso ? forecastFor(weather, (beach || base || { lat: 50.3 }).lat, (beach || base || { lng: -5 }).lng)?.day(iso) : null;
                   const from = list.at(-1)?.p || base;
                   return (
                     <li key={d} {...(shared ? {} : drop(d))} className={`rounded-3xl p-3 transition ${over === d ? 'bg-seaglass-300' : dragging ? 'bg-sand-200' : 'bg-sand-200/60'}`}>
@@ -205,10 +226,13 @@ export default function WeekPlanner({ towns, labels }) {
                         <h2 className="text-[1.65rem] min-[85rem]:text-[1.2rem]">{iso ? niceDate(iso, { weekday: 'long' }) : `Day ${d}`}</h2>
                         {iso ? <span className="shrink-0 text-[14px] whitespace-nowrap text-atlantic-950/70">{niceDate(iso, { day: 'numeric', month: 'short' })}</span> : null}
                       </div>
-                      <p className="mb-3 min-h-[20px] px-1 text-[13px] text-atlantic-950/70">{[km >= 1 ? `About ${Math.round(km)} km round trip` : '', iso ? `sunset ${clock(at(iso, sunTimes(iso).set))}` : ''].filter(Boolean).join(', ')}</p>
+                      <p className="mb-3 min-h-[20px] px-1 text-[13px] text-atlantic-950/70">{[road >= 4 ? `About ${mins(road)} driving` : '', iso ? `sunset ${clock(at(iso, sunTimes(iso).set))}` : ''].filter(Boolean).join(', ')}
+                        {low ? <span className="block">{low.length ? `Low tide about ${low.join(' and ')}` : 'No low tide in daylight'}</span> : null}
+                        {wx ? <span className="mt-1.5 flex items-center gap-2 text-[14px] text-atlantic-950"><Icon name={`sky_${wx.k}`} className="h-6 w-6" /> {SKY[wx.k]}, {wx.hi}°, wind {wx.mph} mph</span> : null}
+                      </p>
                       <ul className="grid gap-3">{list.map((i) => <Card key={i.k + i.s} p={i.p} d={d} iso={iso} week={week} drag={setDragging} fixed={!!shared} />)}</ul>
                       {!list.length ? <p className="rounded-2xl border-2 border-dashed border-atlantic-950/20 px-4 py-8 text-center text-[15px] text-atlantic-950/70">A free day. Leave it open, or drop something here.</p> : null}
-                      {!shared && from ? <div className="mt-4 px-1 pb-1"><Suggest d={d} iso={iso} from={from} places={places} week={week} /></div> : null}
+                      {!shared && from ? <div className="mt-4 px-1 pb-1"><Suggest d={d} iso={iso} from={from} places={places} week={week} size={size} /></div> : null}
                     </li>
                   );
                 })}
@@ -218,6 +242,7 @@ export default function WeekPlanner({ towns, labels }) {
                 <ul className="mt-5 grid gap-3 min-[85rem]:grid-cols-5">{on(0).map((i) => <Card key={i.k + i.s} p={i.p} d={0} iso={null} week={week} drag={setDragging} fixed={!!shared} />)}</ul>
               </li>
               </ol>
+              <p className="mt-6 text-[14px] text-atlantic-950/70">Drive times are estimates without traffic, so add a good bit in July and August. {tidal ? 'Tide times are predictions: check local signs before you rely on them. ' : ''}{weather ? <>Weather: <MetCredit className="text-inherit" />, <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener" target="_blank" className="text-inherit">CC BY 4.0</a>.</> : null}</p>
             </div>
           )}
         </section>

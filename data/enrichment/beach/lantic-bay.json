@@ -1,0 +1,94 @@
+{
+  "slug": "lantic-bay",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Lantic Bay is a pale sand and shingle beach under high cliffs between Fowey and Polperro, and you have to work for it. The route crosses fields and then drops down a steep, rocky path, with the same climb waiting at the end of the day.",
+    "The National Trust looks after it, and being so awkward to reach keeps the crowds down. It suits fit walkers and families with sturdy older children. It doesn’t suit pushchairs, heavy cool boxes or anyone hoping for an ice cream."
+  ],
+  "expect": [
+    {
+      "title": "A beach you’ve walked to",
+      "text": "White sand and shingle with clear water and cliffs on all sides.",
+      "source": 0
+    },
+    {
+      "title": "Coast path views",
+      "text": "If you’d rather make a day of it, walk in along the South West Coast Path.",
+      "source": 0
+    },
+    {
+      "title": "A smaller neighbour",
+      "text": "Little Lantic Bay is mapped just a few hundred metres away.",
+      "source": 1
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Swimming",
+      "text": "Be careful. There can be a strong rip current in the bay, and the seabed drops away steeply in places.",
+      "source": 0
+    },
+    {
+      "label": "Lifeguards and facilities",
+      "text": "There are no lifeguards, no toilets and nowhere to buy food or drink.",
+      "source": 0
+    },
+    {
+      "label": "Getting down",
+      "text": "Fields first, then a steep rocky path. Leave the buggy at home.",
+      "source": 0
+    },
+    {
+      "label": "Parking",
+      "text": "There’s a National Trust car park beside the Polruan road, and you walk from there.",
+      "source": 0
+    },
+    {
+      "label": "Dogs",
+      "text": "Lantic isn’t on the Council’s list of beaches with dog restrictions.",
+      "source": 2
+    }
+  ],
+  "week": {
+    "slot": "Most of a day",
+    "text": "Pick a dry, settled day and carry everything you need. Afterwards, go down to Polruan or Fowey for a proper meal, because you’ll have earned one.",
+    "pairWith": [
+      {
+        "kind": "town",
+        "slug": "polruan",
+        "why": "the nearest village"
+      },
+      {
+        "kind": "town",
+        "slug": "fowey",
+        "why": "for shops, food and the river"
+      },
+      {
+        "kind": "attraction",
+        "slug": "hall-walk",
+        "why": "another good walk, above the estuary"
+      }
+    ]
+  },
+  "tips": [
+    "Wear walking shoes and carry your swimming things in a rucksack so your hands are free.",
+    "Stay in your depth: the shelving here can catch out good swimmers.",
+    "Set off back while everyone still has some energy for the hill."
+  ],
+  "sources": [
+    {
+      "label": "Visit Cornwall",
+      "url": "https://www.visitcornwall.com/things-to-do/beaches/lantic-bay"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/4392830182",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    }
+  ]
+}

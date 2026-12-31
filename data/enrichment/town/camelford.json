@@ -1,0 +1,68 @@
+{
+  "slug": "camelford",
+  "written": "2026-12-31",
+  "overview": [
+    "Tintagel, Boscastle and Port Isaac are all within 20 minutes of Camelford, and that’s the main reason to stay here. The town itself sits in the Camel valley with the moorland hills of Roughtor and Brown Willy to the east.",
+    "It’s modest and practical: a Co-op, a pharmacy, a few pubs and a riverside park. If you’d like to see north Cornwall’s headline places without staying in the middle of them, it does the job well."
+  ],
+  "suits": [
+    "people planning on Tintagel, Boscastle and the north coast",
+    "moor walkers",
+    "families looking at holiday parks, with half a dozen mapped in the area"
+  ],
+  "thinkTwice": [
+    "The A39 goes right through the centre and the traffic can be heavy, particularly on summer weekends, so check how close your accommodation is to the main road.",
+    "There’s no beach within about three miles, so every seaside trip means driving.",
+    "The nearest station is Bodmin Parkway, about 14 miles away."
+  ],
+  "onFoot": {
+    "text": "The Co-op is about 100 yards from the centre and the pharmacy not much further. Four places to eat are mapped within a 15-minute walk: three pubs and a Nepalese restaurant. Enfield Park lies beside the river.",
+    "source": 1
+  },
+  "parking": {
+    "text": "Churchfield Car Park is about a quarter of a mile from the centre. Two more parking areas are mapped in the town without names.",
+    "source": 1
+  },
+  "gettingAround": {
+    "text": "You’ll want a car. Tintagel and Boscastle are each about 13 minutes’ drive, Port Isaac 19, Bude 26 and Padstow 32. The Eden Project is about 45 minutes and Truro 53.",
+    "source": 1
+  },
+  "week": {
+    "slot": "A north coast week",
+    "text": "Do Tintagel Castle and St Nectan’s waterfall on the same day, as both are about a quarter of an hour away. Boscastle deserves its own half-day. Save the moor for clear weather, and the Cornwall at War museum at Davidstow, six minutes away, for when it isn’t.",
+    "pairWith": [
+      {
+        "kind": "attraction",
+        "slug": "tintagel-castle",
+        "why": "the big sight on this stretch of coast"
+      },
+      {
+        "kind": "town",
+        "slug": "boscastle",
+        "why": "a harbour village for a half-day out"
+      },
+      {
+        "kind": "attraction",
+        "slug": "davidstow-airfield-and-cornwall-at-war-museum",
+        "why": "wartime history a short drive away"
+      }
+    ]
+  },
+  "tips": [
+    "Set out early on summer Saturdays to avoid sitting in traffic in the town centre.",
+    "Fill up with fuel at Valley Truckle, about two thirds of a mile from the centre, before a day on the coast."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – Camelford",
+      "url": "https://en.wikipedia.org/wiki/Camelford",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/287252752",
+      "licence": "ODbL"
+    }
+  ],
+  "reviewedByRob": false
+}

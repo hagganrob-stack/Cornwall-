@@ -1,0 +1,102 @@
+{
+  "slug": "porthmeor-beach",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Porthmeor is the surf beach of St Ives, with Tate St Ives standing right behind it. You can have a wetsuit on in the morning and be looking at modern art by lunchtime, without moving the car.",
+    "The sand is soft and wide, and there are pools at the western end. It faces north into the Atlantic, so it’s livelier than the town’s other beaches. That’s fun for bodyboarders and less so for toddlers."
+  ],
+  "expect": [
+    {
+      "title": "Surfing",
+      "text": "It’s among the better-known surf beaches in west Cornwall, with steady waves, some of them hollow. Lessons and board hire are available locally.",
+      "source": 0
+    },
+    {
+      "title": "Tate St Ives",
+      "text": "The gallery behind the beach shows 20th-century British art and changing exhibitions.",
+      "source": 0
+    },
+    {
+      "title": "Rock pools",
+      "text": "Look for them at the west end when the tide is out.",
+      "source": 0
+    },
+    {
+      "title": "The Island",
+      "text": "Walk up to the little Chapel of St Nicholas on the headland to the east.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Parking",
+      "text": "The car park behind the west end is small and fills quickly. There’s a much larger one at the rugby club, about twenty minutes’ walk away.",
+      "source": 0
+    },
+    {
+      "label": "Dogs",
+      "text": "Not allowed from 15 May to 30 September between 10am and 6pm, which is longer than at the harbour or Porthgwidden.",
+      "source": 2
+    },
+    {
+      "label": "Lifeguards",
+      "text": "RNLI lifeguards patrol in season. Check their website for dates.",
+      "source": 3
+    },
+    {
+      "label": "Swimming",
+      "text": "It’s pleasant on a calm day. When surf is running, stay where the lifeguards tell you.",
+      "source": 0
+    },
+    {
+      "label": "Facilities",
+      "text": "Toilets are mapped at the beach, and there are cafés all around.",
+      "source": 1
+    }
+  ],
+  "week": {
+    "slot": "A full St Ives day",
+    "text": "Surf or swim first, then keep the Tate up your sleeve for the hottest hour or a passing shower. It’s one of the few beaches where a change in the weather hardly matters.",
+    "pairWith": [
+      {
+        "kind": "attraction",
+        "slug": "tate-st-ives",
+        "why": "directly behind the sand"
+      },
+      {
+        "kind": "beach",
+        "slug": "porthgwidden-beach",
+        "why": "sheltered, for smaller children"
+      },
+      {
+        "kind": "attraction",
+        "slug": "st-ives-head",
+        "why": "the headland with the chapel"
+      }
+    ]
+  },
+  "tips": [
+    "Book surf lessons ahead in the school holidays.",
+    "If there’s a strong north wind, switch to Porthminster or the harbour."
+  ],
+  "sources": [
+    {
+      "label": "Visit Cornwall",
+      "url": "https://www.visitcornwall.com/things-to-do/beaches/porthmeor-beach"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/182234673",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    },
+    {
+      "label": "RNLI",
+      "url": "https://rnli.org/find-my-nearest/lifeguarded-beaches/St-Ives-Porthmeor-Beach"
+    }
+  ]
+}

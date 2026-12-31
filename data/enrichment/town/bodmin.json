@@ -1,0 +1,68 @@
+{
+  "slug": "bodmin",
+  "written": "2026-12-31",
+  "overview": [
+    "Stay in Bodmin and you’re about half an hour from both coasts. This is Cornwall’s old county town, just off the A30 beside Bodmin Moor, and it’s a place to sleep, stock up and set off from rather than somewhere to sit by the sea.",
+    "It has more of its own to see than most inland towns, though. Bodmin Jail, the regimental museum at Bodmin Keep, a steam railway and the hilltop Beacon nature reserve can fill two or three days, and Lanhydrock and Cardinham Woods are both under ten minutes’ drive."
+  ],
+  "suits": [
+    "visitors who want to explore the whole county from one base",
+    "families who’d like plenty of indoor options",
+    "people coming in on the A30 who don’t want to drive much further"
+  ],
+  "thinkTwice": [
+    "There’s no beach nearby. Padstow, about 29 minutes’ drive, and Newquay, about 33, are your seaside days.",
+    "The main-line station, Bodmin Parkway, is about three and a half miles out of town, so you’ll need a bus, taxi or lift.",
+    "It’s an everyday working town, so choose it for its position and its history rather than holiday atmosphere."
+  ],
+  "onFoot": {
+    "text": "Two supermarkets, a cinema and around 15 places to eat are mapped within a 15-minute walk, with Portuguese, Vietnamese and pub cooking among them. The jail, the town museum and the Keep are all about half a mile or less from the centre.",
+    "source": 1
+  },
+  "parking": {
+    "text": "Fore Street, Dennison Road and Priory car parks are all within about a third of a mile of the centre, and Berrycombe Road is the long-stay option. All are mapped as pay parking.",
+    "source": 1
+  },
+  "gettingAround": {
+    "text": "Buses run from outside Bodmin Parkway to the town and on to Wadebridge, Padstow, Polzeath and Port Isaac. By car, the Eden Project is about 22 minutes, Truro 37, Looe 38, Bude 52 and St Ives just over an hour.",
+    "source": 0
+  },
+  "week": {
+    "slot": "A touring week",
+    "text": "Split the days between the coasts and the town. Padstow one day, Eden another, Looe or Fowey on a third. When the weather turns, stay put for the jail and the Keep. The steam railway links the town with Bodmin Parkway, so it can be an outing in itself.",
+    "pairWith": [
+      {
+        "kind": "attraction",
+        "slug": "bodmin-jail-museum",
+        "why": "a rainy-day visit within the town"
+      },
+      {
+        "kind": "attraction",
+        "slug": "national-trust-lanhydrock-house-and-garden",
+        "why": "a big house and garden close by"
+      },
+      {
+        "kind": "town",
+        "slug": "lostwithiel",
+        "why": "a small riverside town with a castle"
+      }
+    ]
+  },
+  "tips": [
+    "Arriving by train? Arrange how you’ll get from Bodmin Parkway before you travel.",
+    "Check the steam railway’s running days before you promise it to the children."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – Bodmin",
+      "url": "https://en.wikipedia.org/wiki/Bodmin",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/relation/5843821",
+      "licence": "ODbL"
+    }
+  ],
+  "reviewedByRob": false
+}

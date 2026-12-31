@@ -1,0 +1,93 @@
+{
+  "slug": "kenneggy-cove",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "You’ll also see this one called Kenneggy Sands. It’s a south-facing strip of golden sand below heathery cliffs, between Praa Sands and Prussia Cove, and the only time to visit is low tide.",
+    "There’s no car park at the beach and nothing laid on when you get there. You come along the coast path, so it’s a treat for anyone who enjoys a walk with a beach in the middle."
+  ],
+  "expect": [
+    {
+      "title": "Sand at low water",
+      "text": "The tide uncovers a stretch of golden sand with rocks around the edge.",
+      "source": 0
+    },
+    {
+      "title": "Smugglers’ coast",
+      "text": "If you walk in from Prussia Cove, you pass bricked-up cellars once used by the Carter brothers, and cottages said to have been built to put a stop to their trade.",
+      "source": 0
+    },
+    {
+      "title": "Cliffs in flower",
+      "text": "The slopes above are covered in heath and wild flowers.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Tide",
+      "text": "You can only get to the sand when the tide is low. Know the time of low water, and leave before the sea comes back.",
+      "source": 0
+    },
+    {
+      "label": "Getting there",
+      "text": "Follow the South West Coast Path from Praa Sands or from Prussia Cove.",
+      "source": 0
+    },
+    {
+      "label": "Facilities",
+      "text": "No parking, toilets or café are mapped at the beach.",
+      "source": 1
+    },
+    {
+      "label": "Lifeguards",
+      "text": "None are listed. If you want to swim with someone watching, choose a patrolled beach.",
+      "source": null
+    },
+    {
+      "label": "Dogs",
+      "text": "Not on the Council’s list of restricted beaches, but check for signs.",
+      "source": 2
+    }
+  ],
+  "week": {
+    "slot": "Half a day, on foot",
+    "text": "Do it as a walk from Praa Sands, with low tide falling somewhere in the middle of your outing. It’s one for older children and adults who like to be away from the car.",
+    "pairWith": [
+      {
+        "kind": "beach",
+        "slug": "praa-sands",
+        "why": "an easy place to start the walk"
+      },
+      {
+        "kind": "beach",
+        "slug": "bessys-cove",
+        "why": "the main cove at Prussia Cove"
+      },
+      {
+        "kind": "beach",
+        "slug": "perranuthnoe-beach",
+        "why": "a simpler beach if the tide is wrong"
+      }
+    ]
+  },
+  "tips": [
+    "Write down the time of low tide before you leave, in case your phone has no signal.",
+    "Take water, lunch and a bag for your rubbish."
+  ],
+  "sources": [
+    {
+      "label": "Visit Cornwall",
+      "url": "https://www.visitcornwall.com/things-to-do/beaches/kenneggy-sands-beach"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/232389002",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    }
+  ]
+}

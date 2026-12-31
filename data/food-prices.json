@@ -1,0 +1,380 @@
+{
+ "2-fore-street-restaurant": {
+  "low": 10,
+  "high": 15,
+  "n": 51,
+  "url": "https://www.2forestreet.co.uk/",
+  "checked": "2026-12-31"
+ },
+ "all-aboard": {
+  "low": 6,
+  "high": 12,
+  "n": 39,
+  "url": "https://www.allaboardportisaac.com/menu",
+  "checked": "2026-12-31"
+ },
+ "admiral-benbow": {
+  "low": 8,
+  "high": 18,
+  "n": 35,
+  "url": "https://www.thebenbow.com/",
+  "checked": "2026-12-31"
+ },
+ "buccas-kitchen": {
+  "low": 9,
+  "high": 15,
+  "n": 18,
+  "url": "https://www.buccaskitchen.com/menus",
+  "checked": "2026-12-31"
+ },
+ "caffe-rojano-by-paul-ainsworth": {
+  "low": 12,
+  "high": 24,
+  "n": 29,
+  "url": "https://caffe-rojano.co.uk/menus/a-la-carte/",
+  "checked": "2026-12-31"
+ },
+ "crooklets-beach-cafe": {
+  "low": 7,
+  "high": 15,
+  "n": 64,
+  "url": "https://crookletsbeachcafe.co.uk/",
+  "checked": "2026-12-31"
+ },
+ "craftworks-secret-garden": {
+  "low": 8,
+  "high": 15,
+  "n": 43,
+  "url": "https://www.craftworkskitchen.com/",
+  "checked": "2026-12-31"
+ },
+ "eliot-arms": {
+  "low": 15,
+  "high": 19,
+  "n": 30,
+  "url": "https://www.theeliotarms.co.uk/evening-menu/",
+  "checked": "2026-12-31"
+ },
+ "ginger-and-joe": {
+  "low": 7,
+  "high": 13,
+  "n": 20,
+  "url": "https://www.gingerandjoe.co.uk/food-menu",
+  "checked": "2026-12-31"
+ },
+ "gridl-breakfast": {
+  "low": 6,
+  "high": 10,
+  "n": 36,
+  "url": "https://breakfastbodmin.co.uk/",
+  "checked": "2026-12-31"
+ },
+ "hilltop-farm-shop": {
+  "low": 8,
+  "high": 13,
+  "n": 49,
+  "url": "https://visit.hilltopfarmshop-cornwall.co.uk/menus",
+  "checked": "2026-12-31"
+ },
+ "jjs-street-kitchen": {
+  "low": 8,
+  "high": 12,
+  "n": 28,
+  "url": "https://www.jjsstreetkitchen.co.uk/menu",
+  "checked": "2026-12-31"
+ },
+ "kings-arms-hotel": {
+  "low": 6,
+  "high": 10,
+  "n": 34,
+  "url": "https://kings-arms-lostwithiel.co.uk/",
+  "checked": "2026-12-31"
+ },
+ "lifes-a-beach": {
+  "low": 9,
+  "high": 17,
+  "n": 36,
+  "url": "https://lifesabeach.info/our-menu/",
+  "checked": "2026-12-31"
+ },
+ "lost-brewing-co-taphouse-kitchen": {
+  "low": 9,
+  "high": 17,
+  "n": 23,
+  "url": "https://lostbrewing.co/menus/main-menu/",
+  "checked": "2026-12-31"
+ },
+ "lifton-hall-holiday-apartments-guest-rooms-and-kitchen": {
+  "low": 8,
+  "high": 17,
+  "n": 18,
+  "url": "https://www.liftonhall.co.uk/sunday-lunch",
+  "checked": "2026-12-31"
+ },
+ "manor-house-inn": {
+  "low": 8,
+  "high": 18,
+  "n": 20,
+  "url": "https://www.manorhouserilla.uk/menu/",
+  "checked": "2026-12-31"
+ },
+ "mackerel-sky-seafood-bar": {
+  "low": 6,
+  "high": 14,
+  "n": 20,
+  "url": "https://mackerelskycafe.co.uk/menu/",
+  "checked": "2026-12-31"
+ },
+ "native-burger-bodmin": {
+  "low": 9,
+  "high": 14,
+  "n": 15,
+  "url": "https://www.nativeburger.co.uk/bodmin-menu",
+  "checked": "2026-12-31"
+ },
+ "reef-and-beef-seafood-and-steak-st-ives": {
+  "low": 8,
+  "high": 23,
+  "n": 22,
+  "url": "https://www.reefandbeefstives.co.uk/menu",
+  "checked": "2026-12-31"
+ },
+ "secret-garden": {
+  "low": 10,
+  "high": 18,
+  "n": 16,
+  "url": "https://www.secretgardennewquay.co.uk/menu",
+  "checked": "2026-12-31"
+ },
+ "smugglers-cott-restaurant": {
+  "low": 12,
+  "high": 26,
+  "n": 22,
+  "url": "https://www.looerestaurants.co.uk/smugglers-cott-restaurant-menu.php",
+  "checked": "2026-12-31"
+ },
+ "sloop-inn": {
+  "low": 8,
+  "high": 17,
+  "n": 94,
+  "url": "https://sloop-inn.co.uk/dining/sloop-inn-pub-food/",
+  "checked": "2026-12-31"
+ },
+ "spice": {
+  "low": 9,
+  "high": 14,
+  "n": 138,
+  "url": "https://www.spicestaustell.com/",
+  "checked": "2026-12-31"
+ },
+ "stepping-stone": {
+  "low": 15,
+  "high": 26,
+  "n": 25,
+  "url": "https://thesteppingstonewadebridge.co.uk/",
+  "checked": "2026-12-31"
+ },
+ "surfside-polzeath": {
+  "low": 8,
+  "high": 20,
+  "n": 32,
+  "url": "https://www.surfsidepolzeath.co.uk/menus/",
+  "checked": "2026-12-31"
+ },
+ "the-balnoon-inn": {
+  "low": 7,
+  "high": 13,
+  "n": 38,
+  "url": "https://thebalnoon.co.uk/menu.html",
+  "checked": "2026-12-31"
+ },
+ "the-clover-club": {
+  "low": 8,
+  "high": 12,
+  "n": 29,
+  "url": "https://www.the-cloverclub.co.uk/lunch",
+  "checked": "2026-12-31"
+ },
+ "the-coombe-barton-inn": {
+  "low": 8,
+  "high": 18,
+  "n": 48,
+  "url": "https://coombebarton.co.uk/food/",
+  "checked": "2026-12-31"
+ },
+ "the-cornish-arms-gweek": {
+  "low": 7,
+  "high": 15,
+  "n": 18,
+  "url": "https://cornisharmscornwall.co.uk/food/",
+  "checked": "2026-12-31"
+ },
+ "the-copper-fox": {
+  "low": 6,
+  "high": 17,
+  "n": 37,
+  "url": "https://www.copperfoxpz.com/",
+  "checked": "2026-12-31"
+ },
+ "the-cobweb-inn": {
+  "low": 8,
+  "high": 13,
+  "n": 33,
+  "url": "https://cobweb-boscastle.co.uk/menu/",
+  "checked": "2026-12-31"
+ },
+ "the-crown-inn-lostwithiel": {
+  "low": 12,
+  "high": 16,
+  "n": 13,
+  "url": "https://www.thecrownlanlivery.co.uk/menu",
+  "checked": "2026-12-31"
+ },
+ "the-falcon-inn": {
+  "low": 8,
+  "high": 16,
+  "n": 15,
+  "url": "https://falconinnstmawgan.co.uk/food/",
+  "checked": "2026-12-31"
+ },
+ "the-dolphin-tavern": {
+  "low": 7,
+  "high": 17,
+  "n": 11,
+  "url": "https://dolphintavern.co.uk/menu/",
+  "checked": "2026-12-31"
+ },
+ "the-fistral-stable": {
+  "low": 15,
+  "high": 18,
+  "n": 14,
+  "url": "https://stablepizza.com/fistral/food/",
+  "checked": "2026-12-31"
+ },
+ "the-granary-restaurant": {
+  "low": 6,
+  "high": 9,
+  "n": 28,
+  "url": "https://the-granary.uk/menu.html",
+  "checked": "2026-12-31"
+ },
+ "the-gurnards-head": {
+  "low": 13,
+  "high": 26,
+  "n": 12,
+  "url": "https://www.gurnardshead.co.uk/Lunch.aspx",
+  "checked": "2026-12-31"
+ },
+ "the-griffin-inn": {
+  "low": 9,
+  "high": 18,
+  "n": 26,
+  "url": "https://griffin-newquay.co.uk/mainmenu/",
+  "checked": "2026-12-31"
+ },
+ "the-hewas-inn": {
+  "low": 8,
+  "high": 18,
+  "n": 30,
+  "url": "https://www.hewasinn.co.uk/menus",
+  "checked": "2026-12-31"
+ },
+ "the-mariners-public-house-in-rock": {
+  "low": 9,
+  "high": 22,
+  "n": 27,
+  "url": "https://the-mariners.co.uk/menus/classics/",
+  "checked": "2026-12-31"
+ },
+ "the-mexico-inn": {
+  "low": 7,
+  "high": 18,
+  "n": 16,
+  "url": "https://www.themexicoinn.com/food",
+  "checked": "2026-12-31"
+ },
+ "the-mounts-bay-inn": {
+  "low": 8,
+  "high": 16,
+  "n": 51,
+  "url": "https://mountsbayinnmullion.co.uk/food/",
+  "checked": "2026-12-31"
+ },
+ "the-miners-arms": {
+  "low": 8,
+  "high": 17,
+  "n": 31,
+  "url": "https://miners-arms.co.uk/menu/",
+  "checked": "2026-12-31"
+ },
+ "the-old-wainhouse-inn": {
+  "low": 8,
+  "high": 16,
+  "n": 33,
+  "url": "https://www.theoldwainhouseinn.co.uk/menu",
+  "checked": "2026-12-31"
+ },
+ "the-padstow-stable": {
+  "low": 13,
+  "high": 18,
+  "n": 21,
+  "url": "https://stablepizza.com/padstow/food/",
+  "checked": "2026-12-31"
+ },
+ "the-old-coastguard": {
+  "low": 14,
+  "high": 28,
+  "n": 13,
+  "url": "https://oldcoastguardhotel.co.uk/eat/lunch-menu",
+  "checked": "2026-12-31"
+ },
+ "the-roseland-inn": {
+  "low": 9,
+  "high": 19,
+  "n": 22,
+  "url": "https://www.philleighpub.com/menu",
+  "checked": "2026-12-31"
+ },
+ "the-tavern-inn-newquay": {
+  "low": 9,
+  "high": 16,
+  "n": 73,
+  "url": "https://thetaverninn.co.uk/menu/",
+  "checked": "2026-12-31"
+ },
+ "the-terrace": {
+  "low": 9,
+  "high": 18,
+  "n": 45,
+  "url": "https://theterracehayle.co.uk/menu/",
+  "checked": "2026-12-31"
+ },
+ "the-tinners-arms": {
+  "low": 9,
+  "high": 17,
+  "n": 62,
+  "url": "https://tinnersarms.com/food/",
+  "checked": "2026-12-31"
+ },
+ "the-working-boat": {
+  "low": 9,
+  "high": 17,
+  "n": 45,
+  "url": "https://theworkingboat.co.uk/menu/",
+  "checked": "2026-12-31"
+ },
+ "the-white-horse-inn": {
+  "low": 8,
+  "high": 17,
+  "n": 34,
+  "url": "https://www.whitehorseinnlaunceston.co.uk/food/lunch-menu",
+  "checked": "2026-12-31"
+ },
+ "yummies": {
+  "low": 8,
+  "high": 14,
+  "n": 223,
+  "url": "https://www.yummieslaunceston.co.uk/menu",
+  "checked": "2026-12-31"
+ }
+}

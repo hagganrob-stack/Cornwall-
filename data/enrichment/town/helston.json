@@ -1,0 +1,68 @@
+{
+  "slug": "helston",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Helston is where the Lizard does its shopping, and that’s the case for staying here: supermarkets, bakeries, a cinema, a museum and a boating-lake park, with the peninsula to the south and Falmouth and Penzance each under half an hour away.",
+    "It’s an old tin-stamping and market town, not a seaside one. If you’re here for Flora Day in spring, you’ll find the streets dressed with bluebells and greenery and the town band leading dancers in and out of shops and houses."
+  ],
+  "suits": [
+    "people who want to tour the Lizard, Falmouth and Penzance from one base",
+    "families who need shops and rainy-day options on hand",
+    "anyone happy to drive to the beach"
+  ],
+  "thinkTwice": [
+    "You can’t walk to a beach: Porthleven’s is the nearest, about eight minutes by car.",
+    "The town’s railway closed in the 1960s, and the main line is a drive or bus ride away at Redruth or Camborne.",
+    "Older guidebooks may mention the Flambards theme park, but it shut in 2024, so don’t build a day around it."
+  ],
+  "onFoot": {
+    "text": "The Helston Cinema and the Museum of Cornish Life are both close to the centre, with Coronation Park about 600 metres away. About a dozen places to eat are mapped within a 15-minute walk, and Lidl is a little over half a kilometre.",
+    "source": 1
+  },
+  "parking": {
+    "text": "Tyacke Road is the closest of the named pay car parks, at about 280 metres. Castle Green and Cattle Market are both around half a kilometre out.",
+    "source": 1
+  },
+  "gettingAround": {
+    "text": "Buses link the town with Penzance, Falmouth, Redruth station and the Lizard, though routes changed hands recently, so check. Driving, Falmouth is about 22 minutes, Penzance 25 and Truro 30.",
+    "source": 0
+  },
+  "week": {
+    "slot": "A touring week",
+    "text": "Treat it as a hub. Give two days to the Lizard, one to the Helford, one to Porthleven’s beach and one to Falmouth, and you still have the museum and cinema in hand.",
+    "pairWith": [
+      {
+        "kind": "attraction",
+        "slug": "cornish-seal-sanctuary",
+        "why": "rescued seals at Gweek, an easy one with children"
+      },
+      {
+        "kind": "attraction",
+        "slug": "poldark-mine-and-the-cornish-national-heritage-collection",
+        "why": "underground workings for a wet day"
+      },
+      {
+        "kind": "town",
+        "slug": "porthleven",
+        "why": "the nearest beach and a better evening out"
+      }
+    ]
+  },
+  "tips": [
+    "Travelling around Flora Day? Book early and expect the town centre to be given over to it.",
+    "If you’re flying, Newquay is the nearest airport, about 35 miles away."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – Helston",
+      "url": "https://en.wikipedia.org/wiki/Helston",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/relation/5846911",
+      "licence": "ODbL"
+    }
+  ]
+}

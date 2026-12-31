@@ -1,0 +1,70 @@
+{
+  "slug": "st-ives",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "St Ives is the busy, do-most-things-on-foot choice. The harbour, several sandy beaches, the Tate gallery, a cinema and a railway station all sit within about a kilometre of each other, so you can park the car for days at a time.",
+    "It lived off fishing until the railway arrived in 1877 and holidaymakers followed. The old streets by the harbour are still narrow and uneven, with the wider, newer roads on the rising ground behind. It’s a resort through and through, and it gets the visitor numbers to match."
+  ],
+  "suits": [
+    "families who want a choice of sandy beaches without driving to them",
+    "people who like galleries as much as sand",
+    "anyone arriving by train",
+    "groups who want plenty of places to eat within a short walk"
+  ],
+  "thinkTwice": [
+    "More than half a million day visitors come each year, plus over 200,000 who stay, so don’t expect the old streets to be peaceful in summer.",
+    "It was named the UK’s most expensive seaside resort in 2020, so compare prices with Carbis Bay, Lelant or Hayle before you book.",
+    "You’re well down the county: allow about 65 minutes’ drive to Padstow and nearly 70 to the Eden Project."
+  ],
+  "onFoot": {
+    "text": "Harbour Beach, Porthmeor, Bamaluz and Porthgwidden are all mapped within about 300 metres of the centre, and Porthminster is under a kilometre away. There’s a Co-op, seven bakeries, a pharmacy and getting on for thirty places to eat within a 15-minute walk.",
+    "source": 1
+  },
+  "parking": {
+    "text": "Island and Barnoon car parks are the closest named pay car parks to the harbour, each about 300 metres from the centre. There’s another by Porthmeor Beach and the Tate, and a long-stay one at the station.",
+    "source": 1
+  },
+  "gettingAround": {
+    "text": "St Ives station is in town, at the end of a scenic branch line that meets the main line at St Erth. By car, Penzance is about 21 minutes, Truro 42 and Falmouth 51.",
+    "source": 1
+  },
+  "week": {
+    "slot": "A beach-and-galleries week",
+    "text": "Give the first few days to the town itself, picking whichever beach suits the wind, and keep Tate St Ives for a wet morning. Save the car for a day west along the coast and another around St Ives Bay.",
+    "pairWith": [
+      {
+        "kind": "attraction",
+        "slug": "tate-st-ives",
+        "why": "the obvious wet-weather plan, right by Porthmeor Beach"
+      },
+      {
+        "kind": "beach",
+        "slug": "porth-kidney-sands",
+        "why": "a big sandy beach with no Council dog restriction"
+      },
+      {
+        "kind": "town",
+        "slug": "zennor",
+        "why": "a tiny village with a mermaid legend and a pub for lunch"
+      }
+    ]
+  },
+  "tips": [
+    "Book somewhere with its own parking space if you can, and ask exactly where it is.",
+    "Travelling with a dog? Porthmeor and Porthminster have long summer restrictions, but Bamaluz has none from the Council.",
+    "Consider coming by train for at least one trip: the line follows the cliffs and bays."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – St Ives",
+      "url": "https://en.wikipedia.org/wiki/St_Ives,_Cornwall",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/relation/5845435",
+      "licence": "ODbL"
+    }
+  ]
+}

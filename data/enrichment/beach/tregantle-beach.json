@@ -1,0 +1,106 @@
+{
+  "slug": "tregantle-beach",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Tregantle is one of the bigger beaches on Whitsand Bay, over 800 metres of south-west-facing sand towards the Portwrinkle end. It’s a place for long walks, surf and elbow room.",
+    "It shares the coast with a live military firing range, so you can only use it when the range is quiet. There are steep paths and steps down, and no toilets, café or nearby parking are mapped."
+  ],
+  "expect": [
+    {
+      "title": "A big low-tide beach",
+      "text": "As the sea goes out, the sand of Whitsand Bay stretches on for miles in total, from Portwrinkle to Rame Head.",
+      "source": 0
+    },
+    {
+      "title": "Year-round surf",
+      "text": "The bay gets a consistent swell and has surfers in every season.",
+      "source": 0
+    },
+    {
+      "title": "Something under the waves",
+      "text": "Out in the bay is HMS Scylla, a former navy frigate sunk on purpose in 2004 as an artificial reef for divers.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Firing range",
+      "text": "The Ministry of Defence publishes firing times month by month. When red flags or lights are up, access is prohibited and it’s a danger to life to go in. The coast path is diverted along the road at those times too.",
+      "source": 3
+    },
+    {
+      "label": "Getting down",
+      "text": "When the range is quiet, a permissive path runs from the roadside car park to the beach. The bay’s beaches have steep paths and steps, so it isn’t one for pushchairs.",
+      "source": 4
+    },
+    {
+      "label": "Parking",
+      "text": "The nearest mapped car park is more than 400 metres from the beach in a straight line.",
+      "source": 1
+    },
+    {
+      "label": "Facilities",
+      "text": "No toilets or café are mapped here.",
+      "source": 1
+    },
+    {
+      "label": "Lifeguards",
+      "text": "RNLI lifeguards patrol in season.",
+      "source": 2
+    }
+  ],
+  "week": {
+    "slot": "Half a day or more",
+    "text": "Save it for a dry day at low tide with a packed lunch. If the walk in looks too much when you get there, Portwrinkle is close by and simpler.",
+    "pairWith": [
+      {
+        "kind": "beach",
+        "slug": "finnygook-beach",
+        "why": "parking, toilets and a café close to the sand"
+      },
+      {
+        "kind": "town",
+        "slug": "portwrinkle",
+        "why": "for the harbour and rock pools"
+      },
+      {
+        "kind": "attraction",
+        "slug": "national-trust-antony",
+        "why": "for a house and garden visit"
+      }
+    ]
+  },
+  "tips": [
+    "Have a second beach in mind before you set out.",
+    "Carry a warm layer and a flask, as there’s no café mapped nearby if the wind gets up."
+  ],
+  "sources": [
+    {
+      "label": "Visit Cornwall",
+      "url": "https://www.visitcornwall.com/things-to-do/beaches/whitsand-bay"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/1200952703",
+      "licence": "ODbL"
+    },
+    {
+      "label": "RNLI",
+      "url": "https://rnli.org/find-my-nearest/lifeguarded-beaches/Whitsand-Bay-Tregantle-Beach"
+    },
+    {
+      "label": "GOV.UK: Tregantle firing times",
+      "url": "https://www.gov.uk/government/publications/tregantle-firing-notice"
+    },
+    {
+      "label": "GOV.UK: public access to military areas",
+      "url": "https://www.gov.uk/guidance/south-west-england-public-access-to-military-areas"
+    }
+  ],
+  "alert": {
+    "text": "Live military firing range. The beach is closed when the range is in use, and entering is a danger to life. If red flags or lights are up, stay out, whatever the timetable says.",
+    "url": "https://www.gov.uk/government/publications/tregantle-firing-notice",
+    "label": "See this month’s firing times"
+  }
+}

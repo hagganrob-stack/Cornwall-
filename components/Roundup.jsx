@@ -5,6 +5,7 @@ import JsonLd from './JsonLd';
 import { itemListLd, attractionListLd, foodListLd } from '../lib/seo';
 import { townName, latestChecked, heroImage } from '../lib/data';
 import Hero from './Hero';
+import { away } from '../lib/driveServer';
 import CategoryHero from './CategoryHero';
 
 const SOURCES = [
@@ -14,12 +15,12 @@ const SOURCES = [
 ];
 
 // Shared layout for /beaches/<roundup>/ and /towns/<town>/<roundup>-beaches/.
-export default function Roundup({ title, intro, criteria, crumbs, items, secondary, distanceFrom, path, kind = 'beach', sources, banner }) {
+export default function Roundup({ title, intro, criteria, crumbs, items, secondary, distanceFrom, from, path, kind = 'beach', sources, banner }) {
   const base = kind === 'attraction' ? '/things-to-do/' : kind === 'food' ? '/food-and-drink/' : '/beaches/';
   const all = [...items, ...(secondary?.items || [])].map((x) => x.b);
   const hero = heroImage(items.map((x) => x.b).find((b) => heroImage(b)?.width > 1500) || items[0]?.b);
   const card = ({ b, km }) => (
-    <PlaceCard key={b.slug} place={b} beach={kind === 'beach'} attraction={kind === 'attraction'} food={kind === 'food'} href={`${base}${b.slug}/`} meta={km != null ? `${km} km from ${distanceFrom}` : `Near ${townName(b.town)}`} />
+    <PlaceCard key={b.slug} place={b} beach={kind === 'beach'} attraction={kind === 'attraction'} food={kind === 'food'} href={`${base}${b.slug}/`} meta={km != null ? (from ? away(from, `${kind === 'attraction' ? 't' : kind === 'food' ? 'f' : 'b'}/${b.slug}`, km) : `${km} km from ${distanceFrom}`) : `Near ${townName(b.town)}`} />
   );
   return (
     <>

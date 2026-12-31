@@ -1,0 +1,68 @@
+{
+  "slug": "helford",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Helford is a tiny village on the southern side of its river, with one pub, a village store, a sailing club and a passenger ferry. A week here is for walking, boats and early nights.",
+    "The ferry matters. From Easter to October it carries people on foot across to Helford Passage, which puts the north bank within reach without a car. By road the same trip is well over half an hour."
+  ],
+  "suits": [
+    "walkers and sailors",
+    "couples who want somewhere small and quiet",
+    "people content to stay on one side of the river for most of the week"
+  ],
+  "thinkTwice": [
+    "Everything beyond the village is a drive: about 43 minutes to Falmouth, 48 to Penzance and 50 to Truro.",
+    "The Shipwrights Arms is the only pub on this bank within walking distance; the Ferry Boat Inn on the map is over the water.",
+    "Outside the ferry season you lose the quick way across, and there are very few places to stay in the first place."
+  ],
+  "onFoot": {
+    "text": "Helford Village Store and the Shipwrights Arms are close to the centre, and Penarvon Cove, a small sandy beach, is about 200 metres away on the map. Bosahan Cove is further, at about 1.6 km in a straight line.",
+    "source": 1
+  },
+  "parking": {
+    "text": "The nearest mapped car park is about 220 metres from the middle of the village. If you’re renting a cottage, ask whether you can drive to the door to unload.",
+    "source": 1
+  },
+  "gettingAround": {
+    "text": "St Keverne is about 13 minutes’ drive, Gweek 18 and Coverack 19. Ignore how close Falmouth and its stations look on a map: the river is in between.",
+    "source": 1
+  },
+  "week": {
+    "slot": "A week on the Helford",
+    "text": "Use the ferry for at least one day on the opposite bank, then turn the other way for the coves and villages of the eastern Lizard.",
+    "pairWith": [
+      {
+        "kind": "beach",
+        "slug": "penarvon-cove",
+        "why": "the village’s nearest beach"
+      },
+      {
+        "kind": "attraction",
+        "slug": "glendurgan",
+        "why": "a garden on the north bank, worth planning around the ferry"
+      },
+      {
+        "kind": "town",
+        "slug": "st-keverne",
+        "why": "the closest village with more than one pub"
+      }
+    ]
+  },
+  "tips": [
+    "Check the ferry is running, and when the last one goes, before you cross.",
+    "Do a full shop before you arrive: the nearest supermarkets are either over the river or around Helston."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – Helford",
+      "url": "https://en.wikipedia.org/wiki/Helford,_Cornwall",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/1603294698",
+      "licence": "ODbL"
+    }
+  ]
+}

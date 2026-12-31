@@ -1,0 +1,88 @@
+{
+  "slug": "polurrian-cove",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Polurrian is a west-facing beach below high cliffs, close enough to Mullion to walk to. Low tide is when it comes into its own, uncovering a broad spread of golden sand with patches of fine shingle.",
+    "It’s privately owned by the hotel above it, and you can get to the beach through the hotel grounds. With open Atlantic in front of it the surf can be good, so it’s livelier than its size suggests."
+  ],
+  "expect": [
+    {
+      "title": "Atlantic swell",
+      "text": "The cove is exposed, which surfers like. Smaller children may prefer to stay at the edge.",
+      "source": 0
+    },
+    {
+      "title": "Walk to Mullion Cove",
+      "text": "The coast path goes up and down over the headlands to the harbour at Mullion Cove.",
+      "source": 0
+    },
+    {
+      "title": "Walk to Poldhu",
+      "text": "In the other direction is Poldhu, where Marconi sent the first transatlantic radio signal in December 1901.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Lifeguards",
+      "text": "RNLI cover is seasonal and has been limited to weekends and bank holidays in the past. Check the RNLI website before you count on it.",
+      "source": 0
+    },
+    {
+      "label": "Dogs",
+      "text": "Not allowed between 10am and 6pm from 1 July to 31 August. Outside those times they’re welcome.",
+      "source": 2
+    },
+    {
+      "label": "Parking",
+      "text": "The nearest mapped car park is about 400 metres from the beach.",
+      "source": 1
+    },
+    {
+      "label": "Facilities",
+      "text": "No public toilets or café are mapped at the beach itself.",
+      "source": 1
+    }
+  ],
+  "week": {
+    "slot": "Half a day",
+    "text": "Base it around low tide and add a cliff walk in whichever direction appeals. Facing west, it’s one to consider for the later part of a fine day.",
+    "pairWith": [
+      {
+        "kind": "attraction",
+        "slug": "mullion-cove",
+        "why": "a harbour along the cliff path"
+      },
+      {
+        "kind": "attraction",
+        "slug": "the-marconi-centre",
+        "why": "for the radio story"
+      },
+      {
+        "kind": "beach",
+        "slug": "poldhu-cove",
+        "why": "another cove, on the path north"
+      }
+    ]
+  },
+  "tips": [
+    "Come at low tide; that’s when most of the sand appears.",
+    "If you’re staying in Mullion, leave the car behind and walk."
+  ],
+  "sources": [
+    {
+      "label": "Visit Cornwall",
+      "url": "https://www.visitcornwall.com/things-to-do/beaches/polurrian-cove-beach"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/191932830",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "slug": "mevagissey",
+  "written": "2026-12-31",
+  "overview": [
+    "Boats set the tone in Mevagissey. More than 60 fishing vessels are registered at its inner and outer harbours, alongside pleasure craft, and behind the quays is a knot of narrow streets full of places to eat and shops for visitors.",
+    "It’s a lively base for a week in which you can wander out for breakfast, watch the boats and drive to Heligan in about six minutes. The Eden Project is 22 minutes away. Come for the harbour first and the beaches second: the big sandy one, Pentewan, is a short drive."
+  ],
+  "suits": [
+    "people who like a busy working harbour outside the door",
+    "families mixing gardens, an aquarium and the beach",
+    "anyone who wants a good choice of places to eat without driving"
+  ],
+  "thinkTwice": [
+    "The centre sits in a valley and the houses climb steep slopes around it, so check exactly where your cottage is if hills or pushchairs are a problem.",
+    "There’s no supermarket in the village; the nearest on the map is over four miles away, near St Austell.",
+    "The far west is a long day out, with St Ives and Penzance both about 72 minutes’ drive."
+  ],
+  "onFoot": {
+    "text": "Around 15 places to eat are mapped within a 15-minute walk, along with a bakery, a pharmacy and a couple of small food shops. The aquarium and the museum are both about 200 yards from the centre. Polstreath and Polkirt beaches are each under half a mile away.",
+    "source": 1
+  },
+  "parking": {
+    "text": "Willow and Sunny Corner car parks are the ones to aim for, both within about a quarter of a mile of the harbour. River Street is short stay, and the harbourside itself has only a handful of spaces.",
+    "source": 1
+  },
+  "gettingAround": {
+    "text": "St Austell is the nearest railway station, about 13 minutes’ drive. In summer a passenger ferry runs along the coast to Fowey. By road, allow 34 minutes to Truro, 45 to Newquay and an hour to Looe.",
+    "source": 0
+  },
+  "week": {
+    "slot": "A week by the harbour",
+    "text": "Go to Heligan on your first full day, as it’s so close, and leave the Eden Project for the wettest forecast. The ferry to Fowey makes a good car-free day if the sea is calm. Keep one evening for a wander round the harbour with fish and chips.",
+    "pairWith": [
+      {
+        "kind": "attraction",
+        "slug": "the-lost-gardens-of-heligan",
+        "why": "the big garden day, just up the road"
+      },
+      {
+        "kind": "beach",
+        "slug": "pentewan-beach",
+        "why": "a large sandy beach a few minutes away"
+      },
+      {
+        "kind": "town",
+        "slug": "gorran-haven",
+        "why": "a smaller, quieter cove to the south"
+      }
+    ]
+  },
+  "tips": [
+    "Unload at your accommodation first, then move the car to one of the bigger car parks.",
+    "Check the Fowey ferry is running on the day, as it’s a summer service.",
+    "If you like music and street dancing, look up Feast Week, the village’s early-summer celebration."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – Mevagissey",
+      "url": "https://en.wikipedia.org/wiki/Mevagissey",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/relation/5822297",
+      "licence": "ODbL"
+    }
+  ],
+  "reviewedByRob": false
+}

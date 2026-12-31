@@ -1,0 +1,84 @@
+{
+  "slug": "loe-bar",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Loe Bar is a half-mile bank of sand and shingle with the sea on one side and The Loe, Cornwall’s largest natural freshwater lake, on the other. This used to be the mouth of the River Cober, open to a harbour at Helston, until the bar sealed it off by the 13th century.",
+    "It’s a remarkable place to walk and a dangerous place to swim. Come for the wide view and the noise of the waves, and keep everybody out of the water."
+  ],
+  "expect": [
+    {
+      "title": "Sea one side, lake the other",
+      "text": "Walk out along the bar and you have open sea on one side and still, fresh water on the other.",
+      "source": 0
+    },
+    {
+      "title": "The path from Porthleven",
+      "text": "The coast path brings you here from Porthleven, and there’s a route from Helston too.",
+      "source": 0
+    },
+    {
+      "title": "Cycling",
+      "text": "It’s popular with cyclists as well as walkers, and bikes can be hired in Helston.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Do not swim",
+      "text": "Strong currents mean this beach isn’t considered safe for swimming. No lifeguards are listed.",
+      "source": 0
+    },
+    {
+      "label": "Getting there",
+      "text": "You walk or cycle in. The nearest mapped car park is around 750 metres away in a straight line.",
+      "source": 1
+    },
+    {
+      "label": "Facilities",
+      "text": "No toilets or café are mapped at the bar, so use the ones in Porthleven.",
+      "source": 1
+    },
+    {
+      "label": "Dogs",
+      "text": "Welcome all year.",
+      "source": 0
+    }
+  ],
+  "week": {
+    "slot": "A two-hour walk",
+    "text": "Good on a bright, windy day when you want fresh air and not a swim. Start in Porthleven, walk to the bar and be back for lunch by the harbour.",
+    "pairWith": [
+      {
+        "kind": "town",
+        "slug": "porthleven",
+        "why": "where the walk begins and lunch is"
+      },
+      {
+        "kind": "attraction",
+        "slug": "museum-of-cornish-life",
+        "why": "in Helston, once a port because of this river"
+      },
+      {
+        "kind": "beach",
+        "slug": "gunwalloe-beach",
+        "why": "the next beach along"
+      }
+    ]
+  },
+  "tips": [
+    "Walk well up from the waterline and hold small children’s hands if there’s any surf.",
+    "Loose shingle is slow going, so allow longer than the map suggests."
+  ],
+  "sources": [
+    {
+      "label": "Visit Cornwall",
+      "url": "https://www.visitcornwall.com/things-to-do/beaches/loe-bar-beach"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/25382241",
+      "licence": "ODbL"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "slug": "st-austell",
+  "written": "2026-12-31",
+  "overview": [
+    "St Austell is a working town of about 20,000 people that grew up around china clay, and you’d choose it for convenience rather than looks. It has a main-line station, a cinema, a leisure centre pool and high-street shops, with the Eden Project about 14 minutes’ drive away.",
+    "It’s a sensible base if you want to see a lot in a week and don’t mind sleeping inland. Heligan, Charlestown and Mevagissey are all within about 15 minutes, and Truro and Newquay are both close enough for an easy day trip."
+  ],
+  "suits": [
+    "visitors arriving by train who’ll use buses and the odd taxi",
+    "families planning on Eden, Heligan and rainy-day back-ups",
+    "people who’d like practical shops over a sea view"
+  ],
+  "thinkTwice": [
+    "You can’t walk down to a beach from the centre in a few minutes: Porthpean and Duporth, the nearest, are over a mile and a half away.",
+    "This is an industrial town with a modern shopping precinct, so it won’t give you the harbour-cottage holiday some people picture.",
+    "Eight places to eat are mapped within a 15-minute walk, fewer than you might expect for the size of the town."
+  ],
+  "onFoot": {
+    "text": "The White River Cinema, a pharmacy, bakeries and a Co-op are all within about 300 yards of the centre. The brewery has a visitor centre and bar in Trevarthian Road, and there’s a small museum in the Market House.",
+    "source": 1
+  },
+  "parking": {
+    "text": "White River Place is the big central car park, with around 500 spaces. East Hill is smaller, about 300 yards from the centre. Both are mapped as pay parking.",
+    "source": 1
+  },
+  "gettingAround": {
+    "text": "The station is above the town centre on the line between Plymouth and Penzance, with the bus station right opposite. A dedicated bus link goes to the Eden Project, and local services reach Mevagissey and Fowey. By car, Truro is about 26 minutes and Newquay 34.",
+    "source": 0
+  },
+  "week": {
+    "slot": "A sightseeing week",
+    "text": "Give Eden one day and Heligan another, and fill the gaps with shorter stops such as Wheal Martyn, about five minutes away, which tells the china clay story. Keep the cinema, the pool and the indoor playground in reserve for rain.",
+    "pairWith": [
+      {
+        "kind": "attraction",
+        "slug": "eden-project",
+        "why": "the obvious day out, and there’s a bus"
+      },
+      {
+        "kind": "town",
+        "slug": "charlestown",
+        "why": "a historic harbour for an evening meal"
+      },
+      {
+        "kind": "beach",
+        "slug": "porthpean-beach",
+        "why": "one of the two nearest beaches to the town"
+      }
+    ]
+  },
+  "tips": [
+    "Travelling without a car? Look for somewhere to stay near the station, as the buses leave from across the road.",
+    "Check the dog rules at Porthpean if you’re visiting in July or August."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – St Austell",
+      "url": "https://en.wikipedia.org/wiki/St_Austell",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/relation/5822504",
+      "licence": "ODbL"
+    }
+  ],
+  "reviewedByRob": false
+}

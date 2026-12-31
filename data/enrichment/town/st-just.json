@@ -1,0 +1,68 @@
+{
+  "slug": "st-just",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "If you like the far west but still want a supermarket, a bakery and a pub around one small centre, St Just is the practical answer. It’s a former mining town, the most westerly in mainland Britain, with Cape Cornwall about two kilometres from the middle.",
+    "In the 19th century this was one of Cornwall’s main copper and tin districts, and the remains are now part of a World Heritage Site. Near the clock tower is the Plen an Gwarry, an old open-air ’playing place’ once used for wrestling and still occasionally for plays."
+  ],
+  "suits": [
+    "people who want Land’s End country with everyday shops on the doorstep",
+    "walkers and industrial history fans",
+    "families happy to drive ten minutes for a big sandy beach"
+  ],
+  "thinkTwice": [
+    "There’s no sandy beach in walking distance: Porth Nanven and Progo are small and rocky or bouldery, and Gwynver and Sennen are about ten minutes’ drive.",
+    "Penzance, about 15 minutes away, is the nearest station.",
+    "Day trips up-country are long, with Falmouth close to an hour and Padstow well over an hour."
+  ],
+  "onFoot": {
+    "text": "The Co-op, Warrens Bakery, a pharmacy and several pubs and cafés are clustered around the centre, with about seven places to eat mapped in all. The Kings Arms and the Star Inn are both here.",
+    "source": 1
+  },
+  "parking": {
+    "text": "There are sixteen mapped parking areas within a kilometre, the closest a minute’s walk from the centre. None is named on the map, so look for signs as you arrive.",
+    "source": 1
+  },
+  "gettingAround": {
+    "text": "St Just has its own small bus station, with routes towards Penzance, Land’s End and St Ives. By car, Sennen Cove is about 11 minutes, Penzance 15 and St Ives 31.",
+    "source": 0
+  },
+  "week": {
+    "slot": "A week at the western edge",
+    "text": "Split it between mines, cliffs and sand: Botallack and Geevor on blowy days, Sennen or Gwynver when the sun’s out, and Cape Cornwall whenever you have an evening spare.",
+    "pairWith": [
+      {
+        "kind": "attraction",
+        "slug": "cape-cornwall",
+        "why": "the headland closest to town"
+      },
+      {
+        "kind": "beach",
+        "slug": "gwynver-beach",
+        "why": "a large sandy beach with lifeguards in season"
+      },
+      {
+        "kind": "attraction",
+        "slug": "the-count-house-botallack-mine",
+        "why": "mining remains a few minutes up the coast"
+      }
+    ]
+  },
+  "tips": [
+    "Bus operators in west Cornwall have been changing, so check a current timetable before planning a car-free day.",
+    "If you’d like a livelier stay, look up when the summer Lafrowda arts festival falls; if you wouldn’t, avoid that week."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – St Just in Penwith",
+      "url": "https://en.wikipedia.org/wiki/St_Just_in_Penwith",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/relation/5867630",
+      "licence": "ODbL"
+    }
+  ]
+}

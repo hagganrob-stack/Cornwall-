@@ -1,0 +1,84 @@
+{
+  "slug": "towan",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "This is the Roseland’s Towan Beach, not the one in Newquay, and the two could hardly be less alike. Here you have a quiet, south-east-facing bay of sand and shingle with low grassy cliffs behind, and it doesn’t get packed even in high summer.",
+    "There’s not much to do except swim, walk and sit, and that’s why people like it. It’s also a good stop on the coast path out to St Anthony Head at the tip of the peninsula."
+  ],
+  "expect": [
+    {
+      "title": "Walk to St Anthony Head",
+      "text": "Many people pass through on the coast path on their way to the lighthouse, built by Trinity House in 1835.",
+      "source": 0
+    },
+    {
+      "title": "A lighthouse off the telly",
+      "text": "The one at St Anthony Head appeared in the children’s series Fraggle Rock, which may impress the parents more than the children.",
+      "source": 0
+    },
+    {
+      "title": "Space",
+      "text": "It’s a long, open shore that stays uncrowded even in high summer.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Parking",
+      "text": "The Porth Farm car park is mapped about 200 metres from the beach.",
+      "source": 1
+    },
+    {
+      "label": "Facilities",
+      "text": "Public toilets are mapped about 150 metres away, with a café or kiosk nearby. Check it’s open before you rely on it.",
+      "source": 1
+    },
+    {
+      "label": "Dogs",
+      "text": "Welcome all year.",
+      "source": 0
+    },
+    {
+      "label": "Lifeguards",
+      "text": "None are listed here, so keep an eye on your swimmers.",
+      "source": null
+    }
+  ],
+  "week": {
+    "slot": "Half a day with a walk",
+    "text": "Do the headland walk first and reward everyone with the beach afterwards. If St Mawes is too busy for you, this is a calm alternative close by.",
+    "pairWith": [
+      {
+        "kind": "attraction",
+        "slug": "national-trust-st-anthony-head",
+        "why": "the end point of the walk"
+      },
+      {
+        "kind": "town",
+        "slug": "st-mawes",
+        "why": "for a meal"
+      },
+      {
+        "kind": "town",
+        "slug": "portscatho",
+        "why": "a village in the other direction"
+      }
+    ]
+  },
+  "tips": [
+    "Put ‘Porth Farm’ or the Roseland in your sat nav, or you may end up in Newquay.",
+    "Bring footwear for the shingle parts."
+  ],
+  "sources": [
+    {
+      "label": "Visit Cornwall",
+      "url": "https://www.visitcornwall.com/things-to-do/beaches/towan-beach-the-roseland"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/164642077",
+      "licence": "ODbL"
+    }
+  ]
+}

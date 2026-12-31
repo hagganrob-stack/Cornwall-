@@ -1,0 +1,92 @@
+{
+  "slug": "porthminster-beach",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Step off the train at St Ives and Porthminster is right below you: a curve of golden sand looking across the bay to Godrevy lighthouse. Few Cornish beaches are so easy to reach without a car.",
+    "It’s the St Ives beach for families who want to swim more than surf. There are deckchairs to hire, mini golf and lifeguards in season. The town is a short walk away, and so is everyone else staying in it."
+  ],
+  "expect": [
+    {
+      "title": "Family swimming",
+      "text": "The beach has a name for safer swimming and has held a Blue Flag.",
+      "source": 0
+    },
+    {
+      "title": "Seaside extras",
+      "text": "Deckchairs and mini golf are on hand when the sandcastles lose their charm.",
+      "source": 0
+    },
+    {
+      "title": "The view",
+      "text": "You look out over St Ives Bay to Godrevy, with palm trees behind you.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Getting there",
+      "text": "The station overlooks the beach. You can park at St Erth and ride the branch line in, which is a treat in itself.",
+      "source": 0
+    },
+    {
+      "label": "Parking",
+      "text": "There’s a car park above the beach, but it gets very busy.",
+      "source": 0
+    },
+    {
+      "label": "Dogs",
+      "text": "Not allowed from 15 May to 30 September between 10am and 6pm.",
+      "source": 1
+    },
+    {
+      "label": "Lifeguards",
+      "text": "RNLI lifeguards are on duty in season.",
+      "source": 2
+    },
+    {
+      "label": "Access",
+      "text": "Sand chairs may be available from the beach café. Ring ahead rather than chancing it.",
+      "source": 0
+    }
+  ],
+  "week": {
+    "slot": "A full day or a lazy afternoon",
+    "text": "Make this your St Ives beach if you’re visiting for the day by train. You can go straight from the platform to the sand, then wander into town when you’ve dried off.",
+    "pairWith": [
+      {
+        "kind": "town",
+        "slug": "st-ives",
+        "why": "for galleries and supper"
+      },
+      {
+        "kind": "beach",
+        "slug": "harbour-beach-st-ives",
+        "why": "sand in the middle of town at low tide"
+      },
+      {
+        "kind": "beach",
+        "slug": "carbis-bay-beach",
+        "why": "the next bay along"
+      }
+    ]
+  },
+  "tips": [
+    "Take the train; it’s far less trouble than looking for a parking space.",
+    "It faces north-east, so the sun may leave earlier than you’d like. Come in the morning."
+  ],
+  "sources": [
+    {
+      "label": "Visit Cornwall",
+      "url": "https://www.visitcornwall.com/things-to-do/beaches/porthminster-beach"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    },
+    {
+      "label": "RNLI",
+      "url": "https://rnli.org/find-my-nearest/lifeguarded-beaches/St-Ives-Porthminster-Beach"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "slug": "duckpool",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Duckpool is where the wooded Coombe Valley runs out to the sea, about four miles north of Bude. It’s a wild place of pebbles and rock, with a strip of sand that shows only at low tide and Steeple Point towering roughly 100 metres overhead.",
+    "Don’t come here to swim: the currents are dangerous. Come to watch the waves, wander the low-tide sand and then walk back into the woods, which is an unusual pairing on this coast."
+  ],
+  "expect": [
+    {
+      "title": "Steeple Point",
+      "text": "It’s hard to miss: the cliff takes up most of the view from the sand.",
+      "source": 0
+    },
+    {
+      "title": "Coombe Valley",
+      "text": "Behind the beach the woods are thick with lichen, with wild flowers underfoot.",
+      "source": 0
+    },
+    {
+      "title": "Wartime leftovers",
+      "text": "Anti-tank blocks, put in before the Second World War, are still scattered along the beach.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Swimming",
+      "text": "Not suitable, because of dangerous currents. This stretch also has a long record of shipwrecks.",
+      "source": 0
+    },
+    {
+      "label": "Parking",
+      "text": "The National Trust runs the car park, and its members don’t pay. You can’t camp overnight.",
+      "source": 0
+    },
+    {
+      "label": "Facilities",
+      "text": "Public toilets are mapped about 100 metres away, but no café, so bring a flask.",
+      "source": 1
+    },
+    {
+      "label": "Dogs",
+      "text": "Allowed all year, under control.",
+      "source": 0
+    }
+  ],
+  "week": {
+    "slot": "An hour or two",
+    "text": "A good stop on a blustery day when a normal beach holds no appeal. Walk the valley if it’s too windy on the shore, and keep the swimming for Bude.",
+    "pairWith": [
+      {
+        "kind": "beach",
+        "slug": "sandy-mouth-beach",
+        "why": "another National Trust beach, with seasonal lifeguards"
+      },
+      {
+        "kind": "town",
+        "slug": "bude",
+        "why": "for cafés and beaches with lifeguards in season"
+      }
+    ]
+  },
+  "tips": [
+    "Wear sturdy shoes for the pebbles.",
+    "Go at low tide if you want to stand on sand at all.",
+    "Keep small children well away from the water’s edge."
+  ],
+  "sources": [
+    {
+      "label": "Visit Cornwall",
+      "url": "https://www.visitcornwall.com/things-to-do/beaches/duckpool-beach"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/79137093",
+      "licence": "ODbL"
+    }
+  ]
+}

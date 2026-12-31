@@ -1,0 +1,68 @@
+{
+  "slug": "par",
+  "written": "2026-12-31",
+  "overview": [
+    "Par doesn’t dress itself up. It’s a village that grew around a 19th-century harbour built to ship copper and then china clay, and the docks and clay buildings are still part of the picture. In return you get a main-line station, a large sandy beach and the Eden Project seven minutes away.",
+    "It suits a practical week on the south coast: a beach south of the village, Fowey nine minutes by car and trains for the days you’d rather not drive."
+  ],
+  "suits": [
+    "families who want a big sandy beach and Eden close at hand",
+    "rail travellers, as trains run from here to London, Penzance and Newquay",
+    "caravan and holiday-park fans"
+  ],
+  "thinkTwice": [
+    "The harbour is industrial rather than pretty, and the coast path has to turn inland through the village to get around it.",
+    "Only four places to eat are mapped within a 15-minute walk, and all of them are pubs or bars.",
+    "The beach isn’t on the doorstep of the village centre: Par Sands is about two thirds of a mile away in a straight line, and further by road."
+  ],
+  "onFoot": {
+    "text": "There’s a pasty shop, a pharmacy and several small shops, with a Co-op about two thirds of a mile away. The Par Inn, the Welcome Home and the Royal are among the pubs. Par Sands and the smaller Spit Beach are walkable if you don’t mind more than a short stroll.",
+    "source": 1
+  },
+  "parking": {
+    "text": "Eight parking areas are mapped in and around Par, the closest about a fifth of a mile from the centre. None is named in the map data, so follow the signs. The village streets form a one-way triangle, which can catch you out the first time.",
+    "source": 1
+  },
+  "gettingAround": {
+    "text": "Par station is about half a mile from the centre, on the main line and at the start of the branch to Newquay. By car, St Austell is about 11 minutes, Lostwithiel 11, Truro 36 and Newquay 40.",
+    "source": 0
+  },
+  "week": {
+    "slot": "A week by train and beach",
+    "text": "Put Eden and Fowey on separate days, as each deserves one. Take the branch line to Newquay for a day on the north coast without the parking. That leaves Par Sands for the afternoons when you don’t want to plan anything.",
+    "pairWith": [
+      {
+        "kind": "beach",
+        "slug": "par-sands",
+        "why": "the large sandy beach south of the village"
+      },
+      {
+        "kind": "attraction",
+        "slug": "eden-project",
+        "why": "a few minutes’ drive away"
+      },
+      {
+        "kind": "town",
+        "slug": "fowey",
+        "why": "a historic river town with more places to eat"
+      }
+    ]
+  },
+  "tips": [
+    "Check train times to Newquay before you commit, as it’s a branch line.",
+    "For a wider choice of restaurants, plan evenings in Fowey or Charlestown."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – Par",
+      "url": "https://en.wikipedia.org/wiki/Par,_Cornwall",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/3924348878",
+      "licence": "ODbL"
+    }
+  ],
+  "reviewedByRob": false
+}

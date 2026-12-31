@@ -1,0 +1,69 @@
+{
+  "slug": "the-lizard",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "This is as far south as you can stay in mainland Britain. The village, about ten miles below Helston, gathers around a large green with cafés and gift shops, with the lighthouse half a mile to the south and the lifeboat station half a mile to the east.",
+    "As a base it’s for people who came for the coast. Kynance Cove is about nine minutes’ drive, and once the day visitors leave you’ll still be here with eleven or so places to eat within walking distance."
+  ],
+  "suits": [
+    "coast walkers who want to start from the door",
+    "couples who want lots of scenery and several places for supper",
+    "people happy to be a long way from towns"
+  ],
+  "thinkTwice": [
+    "No supermarket or food shop is mapped within a kilometre, and the nearest supermarket is in Mullion, about 11 minutes’ drive.",
+    "None of the beaches nearby is a big lifeguarded family one: Housel Bay is small and Kynance is mapped as small and shingly.",
+    "It’s a long way back up the peninsula for days out, at about 41 minutes to Falmouth and 82 to the Eden Project."
+  ],
+  "onFoot": {
+    "text": "Lizard Point is about a kilometre from the village and Housel Bay about 800 metres in a straight line. For food, you’ll find Ann’s Pasties, the Top House Inn, the Witchball and Coast among those mapped. There’s a playground by the village too.",
+    "source": 1
+  },
+  "parking": {
+    "text": "There’s parking mapped in the middle of the village, unnamed. Lizard Point Car Park, about 800 metres away, charges.",
+    "source": 1
+  },
+  "gettingAround": {
+    "text": "Cadgwith is about 8 minutes’ drive, Mullion 11, Gweek 21 and Coverack 23. No railway station is mapped within 20 km, so plan on arriving by car.",
+    "source": 1
+  },
+  "week": {
+    "slot": "A week at the southern tip",
+    "text": "Walk the point and the lighthouse on your first evening, then take the coast in stages: Kynance early one day, Cadgwith another, and Mullion’s beaches for a swim.",
+    "pairWith": [
+      {
+        "kind": "beach",
+        "slug": "kynance-cove",
+        "why": "go early or late, since you’re staying so close"
+      },
+      {
+        "kind": "town",
+        "slug": "cadgwith",
+        "why": "a small fishing cove for crab and a pub"
+      },
+      {
+        "kind": "attraction",
+        "slug": "national-trust-lizard-point",
+        "why": "the southern tip itself, near the lighthouse"
+      }
+    ]
+  },
+  "tips": [
+    "Stock up in Helston or Mullion on the way down.",
+    "Check the tide before heading for Kynance Cove.",
+    "Keep dogs’ beach plans flexible: Housel Bay and Kynance have summer restrictions, while Pentreath has none from the Council."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – Lizard village",
+      "url": "https://en.wikipedia.org/wiki/Lizard,_Cornwall",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/29269852",
+      "licence": "ODbL"
+    }
+  ]
+}

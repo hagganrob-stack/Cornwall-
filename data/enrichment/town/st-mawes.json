@@ -1,0 +1,70 @@
+{
+  "slug": "st-mawes",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "St Mawes is a small waterfront village on the Roseland, opposite Falmouth, with a Henry VIII castle, a sailing club and about nine places to eat for some 700 residents. A year-round ferry links it with the town over the water.",
+    "It was a busy fishing port until the trade declined in the last century, and many of its houses are now holiday lets. Come for boats, short walks and lunch by the water, not for a packed sightseeing list."
+  ],
+  "suits": [
+    "couples and grown-up families",
+    "sailors",
+    "people happy to swap the car for a ferry",
+    "walkers exploring the Roseland"
+  ],
+  "thinkTwice": [
+    "By road you’re out on a limb: about 36 minutes to Truro, 44 to Falmouth and over an hour to Penzance or St Ives.",
+    "The beaches in easy reach are small and none has lifeguard cover noted, so it isn’t the obvious pick for a bucket-and-spade week.",
+    "Only three hotels and no guesthouses are mapped in the village, so expect to look at cottages or book well ahead."
+  ],
+  "onFoot": {
+    "text": "A Co-op, a bakery and a pharmacy are all a few steps from the centre, and Summers Beach, small and sandy, is about 300 metres away. About nine places to eat are mapped within a 15-minute walk, including the Victory Inn, the Rising Sun and the Watch House.",
+    "source": 1
+  },
+  "parking": {
+    "text": "Three parking areas are mapped within a kilometre, the nearest about 130 metres from the centre. They aren’t named, so check with your host where guests can leave a car for the week.",
+    "source": 1
+  },
+  "gettingAround": {
+    "text": "The ferry to Falmouth runs all year and covers in under a mile what takes around 30 by road. It also brings Falmouth’s stations into play. Portscatho is about 13 minutes’ drive, Truro 36 and the Eden Project 49.",
+    "source": 0
+  },
+  "week": {
+    "slot": "A week with the ferry",
+    "text": "Give Falmouth a day or two by boat and use the car for the Roseland’s beaches. The seasonal Place Ferry joins up the coast path for walkers.",
+    "pairWith": [
+      {
+        "kind": "attraction",
+        "slug": "st-mawes-ferry",
+        "why": "the simplest way to reach Falmouth’s museums and shops"
+      },
+      {
+        "kind": "attraction",
+        "slug": "national-trust-st-anthony-head",
+        "why": "a headland walk across the water"
+      },
+      {
+        "kind": "beach",
+        "slug": "towan",
+        "why": "a larger sandy beach elsewhere on the Roseland"
+      }
+    ]
+  },
+  "tips": [
+    "Check the last ferry back before you settle in for the evening in Falmouth.",
+    "Don’t trust straight-line distances: Falmouth’s beaches look close but are around three-quarters of an hour by road.",
+    "If you’re planning to use the Place Ferry, check it’s in season."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – St Mawes",
+      "url": "https://en.wikipedia.org/wiki/St_Mawes",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/29285389",
+      "licence": "ODbL"
+    }
+  ]
+}

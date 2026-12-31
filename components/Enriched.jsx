@@ -95,7 +95,7 @@ export function EnrichedWeek({ e, nearby = {} }) {
                 <Link href={`${href[p.kind]}${p.slug}/`} className="group block h-full border-t border-white/15 py-4 no-underline">
                   <span className="block font-[family-name:var(--font-display)] text-xl text-white group-hover:text-seaglass-300">
                     {nearby[p.slug]?.name || p.slug}
-                    {nearby[p.slug]?.km != null ? <span className="font-sans text-sm text-white/50"> · {nearby[p.slug].km} km</span> : null}
+                    {nearby[p.slug]?.away ? <span className="block font-sans text-sm text-white/60">{nearby[p.slug].away}</span> : null}
                   </span>
                   <span className="mt-1 block text-sm text-white/65">{p.why}</span>
                 </Link>

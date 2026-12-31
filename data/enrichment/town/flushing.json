@@ -1,0 +1,68 @@
+{
+  "slug": "flushing",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Flushing looks straight across the Penryn River at Falmouth, but it’s a village of under 700 people with a couple of pubs, a store and a small harbour. Stay here if you like the idea of a town in view and a village to come home to.",
+    "Dutch engineers are said to have built its quays and given it the name. Later it filled up with the captains and crews of the packet ships that carried the mail from Falmouth, and some of their grand houses still stand on St Peter’s Hill."
+  ],
+  "suits": [
+    "sailors and gig rowers",
+    "couples who want village evenings with a town nearby",
+    "people who enjoy pottering on a small shore more than a big beach"
+  ],
+  "thinkTwice": [
+    "Falmouth may be close enough to see, but it’s about 13 minutes’ drive round the head of the river.",
+    "Many of the houses are holiday homes, empty for much of the year, so it can be very quiet out of season.",
+    "The nearest beach with lifeguards is Gyllyngvase, about 14 minutes’ drive away on the other side of Falmouth."
+  ],
+  "onFoot": {
+    "text": "Flushing Stores and the Royal Standard are in the village, with a second pub on Trefusis Road and a restaurant on the quay. The small beaches at Kiln are the local summer spot. Online maps will show plenty of restaurants close by, but most of them are across the river.",
+    "source": 0
+  },
+  "parking": {
+    "text": "The nearest mapped parking is about 140 metres from the centre, but it isn’t named. Check with your host, especially for regatta week.",
+    "source": 1
+  },
+  "gettingAround": {
+    "text": "Mylor Bridge is about 5 minutes’ drive, Falmouth 13 and Truro 23. The stations that look close on a map are Falmouth’s, on the other side of the river.",
+    "source": 1
+  },
+  "week": {
+    "slot": "A waterside village week",
+    "text": "Spend mornings by the water, then choose Falmouth for museums and food or the Mylor side for a quieter day.",
+    "pairWith": [
+      {
+        "kind": "town",
+        "slug": "falmouth",
+        "why": "beaches, museums and most of the restaurants"
+      },
+      {
+        "kind": "town",
+        "slug": "mylor-bridge",
+        "why": "a neighbouring creekside village with a food shop and pub"
+      },
+      {
+        "kind": "attraction",
+        "slug": "national-maritime-museum-cornwall",
+        "why": "a good match for a village with this much seafaring history"
+      }
+    ]
+  },
+  "tips": [
+    "Check whether a passenger boat to Falmouth is running for your dates; it could save you a lot of driving.",
+    "The village regatta fills a week in high summer. Look up the dates and decide whether you want to join in or miss it."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – Flushing",
+      "url": "https://en.wikipedia.org/wiki/Flushing,_Cornwall",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/29285388",
+      "licence": "ODbL"
+    }
+  ]
+}

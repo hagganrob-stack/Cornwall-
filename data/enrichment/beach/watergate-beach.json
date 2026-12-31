@@ -1,0 +1,84 @@
+{
+  "slug": "watergate-beach",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Two miles of sand with high cliffs behind it and the Atlantic in front: Watergate Bay is beach on a very large scale. It’s about three miles from Newquay and draws surfers and kitesurfers as well as people who’ve come just to watch them.",
+    "For families, the attraction is space. There’s room for a kite, a dog and a long walk, and there are cafés and restaurants close by when the wind gets the better of you."
+  ],
+  "expect": [
+    {
+      "title": "Big waves",
+      "text": "The surf can be huge, and watching it is half the fun.",
+      "source": 0
+    },
+    {
+      "title": "Kitesurfing",
+      "text": "Skilled kitesurfers come here for the wind and waves.",
+      "source": 0
+    },
+    {
+      "title": "A very long walk",
+      "text": "The sand runs for around two miles beneath the cliffs.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Lifeguards",
+      "text": "No cover is confirmed here, so check the RNLI website before you plan a swim, and stay out of big surf unless you know what you’re doing.",
+      "source": null
+    },
+    {
+      "label": "Dogs",
+      "text": "Allowed all year. The beach is privately owned, so follow any signs.",
+      "source": 0
+    },
+    {
+      "label": "Parking",
+      "text": "A car park is mapped about 60 metres from the beach.",
+      "source": 1
+    },
+    {
+      "label": "Facilities",
+      "text": "Public toilets are mapped about 150 metres away.",
+      "source": 1
+    }
+  ],
+  "week": {
+    "slot": "Half a day, whatever the weather",
+    "text": "It’s as good for a winter stomp as for a summer picnic. On a big-swell day come to watch; on a calm one, let everyone run until they’re tired.",
+    "pairWith": [
+      {
+        "kind": "beach",
+        "slug": "mawgan-porth",
+        "why": "another sandy beach to the north"
+      },
+      {
+        "kind": "attraction",
+        "slug": "national-trust-carnewas-at-bedruthan",
+        "why": "for clifftop views up the coast"
+      },
+      {
+        "kind": "attraction",
+        "slug": "the-japanese-garden",
+        "why": "for peace after all that wind"
+      }
+    ]
+  },
+  "tips": [
+    "Keep away from the cliff foot when you choose your spot.",
+    "On a long walk, note the tide time so you aren’t caught at the far end."
+  ],
+  "sources": [
+    {
+      "label": "Visit Cornwall",
+      "url": "https://www.visitcornwall.com/things-to-do/beaches/watergate-bay-beach"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/relation/1015688",
+      "licence": "ODbL"
+    }
+  ]
+}

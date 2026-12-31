@@ -1,0 +1,68 @@
+{
+  "slug": "st-neot",
+  "written": "2026-12-31",
+  "overview": [
+    "The church is the surprise in St Neot. It’s Grade I listed and holds a remarkable set of stained glass, much of it from the 15th and 16th centuries, including a window that tells the saint’s story in 12 episodes. Around it is a village on the southern edge of Bodmin Moor with one pub and one shop.",
+    "This is a week for the moor, the woods and a quiet evening. You’re between Bodmin and Liskeard, so towns are close enough, but the coast is a trip rather than a stroll."
+  ],
+  "suits": [
+    "walkers and people who want peace in the countryside",
+    "anyone interested in churches, legends and old stones",
+    "families happy to be out exploring all day"
+  ],
+  "thinkTwice": [
+    "There’s one pub mapped, the London Inn, and nowhere else to eat within a 15-minute walk.",
+    "The nearest supermarket is about four and a half miles away as the crow flies, in the Liskeard direction.",
+    "There’s no beach close by: Looe, about 28 minutes’ drive, is the easiest seaside day."
+  ],
+  "onFoot": {
+    "text": "The shop, the playground and the church are all in the middle of the village, with the London Inn for a meal. Carnglaze Caverns, an old slate quarry that hosts concerts, is a little over half a mile away in a straight line.",
+    "source": 1
+  },
+  "parking": {
+    "text": "One car park is mapped, about 100 yards from the centre. If you’re renting a cottage, ask whether parking comes with it.",
+    "source": 1
+  },
+  "gettingAround": {
+    "text": "The railway never came to St Neot. Liskeard, on the main line, is about 13 minutes’ drive. Bodmin is about 20, the Eden Project 30, Newquay 44 and Truro 48.",
+    "source": 0
+  },
+  "week": {
+    "slot": "A week on the edge of the moor",
+    "text": "Start close to home with the church windows and Carnglaze. Golitha Falls, King Doniert’s Stone and the Hurlers are all within about 16 minutes’ drive and could make one long day. Put the coast in the middle of the week for a change of scene.",
+    "pairWith": [
+      {
+        "kind": "attraction",
+        "slug": "carnglaze-caverns",
+        "why": "underground on a wet day, or for a concert"
+      },
+      {
+        "kind": "attraction",
+        "slug": "golitha-falls-national-nature-reserve",
+        "why": "a nature reserve for a short outing"
+      },
+      {
+        "kind": "town",
+        "slug": "looe",
+        "why": "the easiest beach day from here"
+      }
+    ]
+  },
+  "tips": [
+    "Read up on the story of the saint and his fish before you see the church windows and the holy well.",
+    "Do a supermarket shop in Liskeard or Bodmin on your way in."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – St Neot",
+      "url": "https://en.wikipedia.org/wiki/St_Neot,_Cornwall",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/relation/5951174",
+      "licence": "ODbL"
+    }
+  ],
+  "reviewedByRob": false
+}

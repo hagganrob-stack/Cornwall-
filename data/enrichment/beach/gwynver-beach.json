@@ -1,0 +1,94 @@
+{
+  "slug": "gwynver-beach",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "North of Sennen Cove the sand carries on to Gwynver, a big, wild beach under steep granite cliffs. There’s no easy way in: you walk down an arduous path through the dunes, and then you have to walk back up.",
+    "That effort keeps it feeling remote. The waves are large and draw experienced local surfers, so for most families this is a beach for a walk, a picnic and a respectful look at the sea. Legend says it’s named after Guinevere, King Arthur’s queen."
+  ],
+  "expect": [
+    {
+      "title": "Big surf",
+      "text": "The waves are rarely small, and most of the people in the water know the place well.",
+      "source": 0
+    },
+    {
+      "title": "Aire Point",
+      "text": "This rocky headland closes off the right-hand end of the beach. The coast path crosses it on the way to Cape Cornwall.",
+      "source": 0
+    },
+    {
+      "title": "Scilly on the horizon",
+      "text": "On a clear day you can see the Isles of Scilly from the cliffs.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Getting down",
+      "text": "The path is steep and tiring, through dunes. It isn’t one for pushchairs or anyone unsteady on their feet.",
+      "source": 0
+    },
+    {
+      "label": "Swimming",
+      "text": "Talk to the lifeguards before anyone goes in the water, even if you’re a strong swimmer.",
+      "source": 0
+    },
+    {
+      "label": "Lifeguards",
+      "text": "RNLI cover is seasonal, so outside those dates treat it as a walking beach.",
+      "source": 2
+    },
+    {
+      "label": "Parking",
+      "text": "The car park above the beach is a small one. If it’s full, park at Sennen Cove and walk.",
+      "source": 0
+    },
+    {
+      "label": "Facilities",
+      "text": "No toilets or café are mapped here. Use the ones at Sennen Cove first.",
+      "source": 1
+    }
+  ],
+  "week": {
+    "slot": "Half a day",
+    "text": "Choose Gwynver when you want space and don’t mind earning it. With younger children, base yourselves at Sennen Cove and make Gwynver the walk.",
+    "pairWith": [
+      {
+        "kind": "beach",
+        "slug": "sennen-cove",
+        "why": "the easier beach next door"
+      },
+      {
+        "kind": "attraction",
+        "slug": "lands-end",
+        "why": "a short drive down the coast"
+      },
+      {
+        "kind": "attraction",
+        "slug": "cape-cornwall",
+        "why": "the headland to the north"
+      }
+    ]
+  },
+  "tips": [
+    "Take one bag each and leave the windbreak in the car.",
+    "Carry more water than you think you’ll need for the climb back.",
+    "If you’re learning to surf, start somewhere gentler."
+  ],
+  "sources": [
+    {
+      "label": "Visit Cornwall",
+      "url": "https://www.visitcornwall.com/things-to-do/beaches/gwynver-beach"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/844386904",
+      "licence": "ODbL"
+    },
+    {
+      "label": "RNLI",
+      "url": "https://rnli.org/find-my-nearest/lifeguarded-beaches/gwenver-beach"
+    }
+  ]
+}

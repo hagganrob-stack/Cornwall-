@@ -1,0 +1,92 @@
+{
+  "slug": "tolcarne-beach",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Tolcarne is a crescent of soft sand under Newquay’s cliffs, close to the centre of town. Swimmers, families and surfers all use it, and at low tide it links up with Great Western on one side and Lusty Glaze on the other.",
+    "Bodyboarders know it for the Tolcarne Wedge, a heavy wave that bounces back off the breakwater. It’s exciting to watch, but it’s for people who know what they’re doing."
+  ],
+  "expect": [
+    {
+      "title": "The Wedge",
+      "text": "The wave breaks towards the breakwater and rebounds into a peak that bodyboarders come for.",
+      "source": 0
+    },
+    {
+      "title": "Easier water too",
+      "text": "Away from the Wedge there’s straightforward swimming and family surfing.",
+      "source": 0
+    },
+    {
+      "title": "Low-tide pools",
+      "text": "Rock pools appear as the sea goes out.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Getting down",
+      "text": "The beach is below the cliffs, with steps mapped close by. Expect a climb back to town.",
+      "source": 1
+    },
+    {
+      "label": "Lifeguards",
+      "text": "RNLI lifeguards patrol in season. Ask them where to swim.",
+      "source": 3
+    },
+    {
+      "label": "Dogs",
+      "text": "It isn’t on the Council’s list of restricted beaches, but look for the beach’s own signs.",
+      "source": 2
+    },
+    {
+      "label": "Parking and toilets",
+      "text": "A car park is mapped about 100 metres away, with public toilets at the beach.",
+      "source": 1
+    }
+  ],
+  "week": {
+    "slot": "Half a day or longer",
+    "text": "Handy if you’re staying in Newquay without wanting to drive. It faces north-west, so it can stay bright into the evening, but bring a layer for the breeze.",
+    "pairWith": [
+      {
+        "kind": "beach",
+        "slug": "great-western-beach",
+        "why": "next door, and good for new surfers"
+      },
+      {
+        "kind": "attraction",
+        "slug": "newquay-zoo",
+        "why": "for a break from the sand"
+      },
+      {
+        "kind": "attraction",
+        "slug": "trenance-gardens",
+        "why": "for a gentle stroll"
+      }
+    ]
+  },
+  "tips": [
+    "If you walk round to the next beach at low tide, leave before the sea closes the gap.",
+    "Keep children on boards well clear of the breakwater."
+  ],
+  "sources": [
+    {
+      "label": "Visit Cornwall",
+      "url": "https://www.visitcornwall.com/things-to-do/beaches/tolcarne-beach"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/188659846",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    },
+    {
+      "label": "RNLI",
+      "url": "https://rnli.org/find-my-nearest/lifeguarded-beaches/Newquay-Great-Western-Beach"
+    }
+  ]
+}

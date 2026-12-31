@@ -1,0 +1,93 @@
+{
+  "slug": "great-western-beach",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Tucked under the cliffs close to the middle of Newquay, Great Western is a set of small sandy coves at high tide and one big beach at low tide, when it joins up with Towan and Tolcarne on either side.",
+    "It’s a friendly place to try surfing for the first time, with RNLI lifeguards in season and steady waves, and there are caves and pools for anyone staying dry. One serious note: there has been a cliff fall here, so where you put your towel matters."
+  ],
+  "expect": [
+    {
+      "title": "First waves",
+      "text": "New surfers do well here, thanks to a reliable swell.",
+      "source": 0
+    },
+    {
+      "title": "Three beaches in one",
+      "text": "At low tide you can stroll along the sand from Towan through to Tolcarne.",
+      "source": 0
+    },
+    {
+      "title": "Caves and pools",
+      "text": "Both are there to explore when the water is out.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Cliff falls",
+      "text": "Part of the beach has been cordoned off after a fall. Stay outside any barriers and don’t sit beneath the cliffs anywhere along here.",
+      "source": 0
+    },
+    {
+      "label": "Getting down",
+      "text": "A surfaced path leads down beside the Great Western Hotel, on its left-hand side. At low tide you can also walk round from the neighbouring beaches.",
+      "source": 0
+    },
+    {
+      "label": "Dogs",
+      "text": "Allowed all year.",
+      "source": 0
+    },
+    {
+      "label": "Parking and facilities",
+      "text": "A car park is mapped about 60 metres away, with toilets at the beach and several cafés nearby.",
+      "source": 1
+    },
+    {
+      "label": "Lifeguards",
+      "text": "RNLI cover is seasonal.",
+      "source": 2
+    }
+  ],
+  "week": {
+    "slot": "Half a day",
+    "text": "It works well when half the family wants to surf and the other half wants the shops. It faces north, so take an extra layer even in summer.",
+    "pairWith": [
+      {
+        "kind": "attraction",
+        "slug": "blue-reef-aquarium-newquay",
+        "why": "for a shower or an early finish"
+      },
+      {
+        "kind": "beach",
+        "slug": "towan-beach",
+        "why": "more sheltered for small paddlers"
+      },
+      {
+        "kind": "attraction",
+        "slug": "trenance-gardens",
+        "why": "a green break from the sand"
+      }
+    ]
+  },
+  "tips": [
+    "If you walk round from another beach at low tide, plan to leave by the path in case the sea has come back in.",
+    "Settle well out from the cliff foot, however tempting the shelter looks."
+  ],
+  "sources": [
+    {
+      "label": "Visit Cornwall",
+      "url": "https://www.visitcornwall.com/things-to-do/beaches/great-western-beach"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/relation/10751483",
+      "licence": "ODbL"
+    },
+    {
+      "label": "RNLI",
+      "url": "https://rnli.org/find-my-nearest/lifeguarded-beaches/Newquay-Great-Western-Beach"
+    }
+  ]
+}

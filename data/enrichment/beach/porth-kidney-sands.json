@@ -1,0 +1,88 @@
+{
+  "slug": "porth-kidney-sands",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Porth Kidney is a mile of golden sand at the mouth of the Hayle estuary, with dunes behind it and hardly anyone on it. At low tide the sea retreats so far that the beach reaches out almost a mile into St Ives Bay.",
+    "It’s quiet because it takes effort. There are no facilities, you walk in, and there are steps on the way. For a long, empty walk so close to busy St Ives, that’s a fair swap."
+  ],
+  "expect": [
+    {
+      "title": "Huge low-tide sands",
+      "text": "You can walk and walk here when the water is out, with space even when St Ives is full.",
+      "source": 0
+    },
+    {
+      "title": "Dunes and golf",
+      "text": "The dunes run along the back of the beach, with the West Cornwall Golf Club behind.",
+      "source": 0
+    },
+    {
+      "title": "The coast path to Carbis Bay",
+      "text": "The path runs behind the beach and over the headland to Carbis Bay, a short walk away.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Swimming",
+      "text": "Never swim in or near the mouth of the Hayle estuary.",
+      "source": 0
+    },
+    {
+      "label": "Getting there",
+      "text": "Walk from St Uny Church in Lelant or from Lelant station. Expect some steps.",
+      "source": 0
+    },
+    {
+      "label": "Parking",
+      "text": "The map shows a car park close to the sand, but visitor advice is that there’s nowhere to park near the beach. Plan on walking in.",
+      "source": 0
+    },
+    {
+      "label": "Lifeguards",
+      "text": "RNLI cover is seasonal.",
+      "source": 1
+    },
+    {
+      "label": "Dogs",
+      "text": "Allowed all year, but keep them on a lead on the footpath from St Uny Church.",
+      "source": 0
+    }
+  ],
+  "week": {
+    "slot": "A long half-day",
+    "text": "This is your beach for the day St Ives is heaving. Bring lunch and use the branch line: get off at Lelant, walk the sand and carry on to Carbis Bay or St Ives.",
+    "pairWith": [
+      {
+        "kind": "beach",
+        "slug": "carbis-bay-beach",
+        "why": "at the other end of the coast path walk"
+      },
+      {
+        "kind": "attraction",
+        "slug": "paradise-park-and-junglebarn",
+        "why": "for children who’d rather see birds and animals"
+      },
+      {
+        "kind": "town",
+        "slug": "lelant",
+        "why": "for the church and the station"
+      }
+    ]
+  },
+  "tips": [
+    "Watch the tide on a long walk out, because the sea has a lot of ground to come back over.",
+    "Bring water and food, and take your litter home."
+  ],
+  "sources": [
+    {
+      "label": "Visit Cornwall",
+      "url": "https://www.visitcornwall.com/things-to-do/beaches/porth-kidney-beach"
+    },
+    {
+      "label": "RNLI",
+      "url": "https://rnli.org/find-my-nearest/lifeguarded-beaches/Hayle-Porthkidney-Beach"
+    }
+  ]
+}

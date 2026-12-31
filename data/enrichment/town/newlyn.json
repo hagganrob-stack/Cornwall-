@@ -1,0 +1,68 @@
+{
+  "slug": "newlyn",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Newlyn is England’s largest fishing port, and fishing still comes first here. Trawlers share the harbour with yachts, and the shops, pubs and seafood places sit within a few minutes of the quay.",
+    "Artists came here in the 1880s and formed what became known as the Newlyn School. Today the town runs straight into Penzance, which means you get a smaller base with a bigger town’s shops, station and promenade next door."
+  ],
+  "suits": [
+    "seafood lovers",
+    "people who’d rather watch a working harbour than sit on a beach",
+    "anyone who wants Penzance nearby without staying in it"
+  ],
+  "thinkTwice": [
+    "The nearest beaches, Wherry Town and Sandy Cove, are shingle. For a large sandy one you’re looking at Long Rock, about 10 minutes’ drive.",
+    "This is a working port first and a holiday town second, so ask about noise from the harbour if you’re a light sleeper.",
+    "Few places to stay are mapped in the town itself, so you may need to book early or look along the bay."
+  ],
+  "onFoot": {
+    "text": "Two supermarkets, a bakery, a pharmacy and the Newlyn Filmhouse cinema are all mapped close to the centre. About half a dozen places to eat are within a 15-minute walk, among them Mackerel Sky and Argoe for seafood and the Swordfish Inn for a pint.",
+    "source": 1
+  },
+  "parking": {
+    "text": "Duke Street Car Park is right in the centre and charges. St. Peter’s Hill Long Stay is about half a kilometre away, a better bet for leaving the car.",
+    "source": 1
+  },
+  "gettingAround": {
+    "text": "Penzance, with the nearest station, is about six minutes’ drive. Mousehole is six minutes the other way, St Just about 13 and St Ives about 23.",
+    "source": 1
+  },
+  "week": {
+    "slot": "A harbour-town week",
+    "text": "Good for a week of short outings: gardens one day, the Penzance promenade the next, then the far west. Rainy evenings are covered by the cinema.",
+    "pairWith": [
+      {
+        "kind": "town",
+        "slug": "mousehole",
+        "why": "a smaller harbour village just along the shore"
+      },
+      {
+        "kind": "attraction",
+        "slug": "national-trust-trengwainton-garden",
+        "why": "a garden for a gentle half day"
+      },
+      {
+        "kind": "beach",
+        "slug": "long-rock-beach",
+        "why": "the nearest large stretch of sand"
+      }
+    ]
+  },
+  "tips": [
+    "Self-catering here makes sense if you like fish: you’re at the port where it’s landed.",
+    "Stay well clear of working vehicles and ropes on the quays, especially with children."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – Newlyn",
+      "url": "https://en.wikipedia.org/wiki/Newlyn",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/29170199",
+      "licence": "ODbL"
+    }
+  ]
+}

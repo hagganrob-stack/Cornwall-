@@ -1,0 +1,88 @@
+{
+  "slug": "housel-bay",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Housel Bay is a small cove tucked into the cliffs a short walk along the coast path from Lizard Point. It’s sand, but only at low tide, and only after a steep and uneven path down.",
+    "If you time it right you get a sheltered little beach with grassy, flowery cliffs all around. If you time it wrong there’s nothing to stand on, so think of it as a bonus on a walk round the Lizard and not as the whole plan."
+  ],
+  "expect": [
+    {
+      "title": "A low-tide cove",
+      "text": "The sand is uncovered and reachable only when the sea is out. Miss the low water and there’s no beach to visit.",
+      "source": 0
+    },
+    {
+      "title": "Wildlife",
+      "text": "Keep an eye out for seals and dolphins offshore, and for choughs, which breed nearby.",
+      "source": 0
+    },
+    {
+      "title": "Cliff-top walking",
+      "text": "The coast path along here runs through grass and wild flowers above rugged cliffs.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Getting there",
+      "text": "You reach it on foot along the coast path from Lizard Point. The final path to the beach is steep and rough.",
+      "source": 0
+    },
+    {
+      "label": "Parking",
+      "text": "Nothing is mapped at the cove. The Lizard Point car park is roughly half a kilometre away in a straight line, and longer on foot.",
+      "source": 1
+    },
+    {
+      "label": "Dogs",
+      "text": "Not allowed on the beach between 10am and 6pm from 1 July to 31 August.",
+      "source": 2
+    },
+    {
+      "label": "Facilities and lifeguards",
+      "text": "No toilets, café or lifeguards are listed for the beach itself.",
+      "source": null
+    }
+  ],
+  "week": {
+    "slot": "An hour or two within a Lizard day",
+    "text": "Check when low tide falls, then plan Lizard Point around it. If the timing doesn’t work, enjoy the cove from the path and save your beach time for Kynance or Kennack.",
+    "pairWith": [
+      {
+        "kind": "attraction",
+        "slug": "national-trust-lizard-point",
+        "why": "the start of the walk"
+      },
+      {
+        "kind": "beach",
+        "slug": "kynance-cove",
+        "why": "the Lizard’s famous low-tide cove"
+      },
+      {
+        "kind": "town",
+        "slug": "cadgwith",
+        "why": "a village along the coast"
+      }
+    ]
+  },
+  "tips": [
+    "Arrive before low tide, not after it, so you have the longest stretch of sand time.",
+    "Wear shoes with grip; flip-flops won’t do on that path."
+  ],
+  "sources": [
+    {
+      "label": "Visit Cornwall",
+      "url": "https://www.visitcornwall.com/things-to-do/beaches/housel-bay-beach"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/relation/11187160",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    }
+  ]
+}

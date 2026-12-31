@@ -3,6 +3,10 @@ import { TTD_ROUNDUPS, ttdRoundupPath, townTtdPairs, townTtdPath } from '../lib/
 import { FOOD_ROUNDUPS, foodRoundupPath, townFoodPairs, townFoodPath } from '../lib/foodRoundups';
 import { food } from '../lib/data';
 import { ROUNDUPS, roundupPath, townRoundupPairs, townRoundupPath } from '../lib/roundups';
+import { PRACTICAL } from '../data/practical';
+import { weeks } from '../lib/weeks';
+import { walks } from '../lib/walks';
+import { months } from '../lib/months';
 import { SITE_URL } from '../lib/site';
 
 // Every pre-rendered page, with its data's last-checked date where we have one.
@@ -13,6 +17,11 @@ export default function sitemap() {
     u('/beaches/'),
     u('/towns/'),
     u('/my-week/'),
+    ...['/guides/', '/weeks/', '/walks/', '/months/', '/events/', '/where-to-stay/', '/raining/', '/compare/'].map((p) => u(p)),
+    ...PRACTICAL.map(([s]) => u(`/guides/${s}/`)),
+    ...weeks.map((w) => u(`/weeks/${w.slug}/`)),
+    ...walks.map((w) => u(`/walks/${w.slug}/`)),
+    ...months.map((m) => u(`/months/${m.slug}/`)),
     ...['/about/', '/editorial-policy/', '/affiliate-disclosure/', '/corrections/'].map((p) => u(p)),
     ...regions.map((r) => u(`/regions/${r.slug}/`)),
     ...Object.values(ROUNDUPS).map((r) => u(roundupPath(r))),

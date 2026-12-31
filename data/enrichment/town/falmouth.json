@@ -1,0 +1,70 @@
+{
+  "slug": "falmouth",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "For a week that doesn’t depend on the weather, Falmouth is hard to argue with. It’s a port town with sandy beaches on one side, a harbour on the other, and museums, galleries, a cinema and more than two dozen places to eat in between.",
+    "The docks are still at work, there’s a university campus in town, and Henry VIII’s Pendennis Castle stands guard at the harbour mouth. Boats run to St Mawes and up the Fal, so some of the easiest days out don’t involve driving at all."
+  ],
+  "suits": [
+    "families with mixed ages and interests",
+    "people coming by train or without a car",
+    "anyone who wants town evenings as well as beach days",
+    "sailors and boat-trip fans"
+  ],
+  "thinkTwice": [
+    "The beaches aren’t in the town centre: Gyllyngvase is about 1.2 km away in a straight line.",
+    "It’s on the south coast, so the north-coast resorts are a drive, with Newquay about 51 minutes and St Ives 54.",
+    "This is a town of around 24,000 people with a working dock, so it won’t feel like a village."
+  ],
+  "onFoot": {
+    "text": "Around 27 places to eat are mapped within a 15-minute walk of the centre, with small food shops, bakeries and the Phoenix cinema. The art gallery and the National Maritime Museum are both under a kilometre away.",
+    "source": 1
+  },
+  "parking": {
+    "text": "Church Street, Well Lane (short stay) and the Moor are the central pay car parks. Town Quarry, about 400 metres out, and Grove Place, about 600, are the alternatives.",
+    "source": 1
+  },
+  "gettingAround": {
+    "text": "Falmouth has three stations on the branch line from Truro, a journey of under half an hour. Driving, Truro is about 24 minutes, Helston about 22, and the Eden Project 57. Ferries go to St Mawes and up the river.",
+    "source": 0
+  },
+  "week": {
+    "slot": "A week with something for every forecast",
+    "text": "Beach when it’s fine, castle and museum when it isn’t, and at least one day by boat. If you drive anywhere, make it the Helford gardens or the Lizard.",
+    "pairWith": [
+      {
+        "kind": "beach",
+        "slug": "gyllyngvase-beach",
+        "why": "the main sandy beach, with lifeguards in season"
+      },
+      {
+        "kind": "attraction",
+        "slug": "national-maritime-museum-cornwall",
+        "why": "an easy answer to a wet day"
+      },
+      {
+        "kind": "attraction",
+        "slug": "st-mawes-ferry",
+        "why": "the easy way across to the Roseland"
+      }
+    ]
+  },
+  "tips": [
+    "Staying near Gyllyngvase suits a beach week; staying near the Moor suits eating out. Decide which matters more.",
+    "Don’t be tempted to drive to St Mawes when the ferry’s running: it’s about 46 minutes by road.",
+    "Falmouth Town station is the one for the beach and the maritime museum."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – Falmouth",
+      "url": "https://en.wikipedia.org/wiki/Falmouth,_Cornwall",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/relation/5822224",
+      "licence": "ODbL"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "slug": "polperro",
+  "written": "2026-12-31",
+  "overview": [
+    "Cars stop at the edge of Polperro. Visitors park at Crumplehorn and walk half a mile through the village to the harbour, past closely packed fishermen’s cottages and along streets too narrow for much else. About a dozen commercial boats still fish from here.",
+    "Staying overnight gives you the village before and after the day trippers. It’s a week for harbour evenings, boat trips and coast-path walks, with Looe about 11 minutes’ drive away when you need a supermarket or a train."
+  ],
+  "suits": [
+    "couples and walkers who want an old fishing village around them",
+    "people happy to park the car and mostly leave it",
+    "families with older children who’ll enjoy smuggling stories"
+  ],
+  "thinkTwice": [
+    "You can’t simply pull up outside: luggage, shopping and tired children all have to get from the car park to your door, so ask how that works before you book.",
+    "It’s a well-known day-trip spot and gets a lot of visitors in summer.",
+    "Newquay, Padstow and Truro are all over an hour’s drive, so it’s a poor base for touring the whole county."
+  ],
+  "onFoot": {
+    "text": "Bakeries, two food shops and a pharmacy are all close to the harbour, and there are several pubs, including the Blue Peter and the Three Pilchards. The fishing and smuggling museum and the small sandy beach are both by the water.",
+    "source": 1
+  },
+  "parking": {
+    "text": "The main visitor car park is at Crumplehorn, at the northern end of the village. If you don’t fancy the half-mile walk to the harbour, there are tuk-tuks and horse-and-cart rides.",
+    "source": 0
+  },
+  "gettingAround": {
+    "text": "Looe has the nearest station, about 11 minutes’ drive. Polruan is about 20 minutes, Fowey 33, the Eden Project 42 and Newquay just over an hour.",
+    "source": 1
+  },
+  "week": {
+    "slot": "A harbour-and-coast-path week",
+    "text": "Walk first, drive later. The coast path heads east to Talland Bay and west towards Lansallos and Lantic Bay, so you can fill two or three days without the car. Keep a calm day for a boat trip from the harbour; dolphins and seals are sometimes seen.",
+    "pairWith": [
+      {
+        "kind": "beach",
+        "slug": "talland-sand",
+        "why": "a small sandy beach along the coast path"
+      },
+      {
+        "kind": "town",
+        "slug": "looe",
+        "why": "shops, a bigger beach and the train"
+      },
+      {
+        "kind": "attraction",
+        "slug": "polperro-harbour-heritage-museum",
+        "why": "fishing and smuggling history on the harbourside"
+      }
+    ]
+  },
+  "tips": [
+    "Pack an overnight bag you can carry easily, and leave the rest until you’ve found your bearings.",
+    "See the harbour early or late in the day in summer.",
+    "If you want live music and street entertainment, look up the Polperro Festival, an early-summer event."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – Polperro",
+      "url": "https://en.wikipedia.org/wiki/Polperro",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/relation/5839692",
+      "licence": "ODbL"
+    }
+  ],
+  "reviewedByRob": false
+}

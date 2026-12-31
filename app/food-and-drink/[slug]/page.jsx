@@ -1,6 +1,7 @@
+import { away } from '../../../lib/driveServer';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { food, foodBySlug, townBySlug, regionBySlug, heroImage, imgSrc, FOOD_FEATURES, KIND_LABEL } from '../../../lib/data';
+import { food, foodBySlug, townBySlug, regionBySlug, heroImage, imgSrc, FOOD_FEATURES, KIND_LABEL, fmtDate } from '../../../lib/data';
 import { FOOD_ROUNDUPS, foodRoundupPath } from '../../../lib/foodRoundups';
 import { foodTitle, foodDescription, foodLd } from '../../../lib/seo';
 import Hero from '../../../components/Hero';
@@ -69,14 +70,20 @@ export default async function FoodPage({ params }) {
   return (
     <article>
       <JsonLd data={foodLd(v, `/food-and-drink/${v.slug}/`)} />
-      <Hero crumbs={[['Home', '/'], ['Food and drink', '/food-and-drink/'], [town.name, `/towns/${town.slug}/`], [name]]} lastChecked={v.lastChecked} image={heroImage(v)} title={name} kicker={`${KIND_LABEL[v.kind]} · ${v.townDistanceKm < 1 ? 'in' : `${v.townDistanceKm} km from`} ${town.name}`} lat={v.lat} lng={v.lng} mapSpan={150} actions={<><SaveButton wide k="f" s={v.slug} name={name} />{v.website ? <a href={v.website} rel="nofollow noopener" target="_blank" className="btn-ghost">Website and menus</a> : null}{v.phone ? <a href={`tel:${v.phone.replace(/\s/g, '')}`} className="btn-ghost">Call {v.phone}</a> : null}</>}>
+      <Hero crumbs={[['Home', '/'], ['Food and drink', '/food-and-drink/'], [town.name, `/towns/${town.slug}/`], [name]]} lastChecked={v.lastChecked} image={heroImage(v)} title={name} kicker={`${KIND_LABEL[v.kind]} · ${v.townDistanceKm < 1 ? `in ${town.name}` : `${away(`w/${town.slug}`, `f/${v.slug}`, v.townDistanceKm).replace(' away', '')} from ${town.name}`}`} lat={v.lat} lng={v.lng} mapSpan={150} actions={<><SaveButton wide k="f" s={v.slug} name={name} />{v.website ? <a href={v.website} rel="nofollow noopener" target="_blank" className="btn-ghost">Website and menus</a> : null}{v.phone ? <a href={`tel:${v.phone.replace(/\s/g, '')}`} className="btn-ghost">Call {v.phone}</a> : null}</>}>
         <FoodBadges v={v} max={6} />
       </Hero>
-      <Container className="mt-8 grid gap-12 lg:grid-cols-[minmax(0,1fr)_340px]">
+      <Container className="mt-8 grid grid-cols-1 gap-12 lg:grid-cols-[minmax(0,1fr)_340px]">
         <div>
           <WeVisited place={v} />
           <Rating rating={v.rating} className="mb-6" />
           <p className="max-w-[60ch] font-[family-name:var(--font-display)] text-[1.6rem] leading-[1.45] text-atlantic-950">{v.customDescription || v.description}</p>
+          {v.menuPrices ? (
+            <div className="mt-8 max-w-[60ch] rounded-3xl bg-sand-100 p-6">
+              <p className="font-[family-name:var(--font-display)] text-2xl">About £{v.menuPrices.low} to £{v.menuPrices.high} a dish</p>
+              <p className="mt-1.5 text-[15px] leading-relaxed text-atlantic-950/75">That’s the middle half of {v.menuPrices.n} prices on <a href={v.menuPrices.url} rel="nofollow noopener" target="_blank">their online menu</a>, sides and puddings included, on {fmtDate(v.menuPrices.checked)}. Menus change, so check before you go.</p>
+            </div>
+          ) : null}
           <h2 className="mt-16 mb-6 text-3xl sm:text-4xl">What their website says</h2>
           <WebsiteSays v={v} />
 
@@ -93,9 +100,9 @@ export default async function FoodPage({ params }) {
         </div>
         <aside className="space-y-6 lg:sticky lg:top-24 lg:self-start">
           <OsmMap lat={v.lat} lng={v.lng} zoomDeg={0.006} label={name} />
-          <Nearby title="Beaches nearby" items={v.nearbyBeaches} base="/beaches/" />
-          <Nearby title="Things to do nearby" items={v.nearbyAttractions} base="/things-to-do/" />
-          <Nearby title="Other places to eat nearby" items={v.nearbyFood} base="/food-and-drink/" />
+          <Nearby title="Beaches nearby" items={v.nearbyBeaches} from={`f/${v.slug}`} base="/beaches/" />
+          <Nearby title="Things to do nearby" items={v.nearbyAttractions} from={`f/${v.slug}`} base="/things-to-do/" />
+          <Nearby title="Other places to eat nearby" items={v.nearbyFood} from={`f/${v.slug}`} base="/food-and-drink/" />
           {inRoundups.length ? (
             <div className="flex flex-wrap gap-2">
               {inRoundups.map((r) => (

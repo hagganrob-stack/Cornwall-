@@ -1,0 +1,93 @@
+{
+  "slug": "port-gaverne-beach",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "A few minutes from Port Isaac, Port Gaverne is its smaller and less famous neighbour. The cove is narrow and sheltered, with plenty of sand when the tide is out and rock pools for the children.",
+    "It was once a working port handling slate and coal, and a busy place for pilchard fishing. The National Trust owns it now, and it has changed very little."
+  ],
+  "expect": [
+    {
+      "title": "Low-tide sand and pools",
+      "text": "A small beach, but a good one for families when the water has gone down.",
+      "source": 0
+    },
+    {
+      "title": "A former port",
+      "text": "It’s hard to picture now, but this was once busy with slate, coal and pilchards.",
+      "source": 0
+    },
+    {
+      "title": "Doc Martin",
+      "text": "If the cove seems familiar, it has turned up in the series several times.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Tide",
+      "text": "The sand is a low-tide thing, so time your visit.",
+      "source": 0
+    },
+    {
+      "label": "Parking",
+      "text": "Port Isaac’s main car park is mapped about 300 metres away.",
+      "source": 1
+    },
+    {
+      "label": "Toilets",
+      "text": "Public toilets are mapped at the beach.",
+      "source": 1
+    },
+    {
+      "label": "Lifeguards",
+      "text": "None are listed. The cove is sheltered, but keep small swimmers within reach.",
+      "source": null
+    },
+    {
+      "label": "Dogs",
+      "text": "There’s no Council restriction here.",
+      "source": 2
+    }
+  ],
+  "week": {
+    "slot": "Two or three hours",
+    "text": "Do Port Isaac and Port Gaverne together: the village first, then the beach as the tide drops. If the village feels crowded, this is where to escape to.",
+    "pairWith": [
+      {
+        "kind": "town",
+        "slug": "port-isaac",
+        "why": "the village next door"
+      },
+      {
+        "kind": "beach",
+        "slug": "trebarwith-strand",
+        "why": "another beach further up the coast"
+      },
+      {
+        "kind": "town",
+        "slug": "polzeath",
+        "why": "for surf lessons and a wide beach"
+      }
+    ]
+  },
+  "tips": [
+    "Say it ‘gay-verne’ if you’re asking for directions.",
+    "Bring nets and buckets rather than surfboards."
+  ],
+  "sources": [
+    {
+      "label": "Visit Cornwall",
+      "url": "https://www.visitcornwall.com/things-to-do/beaches/port-gaverne-beach"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/142529940",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    }
+  ]
+}

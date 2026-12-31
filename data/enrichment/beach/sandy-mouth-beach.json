@@ -1,0 +1,98 @@
+{
+  "slug": "sandy-mouth-beach",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Sandy Mouth is a wild National Trust beach north of Bude where the rocks are as interesting as the sea. The cliffs are twisted, folded and around 300 million years old, and a waterfall breaks through them on to the shore.",
+    "There’s pebble as well as sand, so don’t expect a smooth shore. As the water falls the beach widens, rock pools appear and it joins up with its neighbours, so you can walk for nearly two miles towards Bude."
+  ],
+  "expect": [
+    {
+      "title": "Extraordinary rocks",
+      "text": "The cliffs hold fossilised plants as well as those folded layers, and are protected for their geology.",
+      "source": 0
+    },
+    {
+      "title": "The waterfall",
+      "text": "It drops down the cliff line at the back of the beach.",
+      "source": 0
+    },
+    {
+      "title": "A very long low-tide walk",
+      "text": "The sand links up with other beaches as far as Crooklets.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Tide",
+      "text": "If you walk along the shore, know when the tide turns and leave plenty of time to get back to a way off the beach.",
+      "source": null
+    },
+    {
+      "label": "Lifeguards",
+      "text": "RNLI cover is seasonal.",
+      "source": 3
+    },
+    {
+      "label": "Parking",
+      "text": "The car park is mapped about 300 metres from the beach.",
+      "source": 1
+    },
+    {
+      "label": "Toilets",
+      "text": "Public toilets are mapped about 150 metres from the beach.",
+      "source": 1
+    },
+    {
+      "label": "Dogs",
+      "text": "It isn’t on the Council’s list of beaches with restrictions.",
+      "source": 2
+    }
+  ],
+  "week": {
+    "slot": "Half a day at low tide",
+    "text": "Give it your lowest tide of the week. It’s ideal for children who collect stones and ask questions, and for anyone who finds Bude’s town beaches too busy.",
+    "pairWith": [
+      {
+        "kind": "beach",
+        "slug": "duckpool",
+        "why": "a wilder beach under a huge cliff"
+      },
+      {
+        "kind": "beach",
+        "slug": "northcott-mouth-beach",
+        "why": "for a shipwreck at low tide"
+      },
+      {
+        "kind": "town",
+        "slug": "bude",
+        "why": "for food and the sea pool"
+      }
+    ]
+  },
+  "tips": [
+    "Stand well back from the cliffs when you’re looking at the rock layers.",
+    "Wear shoes you can walk over pebbles in.",
+    "Leave the fossils where they are for the next family to find."
+  ],
+  "sources": [
+    {
+      "label": "Visit Cornwall",
+      "url": "https://www.visitcornwall.com/things-to-do/beaches/sandymouth-beach"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/9641492875",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    },
+    {
+      "label": "RNLI",
+      "url": "https://rnli.org/find-my-nearest/lifeguarded-beaches/Bude-Sandymouth-Beach"
+    }
+  ]
+}

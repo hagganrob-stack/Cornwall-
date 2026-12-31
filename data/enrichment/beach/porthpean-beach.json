@@ -1,0 +1,93 @@
+{
+  "slug": "porthpean-beach",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Porthpean is a small, sheltered beach of golden sand just along the coast from Charlestown, with cliffs around it and farmland above. It’s a favourite with people who live nearby, and it’s an easy one for a swim or a paddle.",
+    "The one awkward bit is the hill. The walk between the car park and the sand is steep, so spare a thought for whoever ends up carrying the bags at home time."
+  ],
+  "expect": [
+    {
+      "title": "A calm dip",
+      "text": "The cove is sheltered, which suits swimmers and children who like to paddle.",
+      "source": 0
+    },
+    {
+      "title": "A neat stretch of sand",
+      "text": "It’s around 200 metres long, so you can see the whole family from one spot.",
+      "source": 1
+    },
+    {
+      "title": "Charlestown nearby",
+      "text": "The historic harbour village is close by for a meal or a look round.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Getting down",
+      "text": "There’s a steep slope between the car park and the beach.",
+      "source": 0
+    },
+    {
+      "label": "Parking",
+      "text": "The car park is privately run.",
+      "source": 0
+    },
+    {
+      "label": "Dogs",
+      "text": "Not allowed from 1 July to 31 August between 10am and 6pm.",
+      "source": 2
+    },
+    {
+      "label": "Toilets",
+      "text": "There are toilets at the beach.",
+      "source": 0
+    },
+    {
+      "label": "Lifeguards",
+      "text": "None are listed for Porthpean.",
+      "source": null
+    }
+  ],
+  "week": {
+    "slot": "A morning, or after a day out",
+    "text": "It’s close enough to the Eden Project for a cool-down swim afterwards. Facing south-east, it’s likely to be sunnier earlier in the day than later.",
+    "pairWith": [
+      {
+        "kind": "town",
+        "slug": "charlestown",
+        "why": "for the harbour and somewhere to eat"
+      },
+      {
+        "kind": "attraction",
+        "slug": "eden-project",
+        "why": "the big day out nearby"
+      },
+      {
+        "kind": "beach",
+        "slug": "pentewan-beach",
+        "why": "another beach down the coast"
+      }
+    ]
+  },
+  "tips": [
+    "Take only what you can carry back up the slope.",
+    "On a hot weekend come early, because small beaches fill quickly."
+  ],
+  "sources": [
+    {
+      "label": "Visit Cornwall",
+      "url": "https://www.visitcornwall.com/things-to-do/beaches/porthpean-beach"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/903026640",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    }
+  ]
+}

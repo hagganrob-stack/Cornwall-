@@ -1,0 +1,68 @@
+{
+  "slug": "rock",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Rock faces Padstow across the Camel estuary, and life here revolves around the water: dinghies, windsurfers, water-skiers and the little ferry going to and fro. At low tide you can walk the sands for a couple of miles, right round to Daymer Bay.",
+    "It has a reputation as a well-heeled holiday spot, and a higher proportion of second homes than anywhere else in Cornwall. Most of the houses sit back from the water along the road to Pityme, so look closely at where a cottage is before you book."
+  ],
+  "suits": [
+    "sailing and watersports families",
+    "anyone who likes long low-tide walks on sand",
+    "visitors who want Padstow close by without staying in it"
+  ],
+  "thinkTwice": [
+    "No supermarket is mapped in the village. The one that looks nearest is over the water in Padstow, so on this side you’ll be driving to Polzeath or Wadebridge.",
+    "The nearest beach listed with RNLI lifeguards is Polzeath, about 11 minutes’ drive away.",
+    "Without the ferry, Padstow is about half an hour by road."
+  ],
+  "onFoot": {
+    "text": "Brea Beach is a little over a kilometre away. Nursey Stores, a bakery and five places to eat, including The Mariners and St Enodoc, are mapped within a 15-minute walk of the village centre.",
+    "source": 1
+  },
+  "parking": {
+    "text": "Four parking areas are mapped within a kilometre. Rock Quarry Car Park is the named one, with about 127 spaces, roughly a kilometre from the centre of the village.",
+    "source": 1
+  },
+  "gettingAround": {
+    "text": "Polzeath is about 6 minutes’ drive, Wadebridge 14 and the Eden Project about 45. For Padstow, leave the car behind and take the Black Tor Ferry. No station is mapped nearby.",
+    "source": 0
+  },
+  "week": {
+    "slot": "A week on the estuary",
+    "text": "Let the tide decide the day: low water for walking the sands to Daymer Bay, higher water for boats. Go to Padstow by ferry for lunch rather than by car, and keep Polzeath for days when the children want waves.",
+    "pairWith": [
+      {
+        "kind": "beach",
+        "slug": "daymer-bay",
+        "why": "the far end of the low-tide walk"
+      },
+      {
+        "kind": "town",
+        "slug": "padstow",
+        "why": "a ferry ride for lunch and the harbour"
+      },
+      {
+        "kind": "town",
+        "slug": "polzeath",
+        "why": "lifeguards and surf"
+      }
+    ]
+  },
+  "tips": [
+    "Check the last ferry back before you book a table in Padstow.",
+    "Beaches that look close on a map may be on the Padstow bank: St George’s Cove is one."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – Rock, Cornwall",
+      "url": "https://en.wikipedia.org/wiki/Rock,_Cornwall",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/1595259983",
+      "licence": "ODbL"
+    }
+  ]
+}

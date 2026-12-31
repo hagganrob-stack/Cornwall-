@@ -1,0 +1,88 @@
+{
+  "slug": "harbour-beach-st-ives",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "When the tide drops out of St Ives harbour it leaves a soft sandy beach directly in front of the shops, pubs and galleries. You can buy a pasty, walk down and eat it with your feet in the sand.",
+    "Stone piers on two sides keep off the wind and the stronger currents, which makes it a good place for sandcastles and a gentle swim. It’s a working harbour, though, so you share it with boats, and in summer with a great many other people."
+  ],
+  "expect": [
+    {
+      "title": "Sheltered paddling",
+      "text": "The piers take the sting out of the sea, so it suits smaller children.",
+      "source": 0
+    },
+    {
+      "title": "Smeaton’s Pier",
+      "text": "The pier on the east side dates from the 1760s. It was extended, and given its lighthouse, towards the end of the 1800s.",
+      "source": 0
+    },
+    {
+      "title": "The lifeboat",
+      "text": "The lifeboat station is at the southern end. In an emergency you may see the boat towed across the sand by a large tractor.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Tide",
+      "text": "This is a low-tide beach. As the harbour fills, the sand goes and the boats start moving.",
+      "source": 0
+    },
+    {
+      "label": "Boats",
+      "text": "If you swim when the tide is in, watch out for moving craft. If the lifeboat is launching, clear the way quickly.",
+      "source": 0
+    },
+    {
+      "label": "Dogs",
+      "text": "Not allowed from 1 July to 31 August between 10am and 6pm.",
+      "source": 1
+    },
+    {
+      "label": "Parking",
+      "text": "Driving in and finding a space near the harbour are both very difficult in summer. Leave the car further out if you can.",
+      "source": 0
+    },
+    {
+      "label": "Lifeguards",
+      "text": "None are listed for the harbour. Porthmeor and Porthminster have seasonal cover.",
+      "source": null
+    }
+  ],
+  "week": {
+    "slot": "An hour or two at low tide",
+    "text": "Slot it into a day in St Ives rather than building the day around it. Let the children dig while you take turns looking round the galleries.",
+    "pairWith": [
+      {
+        "kind": "attraction",
+        "slug": "tate-st-ives",
+        "why": "for art, or shelter from rain"
+      },
+      {
+        "kind": "beach",
+        "slug": "porthminster-beach",
+        "why": "more room and seasonal lifeguards"
+      },
+      {
+        "kind": "attraction",
+        "slug": "st-ives-museum",
+        "why": "for the story of the town"
+      }
+    ]
+  },
+  "tips": [
+    "Check the tide before promising anyone a sandcastle.",
+    "Come into St Ives early, or by the branch line train, and save yourself the hunt for a parking space."
+  ],
+  "sources": [
+    {
+      "label": "Visit Cornwall",
+      "url": "https://www.visitcornwall.com/things-to-do/beaches/st-ives-harbour-beach"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    }
+  ]
+}

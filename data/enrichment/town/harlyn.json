@@ -1,0 +1,68 @@
+{
+  "slug": "harlyn",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Harlyn is tiny: a pub, a hotel in the old farmhouse and a lot of holiday lets, set just inland from a large surf beach.",
+    "What makes it work for a week is the choice of sand. Half a dozen beaches, from Trevone round to Treyarnon, are within about 7 minutes’ drive."
+  ],
+  "suits": [
+    "beginner surfers and their families",
+    "dog owners, with no Council restriction listed at Harlyn, Constantine or Treyarnon",
+    "people happy to cook in and visit Padstow for the rest"
+  ],
+  "thinkTwice": [
+    "Only two places to eat are mapped nearby, The Harlyn and the restaurant at The Pig, so you’ll be driving or cooking most evenings.",
+    "The nearest supermarket and pharmacy are in Padstow, about 8 minutes away.",
+    "Much of the village is second homes, so don’t expect much going on outside the holidays."
+  ],
+  "onFoot": {
+    "text": "Harlyn Bay is about 500 m away, with seasonal lifeguards. The Harlyn pub and The Pig are both within a 15-minute walk, and a small shop is mapped about 900 m off.",
+    "source": 1
+  },
+  "parking": {
+    "text": "Harlyn Bay Car Park is about 300 m from the village centre and is the named one of the two mapped within a kilometre.",
+    "source": 1
+  },
+  "gettingAround": {
+    "text": "Constantine Bay is about 4 minutes’ drive, Trevone 5 and Padstow 8. Newquay is just over half an hour, and the Eden Project and Truro about 45 minutes.",
+    "source": 1
+  },
+  "week": {
+    "slot": "A beach-hopping week",
+    "text": "Have a surf lesson early in the week, then try a different beach each day. If the wind is wrong at Harlyn, drive the few minutes round to Constantine Bay or Mother Ivey’s Bay before giving up on the sea.",
+    "pairWith": [
+      {
+        "kind": "beach",
+        "slug": "mother-ivys-bay",
+        "why": "the next bay to the west"
+      },
+      {
+        "kind": "attraction",
+        "slug": "trevose-head-lighthouse",
+        "why": "a walk out on the headland"
+      },
+      {
+        "kind": "town",
+        "slug": "padstow",
+        "why": "for shops, supper and the ferry"
+      }
+    ]
+  },
+  "tips": [
+    "Reserve a table before you travel if you’re coming in the school holidays, because there are so few.",
+    "The Bronze Age gold crescents found here in 1865 are in the Royal Cornwall Museum in Truro, a good rainy-day follow-up."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – Harlyn",
+      "url": "https://en.wikipedia.org/wiki/Harlyn",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/1745986241",
+      "licence": "ODbL"
+    }
+  ]
+}

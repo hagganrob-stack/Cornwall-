@@ -1,0 +1,68 @@
+{
+  "slug": "carbis-bay",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Carbis Bay is next door to St Ives, almost joined on, with its own sandy bay and its own railway station just above it. World leaders met here for the G7 in 2021, but day to day this is a popular family beach.",
+    "Stay here if you want St Ives close at hand but would rather sleep outside it. The train does the parking for you."
+  ],
+  "suits": [
+    "families who want a lifeguarded beach near St Ives",
+    "car-free visitors, as the station is on the doorstep",
+    "people who prefer a hotel, with five mapped here"
+  ],
+  "thinkTwice": [
+    "Only one place to eat, Romano’s, is mapped within a 15-minute walk, so most evenings out will be in St Ives.",
+    "The beach car park has only about 40 spaces.",
+    "You’re in the far west, so allow about an hour to the Eden Project or Padstow."
+  ],
+  "onFoot": {
+    "text": "The beach is about 300 m from the centre and has seasonal lifeguards. A Costcutter is about 500 m away and a Tesco about 650 m. The coast path passes above the sand.",
+    "source": 1
+  },
+  "parking": {
+    "text": "The car park for the beach, with about 40 spaces, is about 160 m from the centre, and four parking areas are mapped within a kilometre. Book somewhere with a space of its own if you’re bringing a car.",
+    "source": 1
+  },
+  "gettingAround": {
+    "text": "Trains on the branch line run to St Ives one way and St Erth the other, where you can change for Penzance or London. By car, St Ives is about 8 minutes, Penzance 19 and Truro 37.",
+    "source": 0
+  },
+  "week": {
+    "slot": "A St Ives week from next door",
+    "text": "Alternate days on your own beach with trips into St Ives by train. Have a car day for Trencrom Hill and Chysauster, or for Penzance and the south coast.",
+    "pairWith": [
+      {
+        "kind": "town",
+        "slug": "st-ives",
+        "why": "galleries, harbour and supper"
+      },
+      {
+        "kind": "beach",
+        "slug": "porth-kidney-sands",
+        "why": "a large beach without a Council dog restriction"
+      },
+      {
+        "kind": "attraction",
+        "slug": "tate-st-ives",
+        "why": "for a wet day"
+      }
+    ]
+  },
+  "tips": [
+    "Dogs are restricted on Carbis Bay Beach from mid-May to the end of September, so take them to Porth Kidney Sands.",
+    "Look for the Knill Monument behind the village, a 50-foot memorial locals call The Steeple."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – Carbis Bay",
+      "url": "https://en.wikipedia.org/wiki/Carbis_Bay",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/29171794",
+      "licence": "ODbL"
+    }
+  ]
+}

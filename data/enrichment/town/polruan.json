@@ -1,0 +1,68 @@
+{
+  "slug": "polruan",
+  "written": "2026-12-31",
+  "overview": [
+    "Water surrounds Polruan on three sides, and there’s one road in and out. The village climbs steeply from its quay opposite Fowey, with boatbuilding rather than fishing in its past and a population of just over 500 today.",
+    "The foot ferry is what makes it work as a base. It runs to Fowey every day of the year, so you can sleep somewhere small and still have a town’s worth of restaurants and shops across the river. By car it’s a different story, so this is a week for staying local."
+  ],
+  "suits": [
+    "people who’d enjoy going out to dinner by boat",
+    "walkers with sturdy legs",
+    "anyone who likes Fowey but would rather sleep in a much smaller place"
+  ],
+  "thinkTwice": [
+    "The village is very steep, so it’s a poor choice if anyone struggles with hills.",
+    "Driving anywhere to the west takes time: Fowey is about 24 minutes by road, the Eden Project 37 and Truro 66.",
+    "Not much accommodation is mapped here, so your dates may decide things for you."
+  ],
+  "onFoot": {
+    "text": "Polruan Village Store and the Crumpets Too bakery are both right in the centre, with the Russell Inn and the Lugger Inn as the village pubs. There’s a playground about 200 yards away. For a pharmacy and more restaurants, take the foot ferry to Fowey.",
+    "source": 1
+  },
+  "parking": {
+    "text": "Quay Car Park is down by the water and Polruan Car Park is at the top of the hill. Both are mapped as pay parking. Think about the climb before you choose.",
+    "source": 1
+  },
+  "gettingAround": {
+    "text": "The foot ferry to Fowey crosses about every 15 minutes. For the car, there’s a ferry at Bodinnick, about four miles away; if it isn’t running you have to go round by Lostwithiel. Looe is about 27 minutes’ drive and Polperro 20.",
+    "source": 0
+  },
+  "week": {
+    "slot": "A week with a ferry for a front door",
+    "text": "Spend the first days on foot: the 14th-century blockhouse guarding the river mouth, the ruin of St Saviour’s above the village and Fowey across the water. When you do take the car out, go east to Polperro and Looe, which are easier to reach than the places west of the river.",
+    "pairWith": [
+      {
+        "kind": "beach",
+        "slug": "lantic-bay",
+        "why": "a sandy bay a short drive along the coast"
+      },
+      {
+        "kind": "town",
+        "slug": "fowey",
+        "why": "across the river by foot ferry"
+      },
+      {
+        "kind": "attraction",
+        "slug": "hall-walk",
+        "why": "a walk above the river on this side"
+      }
+    ]
+  },
+  "tips": [
+    "Check when the last ferry goes before you book dinner in Fowey.",
+    "Ask your host how many steps there are to the door."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – Polruan",
+      "url": "https://en.wikipedia.org/wiki/Polruan",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/322059867",
+      "licence": "ODbL"
+    }
+  ],
+  "reviewedByRob": false
+}

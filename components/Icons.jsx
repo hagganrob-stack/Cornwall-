@@ -17,6 +17,22 @@ const P = {
   pause: <path d="M8.5 5.500v13M15.5 5.500v13" />,
   towns: <path d="M3.5 20V11l5-4 5 4v9M13.5 20V8h7v12M3 20h18M8.5 20v-4M17 11.500v.1M17 15.500v.1" />,
   spark: <path d="M12 3c.6 5 3.5 8 9 9-5.5 1-8.4 4-9 9-.6-5-3.5-8-9-9 5.5-1 8.4-4 9-9z" />,
+  sky_clear: <><circle cx="12" cy="12" r="4.5" fill="#f7b32b" stroke="#f7b32b" /><path stroke="#f7b32b" d="M12 2.5V5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3 7 7M17 17l1.7 1.7M18.7 5.3 17 7M7 17l-1.7 1.7" /></>,
+  sky_fair: <><circle cx="9" cy="9" r="3.6" fill="#f7b32b" stroke="#f7b32b" /><path stroke="#f7b32b" d="M9 2.5v1.2M2.5 9h1.2M4.4 4.4l.9.9M13.6 4.4l-.9.9" /><path d="M9.5 19.5h8a3.5 3.5 0 0 0 .4-7 5 5 0 0 0-9.3 1.3 2.9 2.9 0 0 0 .9 5.7z" /></>,
+  sky_cloud: <path d="M7.5 18.5h9.5a4 4 0 0 0 .5-8 5.8 5.8 0 0 0-11 1.5 3.3 3.3 0 0 0 1 6.5z" />,
+  sky_showers: <><path d="M7.5 14.5h9a3.6 3.6 0 0 0 .5-7.2 5.3 5.3 0 0 0-10 1.4 3 3 0 0 0 .5 5.8z" /><path stroke="#12a196" d="m9 17.5-1 3M15 17.5l-1 3" /></>,
+  sky_rain: <><path d="M7.5 14.5h9a3.6 3.6 0 0 0 .5-7.2 5.3 5.3 0 0 0-10 1.4 3 3 0 0 0 .5 5.8z" /><path stroke="#12a196" d="m8 17.5-1 3M12 17.5l-1 3M16 17.5l-1 3" /></>,
+  sky_thunder: <><path d="M7.5 14.5h9a3.6 3.6 0 0 0 .5-7.2 5.3 5.3 0 0 0-10 1.4 3 3 0 0 0 .5 5.8z" /><path stroke="#f7b32b" d="m12.5 15-2 3.5h3l-2 3.5" /></>,
+  sky_snow: <><path d="M7.5 14.5h9a3.6 3.6 0 0 0 .5-7.2 5.3 5.3 0 0 0-10 1.4 3 3 0 0 0 .5 5.8z" /><path d="M8 18.5v.1M12 20.5v.1M16 18.5v.1" /></>,
+  sky_fog: <path d="M4 9h13M6 13h14M4 17h12" />,
+  tide: <><path d="M3 17c2.2 0 2.2-1.6 4.5-1.6s2.3 1.6 4.5 1.6 2.2-1.6 4.5-1.6 2.3 1.6 4.5 1.6" /><path d="M8 11V4M5.5 6.5 8 4l2.5 2.5M16 4v7M13.5 8.5 16 11l2.5-2.5" /></>,
+  car: <><path d="M4 16v-3.5l2-5.5h12l2 5.5V16zM4 12.5h16M6.5 16v2.5M17.5 16v2.5" /></>,
+  boot: <path d="M8 3.5h6v8l5 2.5a2 2 0 0 1 1 1.8V18H6.5V8zM6.5 20.5H20" />,
+  map: <path d="m3.5 6 5.5-2 6 2 5.5-2v14l-5.5 2-6-2-5.5 2zM9 4v14M15 6v14" />,
+  pin: <><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11z" /><circle cx="12" cy="10" r="2.3" /></>,
+  umbrella: <path d="M12 3v1.5M3.5 13a8.5 8.5 0 0 1 17 0zM12 13v5.5a2 2 0 0 0 4 0" />,
+  scales: <path d="M12 4v16M7 20h10M4 7h16M6.5 7 3.5 14h6zM17.5 7l-3 7h6z" />,
+  bed: <path d="M3.5 19V6M3.5 15.5h17V19M20.5 15.5V12a2.5 2.5 0 0 0-2.5-2.5h-7v6M7.3 9.5v3" />,
 };
 export default function Icon({ name, className = 'h-5 w-5' }) {
   return <svg viewBox="0 0 24 24" className={className} fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">{P[name]}</svg>;

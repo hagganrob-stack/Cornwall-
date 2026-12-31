@@ -10,10 +10,17 @@ import SaveButton from '../../../components/SaveButton';
 import { galleryPhotos } from '../../../lib/data';
 import FactTable from '../../../components/FactTable';
 import SunDial from '../../../components/SunDial';
+import TidePanel from '../../../components/TidePanel';
+import Forecast from '../../../components/Forecast';
+import { away } from '../../../lib/driveServer';
+import { tideSpot } from '../../../lib/tides';
+import GettingDown from '../../../components/GettingDown';
+import { WalksHere } from '../../../components/TownGuide';
+import { walksAtBeach } from '../../../lib/walks';
 import DogYear from '../../../components/DogYear';
 import OsmMap from '../../../components/OsmMap';
 import Nearby from '../../../components/Nearby';
-import { Container, Crumbs, WeVisited, StayNearby, Sources, Callout } from '../../../components/Blocks';
+import { Container, Crumbs, WeVisited, Sources, Callout } from '../../../components/Blocks';
 import JsonLd from '../../../components/JsonLd';
 import { beachTitle, beachDescription, beachLd } from '../../../lib/seo';
 import { imgSrc } from '../../../lib/data';
@@ -65,13 +72,14 @@ export default async function BeachPage({ params }) {
   return (
     <article>
       <JsonLd data={beachLd(b, `/beaches/${b.slug}/`)} />
-      <Hero crumbs={[['Home', '/'], [region.name, `/regions/${region.slug}/`], [town.name, `/towns/${town.slug}/`], [name]]} lastChecked={b.lastChecked} image={hero} title={name} kicker={`${b.townDistanceKm} km from ${town.name} · ${region.name}`} lat={b.lat} lng={b.lng} actions={<><SaveButton wide k="b" s={b.slug} name={name} /><a href={`https://www.google.com/maps/dir/?api=1&destination=${b.lat},${b.lng}`} rel="nofollow noopener" target="_blank" className="btn-ghost">Directions</a></>}>
+      <Hero crumbs={[['Home', '/'], [region.name, `/regions/${region.slug}/`], [town.name, `/towns/${town.slug}/`], [name]]} lastChecked={b.lastChecked} image={hero} title={name} kicker={`Near ${town.name}, ${region.name} · ${away(`w/${town.slug}`, `b/${b.slug}`, b.townDistanceKm)}`} lat={b.lat} lng={b.lng} actions={<><SaveButton wide k="b" s={b.slug} name={name} /><a href={`https://www.google.com/maps/dir/?api=1&destination=${b.lat},${b.lng}`} rel="nofollow noopener" target="_blank" className="btn-ghost">Directions</a></>}>
         <Badges b={b} />
       </Hero>
 
-      <Container className="mt-8 grid gap-12 lg:grid-cols-[minmax(0,1fr)_340px]">
+      <Container className="mt-8 grid grid-cols-1 gap-12 lg:grid-cols-[minmax(0,1fr)_340px]">
         <div>
           <WeVisited place={b} />
+          {e?.alert ? <Callout tone="warn" title="Before you go">{e.alert.text} <a href={e.alert.url} rel="noopener" target="_blank">{e.alert.label}</a></Callout> : null}
           {e ? <EnrichedOverview e={e} /> : <p className="max-w-[60ch] font-[family-name:var(--font-display)] text-[1.6rem] leading-[1.45] text-atlantic-950">{b.customDescription || b.description}</p>}
           <EnrichedNote e={e} />
           {b.altNames?.length ? <p className="mt-2 text-sm text-atlantic-950/60">Also known as {b.altNames.join(', ')}.</p> : null}
@@ -82,11 +90,14 @@ export default async function BeachPage({ params }) {
             </Callout>
           ) : null}
 
+          <TidePanel name={name} spot={tideSpot(b.lat, b.lng)} lat={b.lat} lng={b.lng} />
+          <Forecast lat={b.lat} lng={b.lng} bearing={b.facing.bearing ?? null} name={name} />
           {has(b.facing) ? <SunDial name={name} bearing={b.facing.bearing} lat={b.lat} lng={b.lng} /> : null}
           <DogYear b={b}>{b.dogs.mapPdf ? <a href={b.dogs.mapPdf} rel="nofollow noopener" target="_blank">Council map of the restricted area (PDF)</a> : null}</DogYear>
 
+          <GettingDown slug={b.slug} />
           <EnrichedExpect e={e} title="What’s it like?" />
-          <EnrichedWeek e={e} nearby={pairLookup(b, e)} />
+          <EnrichedWeek e={e} nearby={pairLookup(b, e, `b/${b.slug}`)} />
           <EnrichedGoodToKnow e={e} />
           <EnrichedTips e={e} />
 
@@ -117,16 +128,16 @@ export default async function BeachPage({ params }) {
             </section>
           ) : null}
 
-          <StayNearby place={b} />
+          <WalksHere walks={walksAtBeach(b.slug)} title="Walks that pass this way" />
           <Sources sources={[...(e?.sources || []), ...b.sources.filter((s) => !e?.sources?.some((x) => x.url === s.url))]} lastChecked={b.lastChecked} note={b.curated ? b.curated.note : ''} />
         </div>
 
         <aside className="space-y-6 lg:sticky lg:top-24 lg:self-start">
           <OsmMap lat={b.lat} lng={b.lng} label={name} />
-          <Nearby title="Nearby beaches" items={b.nearbyBeaches?.slice(0, 6)} base="/beaches/" />
-          <Nearby title="Pubs and cafés nearby" items={b.nearbyFood?.slice(0, 6)} base="/food-and-drink/" />
-          <Nearby title="Things to do nearby" items={b.nearbyAttractions?.slice(0, 5)} base="/things-to-do/" />
-          <Nearby title="Nearby towns and villages" items={b.nearbyTowns?.slice(0, 4)} base="/towns/" />
+          <Nearby title="Nearby beaches" items={b.nearbyBeaches?.slice(0, 6)} from={`b/${b.slug}`} base="/beaches/" />
+          <Nearby title="Pubs and cafés nearby" items={b.nearbyFood?.slice(0, 6)} from={`b/${b.slug}`} base="/food-and-drink/" />
+          <Nearby title="Things to do nearby" items={b.nearbyAttractions?.slice(0, 5)} from={`b/${b.slug}`} base="/things-to-do/" />
+          <Nearby title="Nearby towns and villages" items={b.nearbyTowns?.slice(0, 4)} from={`b/${b.slug}`} base="/towns/" />
           {inRoundups.length ? (
             <div className="flex flex-wrap gap-2">
               {inRoundups.map((r) => (

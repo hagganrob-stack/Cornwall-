@@ -1,0 +1,68 @@
+{
+  "slug": "liskeard",
+  "written": "2026-12-31",
+  "overview": [
+    "Liskeard gives you two railway lines, a bypass that keeps through traffic out of the centre, and Bodmin Moor on the doorstep. It’s a market town of about 11,000 people where some of the shops still have their Victorian fronts and fittings.",
+    "The branch line is the clever bit. You can take the train down to Looe for the beach and come back to an ordinary town with supermarkets, a pool and somewhere to park. Then spend another day among stone circles on the moor."
+  ],
+  "suits": [
+    "people travelling by train who still want a beach day",
+    "walkers and prehistory fans heading for the moor",
+    "families who like practical facilities close by"
+  ],
+  "thinkTwice": [
+    "You’re inland, so the sea is a train ride or about 17 minutes’ drive away.",
+    "The cinema on the map is in Bodmin, about 11 miles off, so evenings here are mostly pubs and restaurants.",
+    "The far west doesn’t work well as a day trip, with St Ives and Penzance each about 76 minutes away."
+  ],
+  "onFoot": {
+    "text": "Two supermarkets, a bakery and two pharmacies are mapped close to the centre, and about ten places to eat within a 15-minute walk. The town museum shares Foresters Hall with the tourist information office. Lux Park, with a swimming pool, is under half a mile away.",
+    "source": 1
+  },
+  "parking": {
+    "text": "Cattle Market is the biggest named car park, with a little over 200 spaces about 250 yards from the centre. Upper Sungirt is nearer and short stay. Cannon Terrace is for residents only.",
+    "source": 1
+  },
+  "gettingAround": {
+    "text": "The station is a little over half a mile from the centre, with main-line trains and the branch to Looe. By car, Looe is about 19 minutes, St Neot 14, the Eden Project 31 and Truro 51.",
+    "source": 1
+  },
+  "week": {
+    "slot": "A rail-and-moor week",
+    "text": "Keep one fine day for the Hurlers stone circles and the Cheesewring, which are close enough to do together. Golitha Falls is a good shorter walk. For younger adrenaline seekers, the quarry is about five minutes away.",
+    "pairWith": [
+      {
+        "kind": "town",
+        "slug": "looe",
+        "why": "a seaside day by train"
+      },
+      {
+        "kind": "attraction",
+        "slug": "hurlers-stone-circles",
+        "why": "prehistoric circles up on the moor"
+      },
+      {
+        "kind": "attraction",
+        "slug": "golitha-falls-national-nature-reserve",
+        "why": "a riverside nature reserve"
+      }
+    ]
+  },
+  "tips": [
+    "Stay near the station if you’re coming without a car.",
+    "Follow one of the town trails on your first afternoon to find your way around."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – Liskeard",
+      "url": "https://en.wikipedia.org/wiki/Liskeard",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/relation/5843808",
+      "licence": "ODbL"
+    }
+  ],
+  "reviewedByRob": false
+}

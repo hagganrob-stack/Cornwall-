@@ -1,0 +1,93 @@
+{
+  "slug": "porthgwidden-beach",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "The smallest of the St Ives beaches sits between the headland called the Island and the harbour. It’s sheltered, sunny and generally the quietest beach in a very busy town, with two-storey, brightly painted beach huts behind the sand.",
+    "It suits families with little ones and anyone who’d sooner snorkel than surf. It really is small, though, about 125 metres from side to side, so on a hot day in August it won’t take many towels to fill it."
+  ],
+  "expect": [
+    {
+      "title": "Snorkelling",
+      "text": "There are rocky outcrops at both ends, which are the places to look for fish.",
+      "source": 0
+    },
+    {
+      "title": "Rock pools",
+      "text": "Low tide uncovers pools that are popular with younger children.",
+      "source": 0
+    },
+    {
+      "title": "Beach huts",
+      "text": "The coloured huts can be hired, which is handy if you want a base for the day.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Parking",
+      "text": "The Island car park is right behind the beach but fills very early in summer.",
+      "source": 0
+    },
+    {
+      "label": "Lifeguards",
+      "text": "There aren’t any. Volunteers at the St Ives National Coastwatch station look out over the beach, but that isn’t the same as a patrol.",
+      "source": 0
+    },
+    {
+      "label": "Wind",
+      "text": "It’s usually fine for swimming, except when the wind blows from the east.",
+      "source": 0
+    },
+    {
+      "label": "Dogs",
+      "text": "Not allowed from 1 July to 31 August between 10am and 6pm.",
+      "source": 2
+    },
+    {
+      "label": "Toilets",
+      "text": "Public toilets are mapped at the beach.",
+      "source": 1
+    }
+  ],
+  "week": {
+    "slot": "A morning or a late afternoon",
+    "text": "When the wind is howling on to Porthmeor, walk round here instead. It’s also a good first beach for a toddler, with the town close by for lunch.",
+    "pairWith": [
+      {
+        "kind": "attraction",
+        "slug": "st-ives-head",
+        "why": "the grassy headland beside the beach"
+      },
+      {
+        "kind": "attraction",
+        "slug": "st-ives-museum",
+        "why": "just round the corner"
+      },
+      {
+        "kind": "beach",
+        "slug": "porthmeor-beach",
+        "why": "for surf and more space"
+      }
+    ]
+  },
+  "tips": [
+    "Check the wind direction before you decide to swim.",
+    "Forget about the car: walk through town or take the train in."
+  ],
+  "sources": [
+    {
+      "label": "Visit Cornwall",
+      "url": "https://www.visitcornwall.com/things-to-do/beaches/porthgwidden-beach"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/183749876",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    }
+  ]
+}

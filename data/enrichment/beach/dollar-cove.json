@@ -1,0 +1,88 @@
+{
+  "slug": "dollar-cove",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Dollar Cove lies just north of the better-known Church Cove at Gunwalloe, a few minutes’ walk from the same car park. It’s a south-west-facing sandy cove of a similar size, about 240 metres from end to end.",
+    "Most of what’s written about this spot is really about its neighbour, with the medieval church on the headland between them. Think of Dollar Cove as the second half of the same visit: a walk and a look at the waves, not a swimming beach."
+  ],
+  "expect": [
+    {
+      "title": "Waves to watch",
+      "text": "Atlantic swell brings good surf to Gunwalloe, and Dollar Cove faces south-west just like its neighbour.",
+      "source": 0
+    },
+    {
+      "title": "The church next door",
+      "text": "St Wynwallow, with its detached bell tower, is set into the rock on the north side of Church Cove, close to Dollar Cove.",
+      "source": 0
+    },
+    {
+      "title": "Dunes at Church Cove",
+      "text": "Walk round for the grass-topped dunes and golden sand of the neighbouring beach.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Swimming",
+      "text": "The warning for Gunwalloe is about strong rip currents at Church Cove next door, where swimming and paddling aren’t advised. Take the same care here.",
+      "source": 0
+    },
+    {
+      "label": "Lifeguards",
+      "text": "None are listed at Dollar Cove. The seasonal RNLI patrol is at Church Cove.",
+      "source": null
+    },
+    {
+      "label": "Parking and toilets",
+      "text": "Gunwalloe car park is mapped about 100 metres away, with public toilets at the beach.",
+      "source": 1
+    },
+    {
+      "label": "Dogs",
+      "text": "Unlike Church Cove, Dollar Cove isn’t on the Council’s list of beaches with a summer dog ban. Check the signs so you’re sure which beach you’re on.",
+      "source": 2
+    }
+  ],
+  "week": {
+    "slot": "An hour, tacked on to Church Cove",
+    "text": "Park once and see both coves and the church. A breezy day suits it well, as you’re here for the view rather than the water.",
+    "pairWith": [
+      {
+        "kind": "beach",
+        "slug": "church-cove",
+        "why": "the sandy neighbour with the dunes"
+      },
+      {
+        "kind": "beach",
+        "slug": "poldhu-cove",
+        "why": "another cove a little further south"
+      },
+      {
+        "kind": "town",
+        "slug": "mullion",
+        "why": "for a meal or supplies"
+      }
+    ]
+  },
+  "tips": [
+    "If you’ve brought the dog in July or August, this is the side of the headland to head for in the daytime.",
+    "Keep children back from the water’s edge when there’s any swell."
+  ],
+  "sources": [
+    {
+      "label": "Visit Cornwall",
+      "url": "https://www.visitcornwall.com/things-to-do/beaches/gunwalloe-church-cove-beach"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/relation/11125728",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    }
+  ]
+}

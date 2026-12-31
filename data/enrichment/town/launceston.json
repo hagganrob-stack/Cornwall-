@@ -1,0 +1,68 @@
+{
+  "slug": "launceston",
+  "written": "2026-12-31",
+  "overview": [
+    "A Norman castle on a hill, a surviving town gate and steep ground falling to the River Kensey give Launceston its shape. Devon starts about a mile to the east, and the A30 passes just to the south.",
+    "It’s a good fit if you want a historic market town, easy arrival and days out in two counties. It’s a poor fit if the point of the holiday is the beach."
+  ],
+  "suits": [
+    "people who like castles, old streets and local museums",
+    "anyone breaking a long journey or splitting a week between Devon and Cornwall",
+    "families with a soft spot for steam trains"
+  ],
+  "thinkTwice": [
+    "The coast is a proper drive: Widemouth Bay is about 36 minutes, Bude 39 and Looe 51.",
+    "No railway station is mapped within ten miles, and west Cornwall is well over an hour away by car.",
+    "The town is steep in places, which matters if you’re pushing a buggy or have trouble with hills."
+  ],
+  "onFoot": {
+    "text": "The castle and Lawrence House, home of the town museum, are both within about 200 yards of the centre. Three supermarkets and around 11 places to eat are mapped within walking range, from pubs to Nepalese food. The steam railway is about a third of a mile away.",
+    "source": 1
+  },
+  "parking": {
+    "text": "Over a dozen parking areas are mapped around the town, the nearest about 100 yards from the centre. None is named in the map data, so follow the signs and check which are public.",
+    "source": 1
+  },
+  "gettingAround": {
+    "text": "The A30 is the key road, bypassing the town on the south side. Callington is about 18 minutes, Liskeard 33, the Eden Project 45, Newquay 54 and Truro 58. St Ives and Penzance are both about 83 minutes.",
+    "source": 1
+  },
+  "week": {
+    "slot": "A border-country week",
+    "text": "Take one day for the town itself: castle in the morning, Lawrence House and the South Gate after lunch. The steam railway runs in the summer months. Trethorne, about seven minutes’ drive, is there for children who’ve had enough history.",
+    "pairWith": [
+      {
+        "kind": "attraction",
+        "slug": "launceston-castle",
+        "why": "the Norman castle above the town"
+      },
+      {
+        "kind": "attraction",
+        "slug": "launceston-steam-railway",
+        "why": "a narrow-gauge ride in summer"
+      },
+      {
+        "kind": "town",
+        "slug": "widemouth-bay",
+        "why": "for a north coast beach day"
+      }
+    ]
+  },
+  "tips": [
+    "Check that the steam railway is running before you plan a day around it.",
+    "If you’re only staying a few nights, stick to north and east Cornwall and leave the far west for another trip."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – Launceston",
+      "url": "https://en.wikipedia.org/wiki/Launceston,_Cornwall",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/relation/5762837",
+      "licence": "ODbL"
+    }
+  ],
+  "reviewedByRob": false
+}

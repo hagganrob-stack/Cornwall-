@@ -1,0 +1,69 @@
+{
+  "slug": "fowey",
+  "written": "2026-12-31",
+  "overview": [
+    "Fowey is a river town as much as a seaside one. It stands at the mouth of a deep natural harbour that is navigable for about seven miles inland, and ferries go back and forth to Polruan and Bodinnick on the far bank. St Catherine’s Castle keeps watch at the harbour entrance.",
+    "For a week, that gives you boats to look at, two villages to visit by water, a small beach at Readymoney Cove and a good cluster of pubs and restaurants. It’s also a cargo port, so you may see ships as well as sailing boats."
+  ],
+  "suits": [
+    "couples and grown-up families who like boats, food and pottering",
+    "walkers, with coast, river and the end of the Saints’ Way to explore",
+    "people who’d rather have a town than a beach resort"
+  ],
+  "thinkTwice": [
+    "Readymoney Cove is small; for a big sandy beach you’ll need to drive to Par Sands, about seven minutes away.",
+    "There’s no station in the town. Par, about eight minutes’ drive, is the nearest.",
+    "West Cornwall is a long haul, with St Ives and Penzance each about 76 minutes away."
+  ],
+  "onFoot": {
+    "text": "About a dozen places to eat are mapped within a 15-minute walk, along with bakeries, a pharmacy and small food shops. The aquarium and the river gallery are both about 200 yards from the centre. Readymoney Cove is just over half a mile away.",
+    "source": 1
+  },
+  "parking": {
+    "text": "Main Car Park is about a quarter of a mile from the centre, and Caffa Mill, on the river to the north, is about a third of a mile. Albert Quay is short stay only. All three are mapped as pay parking.",
+    "source": 1
+  },
+  "gettingAround": {
+    "text": "A foot ferry crosses to Polruan and a car ferry to Bodinnick, which saves a 24-minute drive round. A seasonal passenger boat goes to Mevagissey when the weather allows. By road, the Eden Project is about 14 minutes, Looe 39 and Truro 43.",
+    "source": 0
+  },
+  "week": {
+    "slot": "A week on the river",
+    "text": "Leave the car parked for at least two days and use the ferries. Hall Walk is across the water and pairs well with lunch in Polruan. Do the Eden Project midweek, and keep Lanhydrock or Lostwithiel up your sleeve for a cooler day.",
+    "pairWith": [
+      {
+        "kind": "town",
+        "slug": "polruan",
+        "why": "straight across the water by foot ferry"
+      },
+      {
+        "kind": "beach",
+        "slug": "readymoney-cove-beach",
+        "why": "the small town beach"
+      },
+      {
+        "kind": "attraction",
+        "slug": "hall-walk",
+        "why": "a riverside walk on the opposite bank"
+      }
+    ]
+  },
+  "tips": [
+    "Ask about parking before you book, and plan to leave the car once you’ve arrived.",
+    "Check the Mevagissey boat on the morning you want to go, as it depends on the weather.",
+    "If you’re crossing to Bodinnick with the car, look up the ferry’s hours first."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – Fowey",
+      "url": "https://en.wikipedia.org/wiki/Fowey",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/relation/5828035",
+      "licence": "ODbL"
+    }
+  ],
+  "reviewedByRob": false
+}

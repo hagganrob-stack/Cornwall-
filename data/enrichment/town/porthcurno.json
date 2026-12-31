@@ -1,0 +1,69 @@
+{
+  "slug": "porthcurno",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Porthcurno is a single valley with a beach at the bottom, a telegraph museum in the middle and the Minack Theatre on the cliff to the side. As a base it’s all about being there before and after the day visitors.",
+    "The sand is made of crushed white shell and the cliffs are granite, 60 to 70 metres high in places. More unusually, this remote cove was once the landing point for undersea telegraph cables linking Britain with the world, and the wartime tunnels dug to protect them are now part of the PK Porthcurno museum."
+  ],
+  "suits": [
+    "couples or families who want a sandy beach within a short walk",
+    "theatre fans with Minack tickets",
+    "walkers planning on the coast path rather than the car"
+  ],
+  "thinkTwice": [
+    "No food shop is mapped within a kilometre, and the nearest supermarket is well over 8 km away in a straight line.",
+    "You’ll find only a small seasonal café and a pub or two close by, so plan on cooking or driving to dinner.",
+    "The village sits on a long dead-end road, and everywhere beyond Penzance is a trek: Truro is about an hour, the Eden Project about 85 minutes."
+  ],
+  "onFoot": {
+    "text": "Porthcurno beach is about 700 metres from the village centre, with Porth Chapel a little beyond. PK Porthcurno is in the village itself. The Logan Rock Inn is mapped within a 15-minute walk or so.",
+    "source": 1
+  },
+  "parking": {
+    "text": "There’s a large public car park near the beach end of the valley, and four parking areas mapped within a kilometre. Beach and theatre visitors use them too, so a cottage with its own space is worth having.",
+    "source": 0
+  },
+  "gettingAround": {
+    "text": "Penzance is about 20 minutes’ drive and has the nearest station. Buses along this corner of the coast are infrequent. Sennen Cove is about 10 minutes away and Land’s End about 8.",
+    "source": 1
+  },
+  "week": {
+    "slot": "A far-west week by the beach",
+    "text": "Keep the middle of a hot day for quieter coves and use Porthcurno itself early and late. Put the museum and a trip to Penzance down for wet weather.",
+    "pairWith": [
+      {
+        "kind": "attraction",
+        "slug": "the-minack-theatre",
+        "why": "the cliffside theatre next to the beach"
+      },
+      {
+        "kind": "attraction",
+        "slug": "pk-porthcurno",
+        "why": "telegraph history and wartime tunnels, handy in the rain"
+      },
+      {
+        "kind": "beach",
+        "slug": "porth-chapel",
+        "why": "a small sandy cove with no Council dog restriction"
+      }
+    ]
+  },
+  "tips": [
+    "Stock up in Penzance before you drive down.",
+    "Check for a Minack performance on your dates before you fix your evenings.",
+    "Wind and tide can reshape the sand within hours, so take a fresh look each day before settling in."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – Porthcurno",
+      "url": "https://en.wikipedia.org/wiki/Porthcurno",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/29169816",
+      "licence": "ODbL"
+    }
+  ]
+}

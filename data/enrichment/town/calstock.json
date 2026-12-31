@@ -1,0 +1,68 @@
+{
+  "slug": "calstock",
+  "written": "2026-12-31",
+  "overview": [
+    "A tall railway viaduct strides over the Tamar at Calstock, and the village sits below it on the Cornish bank. Mines, quarries, boatyards and lime kilns once kept the quays busy. Now you come for the river, the little train and Cotehele next door.",
+    "It’s a quiet riverside week with an unusual bonus: you can ride the Tamar Valley Line straight into Plymouth. Think of it as a valley holiday, because it’s a long way from the beaches and the famous Cornish sights."
+  ],
+  "suits": [
+    "couples and walkers who’d choose a river over the sea",
+    "railway enthusiasts",
+    "people who want a city day out by train from a village"
+  ],
+  "thinkTwice": [
+    "This is a poor base for touring Cornwall: Truro is about 78 minutes’ drive and St Ives well over an hour and a half.",
+    "No food shop is mapped in the village centre, so expect to stock up in Callington, about 13 minutes’ drive.",
+    "The nearest seaside is a trek, with Portwrinkle about 39 minutes away and Looe 44."
+  ],
+  "onFoot": {
+    "text": "The Tamar Inn, the Boot Inn and a coffee shop are the three places to eat on the map. The station is about 150 yards from the centre, and there’s a playground called The Pirate Ship close by.",
+    "source": 1
+  },
+  "parking": {
+    "text": "Three parking areas are mapped in the village, the nearest about 200 yards from the centre. None is named in the map data, so check signs carefully.",
+    "source": 1
+  },
+  "gettingAround": {
+    "text": "Trains go to Plymouth one way and Gunnislake the other; change at Plymouth for main-line services. By car, Cotehele is about nine minutes, Callington 13, Saltash 24 and the Eden Project 57.",
+    "source": 0
+  },
+  "week": {
+    "slot": "A week on the Tamar",
+    "text": "Give Cotehele a whole day and include the quay, where the old sailing barge Shamrock is preserved. Go into Plymouth by train on another. The rest of the week is for walking and sitting by the river.",
+    "pairWith": [
+      {
+        "kind": "attraction",
+        "slug": "national-trust-cotehele",
+        "why": "the historic house just along the river"
+      },
+      {
+        "kind": "attraction",
+        "slug": "dupath-well",
+        "why": "a historic holy well over towards Callington"
+      },
+      {
+        "kind": "town",
+        "slug": "callington",
+        "why": "the nearest town for a supermarket"
+      }
+    ]
+  },
+  "tips": [
+    "Look up the Tamar Valley timetable before you book if you’re relying on the train.",
+    "In summer, see whether the tourist boats from Plymouth are running to Cotehele."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – Calstock",
+      "url": "https://en.wikipedia.org/wiki/Calstock",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/relation/5758505",
+      "licence": "ODbL"
+    }
+  ],
+  "reviewedByRob": false
+}

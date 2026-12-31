@@ -1,0 +1,68 @@
+{
+  "slug": "st-mawgan",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "St Mawgan sits inland on the River Menalhyl, in the valley that runs down to Mawgan Porth. It has one pub, a village store with a tea room, a medieval church, a Japanese garden and a model giraffe called Gerald.",
+    "It suits people who want a village first and beaches second. Watergate and Mawgan Porth are each under 10 minutes’ drive."
+  ],
+  "suits": [
+    "couples and quieter families who like a pub and a play area close by",
+    "campers, with around eight campsites mapped in the area",
+    "garden and church visitors"
+  ],
+  "thinkTwice": [
+    "You can’t walk to the beach in any practical sense: the nearest are about 3 km away in a straight line.",
+    "Newquay Airport is close by, so ask your host about aircraft noise if you’re a light sleeper.",
+    "Apart from the village store, shopping means driving; the nearest supermarket mapped is about 4.6 km away."
+  ],
+  "onFoot": {
+    "text": "St Mawgan Stores and its tea room are in the middle of the village, the playing field is beside them and The Falcon Inn is close by. The Japanese Garden is about 100 m away.",
+    "source": 1
+  },
+  "parking": {
+    "text": "St Mawgan Village Car Park is about 140 m from the centre, and a few other parking areas are mapped within a kilometre.",
+    "source": 1
+  },
+  "gettingAround": {
+    "text": "Allow about 7 minutes’ drive to Watergate Beach, 9 to Mawgan Porth, 18 to Newquay and 20 to Padstow. The Eden Project is about 35 minutes and Truro just over half an hour.",
+    "source": 1
+  },
+  "week": {
+    "slot": "A village week with beaches nearby",
+    "text": "Split your time between the coast and inland days, since you’re well placed for both. The garden here fills a gentle hour or two, and Newquay Zoo is close enough for a half day.",
+    "pairWith": [
+      {
+        "kind": "attraction",
+        "slug": "the-japanese-garden",
+        "why": "right in the village"
+      },
+      {
+        "kind": "beach",
+        "slug": "mawgan-porth",
+        "why": "lifeguarded sand at the end of the valley"
+      },
+      {
+        "kind": "attraction",
+        "slug": "newquay-zoo",
+        "why": "for children on a cooler day"
+      }
+    ]
+  },
+  "tips": [
+    "Look inside the church for the carved bench ends and the Arundell family brasses.",
+    "Most places to stay on the map are campsites and holiday parks, so begin early if you want a cottage."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – St Mawgan",
+      "url": "https://en.wikipedia.org/wiki/St_Mawgan",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/29289277",
+      "licence": "ODbL"
+    }
+  ]
+}

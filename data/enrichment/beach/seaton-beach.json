@@ -1,0 +1,88 @@
+{
+  "slug": "seaton-beach",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "At Seaton a river runs out across the beach, and behind it a flat path leads up the valley through a country park. You get two outings in one place: a paddle and a wildlife walk.",
+    "The beach is a mix of sand and small pebbles, so bring something comfortable to sit on. In return you have easy access, parking right alongside, cafés and a pub, and lifeguards in season."
+  ],
+  "expect": [
+    {
+      "title": "Seaton Valley Country Park",
+      "text": "The main path is level and follows the valley inland. Look for kingfishers, dragonflies and ducks; otters and dormice live here too, though they’re harder to spot.",
+      "source": 0
+    },
+    {
+      "title": "The river on the beach",
+      "text": "It cuts right through the sand and pebbles on its way to the sea.",
+      "source": 0
+    },
+    {
+      "title": "Some surf",
+      "text": "This is one of only a few beaches in this part of Cornwall with useful waves.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Parking",
+      "text": "There’s plenty of it, so you shouldn’t have far to carry things.",
+      "source": 0
+    },
+    {
+      "label": "Lifeguards",
+      "text": "RNLI lifeguards patrol in season.",
+      "source": 2
+    },
+    {
+      "label": "Dogs",
+      "text": "It’s a big favourite with dog walkers.",
+      "source": 0
+    },
+    {
+      "label": "Facilities",
+      "text": "Toilets are mapped about 90 metres away, with cafés and a pub close by.",
+      "source": 1
+    }
+  ],
+  "week": {
+    "slot": "A whole easy day",
+    "text": "Walk the valley in the morning, have lunch, then spend the afternoon on the beach. It’s a sound choice if you have a pushchair or a grandparent who’d rather not face a cliff path.",
+    "pairWith": [
+      {
+        "kind": "beach",
+        "slug": "downderry-beach",
+        "why": "for rock pools and a walk by the sea wall"
+      },
+      {
+        "kind": "town",
+        "slug": "looe",
+        "why": "a busier harbour town"
+      },
+      {
+        "kind": "beach",
+        "slug": "east-looe-beach",
+        "why": "for softer, golden sand"
+      }
+    ]
+  },
+  "tips": [
+    "Take a rug or folding chairs, as pebbles make a poor mattress.",
+    "Go up the valley early if you want the wildlife to yourself."
+  ],
+  "sources": [
+    {
+      "label": "Visit Cornwall",
+      "url": "https://www.visitcornwall.com/things-to-do/beaches/seaton-beach"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/775984797",
+      "licence": "ODbL"
+    },
+    {
+      "label": "RNLI",
+      "url": "https://rnli.org/find-my-nearest/lifeguarded-beaches/seaton-beach"
+    }
+  ]
+}

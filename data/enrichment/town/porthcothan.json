@@ -1,0 +1,68 @@
+{
+  "slug": "porthcothan",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Porthcothan is a hamlet with a large sandy beach, on the coast between Newquay and Padstow. Behind the sand there’s a small grocery shop, a car park and not a great deal else.",
+    "Pick it for a stay-put week with a lifeguarded beach close by and the National Trust coast at Bedruthan about 5 minutes away by car."
+  ],
+  "suits": [
+    "families who’d rather have space than shops",
+    "campers and holiday-park regulars",
+    "dog owners, with no Council restriction listed on the beach"
+  ],
+  "thinkTwice": [
+    "No cafés, pubs or restaurants are mapped within a 15-minute walk, so expect to cook or drive.",
+    "The nearest supermarket is about 6 km away in a straight line, on the Padstow side.",
+    "It’s a small place with few beds outside the campsites and holiday parks."
+  ],
+  "onFoot": {
+    "text": "The beach is about 400 m away and lifeguards patrol it in summer. There’s a small grocery shop close to the sand, but nowhere to sit down for a meal is mapped.",
+    "source": 0
+  },
+  "parking": {
+    "text": "Porthcothan Long Stay Car Park is about 100 m from the middle of the hamlet, and two more parking areas are mapped within a kilometre. Charges are seasonal on the map, so read the board.",
+    "source": 1
+  },
+  "gettingAround": {
+    "text": "Constantine Bay is about 7 minutes’ drive, Mawgan Porth 8, Padstow 12 and Newquay 25. The Eden Project and Truro are both about 43 minutes. The nearest station is Newquay.",
+    "source": 1
+  },
+  "week": {
+    "slot": "A do-very-little week",
+    "text": "Stay local for most of it and add one day each in Padstow and Newquay for contrast. Bedruthan is close enough for an evening visit.",
+    "pairWith": [
+      {
+        "kind": "attraction",
+        "slug": "national-trust-carnewas-at-bedruthan",
+        "why": "National Trust coast close by"
+      },
+      {
+        "kind": "beach",
+        "slug": "treyarnon-beach",
+        "why": "another lifeguarded beach up the coast"
+      },
+      {
+        "kind": "town",
+        "slug": "mawgan-porth",
+        "why": "when you want a pub or a restaurant"
+      }
+    ]
+  },
+  "tips": [
+    "Bring the first two days’ food with you.",
+    "Surf schools sometimes teach on this beach, so ask when you book whether a lesson can be held here rather than in Newquay."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – Porthcothan",
+      "url": "https://en.wikipedia.org/wiki/Porthcothan",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/762869382",
+      "licence": "ODbL"
+    }
+  ]
+}

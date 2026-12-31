@@ -1,0 +1,68 @@
+{
+  "slug": "mullion",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Mullion is the most practical village on the Lizard for a week with children. It’s the largest one on the peninsula, with a Co-op, a pharmacy and playgrounds, and there are two lifeguarded sandy beaches within about three minutes’ drive.",
+    "The village itself is about a mile inland, with valleys dropping steeply to the sea at Polurrian and Mullion Cove. North along the coast is Poldhu, where Marconi’s transatlantic wireless signal was sent in 1901."
+  ],
+  "suits": [
+    "families who want sandy beaches and a supermarket close together",
+    "walkers heading for the cliffs between Mullion Cove and Kynance",
+    "anyone who wants the Lizard without giving up a pharmacy"
+  ],
+  "thinkTwice": [
+    "The sea isn’t at the end of the street: it’s about a mile, and the walk back up from the coves is steep.",
+    "Only four places to eat are mapped within a 15-minute walk.",
+    "Getting off the peninsula takes time, with Penzance about 40 minutes away, St Ives nearly 50 and no station anywhere near."
+  ],
+  "onFoot": {
+    "text": "A Spar, a Co-op, a pharmacy and a playground are all within about 300 metres of the centre. The Old Inn and the Mounts Bay Inn are the pubs. Polurrian Cove is about 1.1 km in a straight line, so further on foot.",
+    "source": 1
+  },
+  "parking": {
+    "text": "The Village Car Park, about 150 metres from the centre, is marked as free on the map. Tremenhee Car Park is close by as well. Check the signs for overnight rules.",
+    "source": 1
+  },
+  "gettingAround": {
+    "text": "Helston is about 16 minutes’ drive, and the Lizard and Cadgwith are 11 each. Falmouth is about 37 minutes and Truro 45.",
+    "source": 1
+  },
+  "week": {
+    "slot": "A Lizard beach week",
+    "text": "Let the family vote between Poldhu and Polurrian each morning. Work in Mullion Cove, Lizard Point and the seals at Gweek on days when nobody wants to get wet.",
+    "pairWith": [
+      {
+        "kind": "beach",
+        "slug": "poldhu-cove",
+        "why": "a sandy beach with lifeguards in season"
+      },
+      {
+        "kind": "attraction",
+        "slug": "mullion-cove",
+        "why": "the cove at the foot of the valley south-west of the village"
+      },
+      {
+        "kind": "attraction",
+        "slug": "the-marconi-centre",
+        "why": "the story of the 1901 signal, close to Poldhu"
+      }
+    ]
+  },
+  "tips": [
+    "Use the Co-op here as your main shop if you’re touring the Lizard: smaller villages have much less.",
+    "Take the car or allow extra time to Mullion Cove with little ones, because of the climb back."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – Mullion",
+      "url": "https://en.wikipedia.org/wiki/Mullion,_Cornwall",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/1610373889",
+      "licence": "ODbL"
+    }
+  ]
+}

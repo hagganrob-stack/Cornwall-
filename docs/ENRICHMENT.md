@@ -52,3 +52,20 @@ own words from public sources, with every practical point cited.
 10 attractions (Eden Project, Land's End, Tintagel Castle, Heligan, the Minack, St Michael's Mount,
 Bodmin Jail, Lanhydrock, Newquay Zoo, Cornish Seal Sanctuary) and 6 beaches (Fistral, Kynance Cove,
 Sennen Cove, Polzeath, Porthcurno, Perranporth).
+
+## Town guides ("Should we stay here?")
+
+`data/enrichment/town/<slug>.json`. The reader is choosing where to base a week. Fields:
+
+- `overview`: 2 short paragraphs. The first says what sort of place it is and the kind of week it makes.
+- `suits`: 2–4 short phrases, each finishing "It suits…" (e.g. "families who want a sandy beach they can walk to").
+- `thinkTwice`: 2–3 full sentences on the honest downsides (nothing to eat in the village, no station, a long
+  drive to the rest of the county, very few beds, hills if a source says so). Every town has some.
+- `onFoot`: `{ text, source }`: what you can reach without the car: beach, food shop, places to eat.
+- `parking`: `{ text, source }`: named car parks and roughly where they are. Never state prices.
+- `gettingAround`: `{ text, source }`: station or nearest one, and typical drives.
+- `week`: same as other guides, with `slot` as a short label such as "A week by the harbour".
+- `tips`: 2–3. `sources`, `written`, `reviewedByRob: false`.
+
+Distances in the fact pack are straight lines and counts come from map data, so say "about" and "mapped".
+A missing item means "not mapped", never "there isn't one", unless a source says so.

@@ -1,0 +1,68 @@
+{
+  "slug": "mylor-bridge",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Mylor Bridge is a lived-in village at the head of Mylor Creek, between Falmouth and Truro. It has the useful things: a food shop, a butcher, a fishmonger, a post office and a pub, the Lemon Arms.",
+    "There’s no seafront and no big sight. The point of staying is that you can be in Falmouth in about 10 minutes or Truro in 18, then come back to an everyday village, not a resort."
+  ],
+  "suits": [
+    "people who want a central base for Falmouth, Truro and the Fal",
+    "self-caterers who like buying from a butcher and a fishmonger",
+    "families who don’t need a beach on the doorstep"
+  ],
+  "thinkTwice": [
+    "There’s no beach within an easy walk: Gyllyngvase, the nearest lifeguarded one, is about 11 minutes’ drive.",
+    "The Lemon Arms is the only place to eat mapped within a 15-minute walk.",
+    "Few places to stay are mapped here, so look early."
+  ],
+  "onFoot": {
+    "text": "The Costcutter is right in the centre, with a playground about 180 metres away and the Lemon Arms close by. The creek is there for a wander, but the parish church is in the next village, Mylor Churchtown.",
+    "source": 1
+  },
+  "parking": {
+    "text": "Mylor Bridge car park is under 100 metres from the centre of the village. Look at the board for any overnight limits.",
+    "source": 1
+  },
+  "gettingAround": {
+    "text": "Flushing is about 5 minutes’ drive, Falmouth 10, Truro 18 and the Eden Project 51. Penryn is the nearest station, about 3 km away in a straight line.",
+    "source": 1
+  },
+  "week": {
+    "slot": "A central week around the Fal",
+    "text": "Alternate Falmouth and Truro with days on or near the river. A trip to Trelissick can be combined with the King Harry Ferry.",
+    "pairWith": [
+      {
+        "kind": "town",
+        "slug": "falmouth",
+        "why": "beaches, boats and somewhere to eat out"
+      },
+      {
+        "kind": "attraction",
+        "slug": "national-trust-trelissick-garden",
+        "why": "gardens for a gentle half day"
+      },
+      {
+        "kind": "beach",
+        "slug": "swanpool-beach",
+        "why": "a small sandy beach on the far side of Falmouth"
+      }
+    ]
+  },
+  "tips": [
+    "Use Penryn station if you’d like a day in Truro or Falmouth without parking.",
+    "Going to St Mawes? Compare the drive, about 40 minutes, with the ferry from Falmouth."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – Mylor Bridge",
+      "url": "https://en.wikipedia.org/wiki/Mylor_Bridge",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/660525978",
+      "licence": "ODbL"
+    }
+  ]
+}

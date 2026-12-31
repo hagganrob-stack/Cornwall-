@@ -1,0 +1,84 @@
+{
+  "slug": "piskies-cove",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Piskies Cove looks inviting from above and is very hard to reach. It sits in the shelter of Cudden Point, about twenty minutes’ walk west of the main cove at Prussia Cove, and at low tide two little beaches appear at the bottom.",
+    "Be realistic: unless you have local knowledge, they’re all but inaccessible. For most families this is a place to stop on the coast path, get the sandwiches out and look down."
+  ],
+  "expect": [
+    {
+      "title": "The view down",
+      "text": "At low tide you can see the pair of small beaches tucked in below the headland.",
+      "source": 0
+    },
+    {
+      "title": "Cudden Point",
+      "text": "The headland shelters the cove, and the walk out here is the real reason to come.",
+      "source": 0
+    },
+    {
+      "title": "Smuggling country",
+      "text": "The Carter family ran their smuggling from Prussia Cove, just along the shore, until the start of the 1800s.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Getting down",
+      "text": "The beaches are described as almost inaccessible without local knowledge. Don’t try to find your own way down the cliff.",
+      "source": 0
+    },
+    {
+      "label": "Safety",
+      "text": "There’s no lifeguard cover anywhere at Prussia Cove.",
+      "source": 0
+    },
+    {
+      "label": "Parking",
+      "text": "Use the small Prussia Cove car park and walk. It fills early in summer.",
+      "source": 0
+    },
+    {
+      "label": "Facilities",
+      "text": "No toilets or café are mapped at the cove.",
+      "source": 1
+    }
+  ],
+  "week": {
+    "slot": "A stop on a walk",
+    "text": "Allow an hour or so to stroll out from Prussia Cove and back. Save the swimming things for Bessy’s Cove or for a sandier beach later in the day.",
+    "pairWith": [
+      {
+        "kind": "beach",
+        "slug": "bessys-cove",
+        "why": "the cove you can actually get to"
+      },
+      {
+        "kind": "beach",
+        "slug": "perranuthnoe-beach",
+        "why": "sand, toilets and seasonal lifeguards"
+      },
+      {
+        "kind": "attraction",
+        "slug": "st-michaels-mount",
+        "why": "for the afternoon"
+      }
+    ]
+  },
+  "tips": [
+    "If the beaches look tempting from the path, leave them be and enjoy the view.",
+    "Bring a picnic, as there’s nowhere mapped to buy food nearby."
+  ],
+  "sources": [
+    {
+      "label": "Visit Cornwall",
+      "url": "https://www.visitcornwall.com/things-to-do/beaches/prussia-cove"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/1182172195",
+      "licence": "ODbL"
+    }
+  ]
+}

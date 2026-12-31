@@ -1,0 +1,74 @@
+{
+  "slug": "mawnan-smith",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Mawnan Smith sits between Falmouth and the Helford River, about three miles south of the town, and it’s a good compromise if you’d like Falmouth’s days out without sleeping in it. Glendurgan’s garden is about two minutes’ drive and several small beaches are within five or so.",
+    "The ’Smith’ in the name may well come from its blacksmiths. There were once four; the last closed in 1994, and the smithy has since been restored as a working forge that visitors can see."
+  ],
+  "suits": [
+    "garden lovers",
+    "families who like small coves better than one big beach",
+    "people who want Falmouth close but not outside the window"
+  ],
+  "thinkTwice": [
+    "No places to eat are mapped within a 15-minute walk, so check what’s open in the village before you count on an evening out on foot.",
+    "The local beaches are small, and none has lifeguard cover noted on the map data.",
+    "Helford village looks next door but is about 37 minutes by road, because the river has to be driven around."
+  ],
+  "onFoot": {
+    "text": "The village shop and two playgrounds are close to the centre. Maenporth and Grebe beaches are each about 1.5 km away in a straight line, which will be further by lane or path.",
+    "source": 1
+  },
+  "parking": {
+    "text": "No public car park is mapped in the village itself; the closest named one is Bosveal, about a kilometre away. Make a parking space one of your booking questions.",
+    "source": 1
+  },
+  "gettingAround": {
+    "text": "Falmouth is about 13 minutes’ drive and has the nearest station, Penmere. Gweek is about 18 minutes, Truro 26 and Penzance 50.",
+    "source": 1
+  },
+  "week": {
+    "slot": "A gardens-and-coves week",
+    "text": "Pair a garden with a beach each day and keep Falmouth for rain. The seasonal foot ferry from Helford Passage gives you a day on the far bank too.",
+    "pairWith": [
+      {
+        "kind": "attraction",
+        "slug": "glendurgan",
+        "why": "the garden closest to the village"
+      },
+      {
+        "kind": "beach",
+        "slug": "maenporth-beach",
+        "why": "the beach on the Falmouth side"
+      },
+      {
+        "kind": "town",
+        "slug": "falmouth",
+        "why": "museums, shops and dinner"
+      }
+    ]
+  },
+  "tips": [
+    "Bring food for the first night.",
+    "With a dog, try Grebe Beach, which has no Council restriction; Maenporth has a summer one.",
+    "Older children may enjoy looking up the Owlman, the village’s own monster story."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – Mawnan Smith",
+      "url": "https://en.wikipedia.org/wiki/Mawnan_Smith",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/29285357",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Wikipedia – Helford",
+      "url": "https://en.wikipedia.org/wiki/Helford,_Cornwall",
+      "licence": "CC BY-SA 4.0"
+    }
+  ]
+}

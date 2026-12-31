@@ -1,0 +1,97 @@
+{
+  "slug": "summerleaze-beach",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Summerleaze is the beach at the heart of Bude: wide, sandy and only a few minutes’ walk from the shops. The river runs down one side with fishing boats moored in it, a breakwater gives shelter, and at the foot of the cliffs is a sea pool where people have swum since 1930.",
+    "It’s one of the easier beaches in north Cornwall for anyone who struggles with paths and steps. There’s level access, accessible toilets and a sand chair, and the car park runs straight on to the dunes."
+  ],
+  "expect": [
+    {
+      "title": "Bude Sea Pool",
+      "text": "Part natural rock pool and part man-made, it’s filled and freshened by the tide, so you can have a swim without the waves.",
+      "source": 0
+    },
+    {
+      "title": "Surf for all levels",
+      "text": "Beginners and experienced surfers both use it, and it can be a good fallback when other beaches are too big.",
+      "source": 0
+    },
+    {
+      "title": "The breakwater and river",
+      "text": "Boats, dunes and a sheltered stretch of sand make it popular with younger families.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Safety",
+      "text": "There’s a strong rip current by the river, rocks to the north, and at high tide the sea pool is hidden under the water. Swim where the lifeguards tell you.",
+      "source": 0
+    },
+    {
+      "label": "Lifeguards",
+      "text": "RNLI lifeguards patrol in season.",
+      "source": 3
+    },
+    {
+      "label": "Dogs",
+      "text": "Allowed, but on a lead between 10am and 6pm from 21 May to 30 September.",
+      "source": 2
+    },
+    {
+      "label": "Access",
+      "text": "Level from the car park, with an accessible toilet. Ask the beach office about the sand chair.",
+      "source": 0
+    },
+    {
+      "label": "Facilities",
+      "text": "Toilets are mapped at the beach, and there are cafés close by.",
+      "source": 1
+    }
+  ],
+  "week": {
+    "slot": "A full day or a quick swim",
+    "text": "If you’re based in Bude this could be your everyday beach. Use the pool when the sea is rough, and wander into town when somebody needs feeding.",
+    "pairWith": [
+      {
+        "kind": "attraction",
+        "slug": "the-castle-bude",
+        "why": "a short walk across town"
+      },
+      {
+        "kind": "attraction",
+        "slug": "compass-point",
+        "why": "for a breezy clifftop stroll"
+      },
+      {
+        "kind": "beach",
+        "slug": "crooklets-beach",
+        "why": "for a play area and skate park"
+      }
+    ]
+  },
+  "tips": [
+    "Check when the pool is clear of the tide before you promise anyone a swim.",
+    "It gets crowded in the water at peak times, so give learners on surfboards some room."
+  ],
+  "sources": [
+    {
+      "label": "Visit Cornwall",
+      "url": "https://www.visitcornwall.com/things-to-do/beaches/summerleaze-beach"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/176873822",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    },
+    {
+      "label": "RNLI",
+      "url": "https://rnli.org/find-my-nearest/lifeguarded-beaches/Bude-Summerleaze-Beach"
+    }
+  ]
+}

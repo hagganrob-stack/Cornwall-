@@ -1,0 +1,68 @@
+{
+  "slug": "trevone",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Trevone is a small seaside village about 5 minutes’ drive from Padstow, with its own sandy, lifeguarded bay. Up on the slope above the east side is the Round Hole, a deep pit left when a sea cave fell in.",
+    "It suits a simple week of beach days and early nights, with Padstow’s restaurants close enough for the evenings you want to go out. Most of the old hotels are holiday apartments now."
+  ],
+  "suits": [
+    "families who want a small village with a lifeguarded beach",
+    "people who’d like Padstow nearby but not on the doorstep",
+    "beach-hoppers, with Harlyn and Constantine Bay close by"
+  ],
+  "thinkTwice": [
+    "Eating out is limited. No restaurant shows on the map, though the Well Parc is a hotel and pub and there is a small café in season.",
+    "You’ll go to Padstow for a supermarket or pharmacy.",
+    "Trevone Beach has a summer dog restriction from mid-May to the end of September, so dog owners will be driving to Harlyn instead."
+  ],
+  "onFoot": {
+    "text": "Trevone Beach is about 600 m from the middle of the village, and the Beach Mini Shop is about 400 m away. Harlyn Bay is around 2 km along the coast.",
+    "source": 1
+  },
+  "parking": {
+    "text": "There are two named car parks near the sand, Trevone Beach Car Park and Porthmissen Car Park, both about 500 m from the village centre.",
+    "source": 1
+  },
+  "gettingAround": {
+    "text": "Padstow and Harlyn are each about 5 minutes’ drive and Constantine Bay about 8. Newquay takes about 35 minutes, and Truro and the Eden Project a little over 40. No station is mapped nearby.",
+    "source": 1
+  },
+  "week": {
+    "slot": "A quiet week near Padstow",
+    "text": "Spend the settled days on the beach here and at Harlyn, and use Padstow for a rainy morning and an evening meal. Go up to see the Round Hole on a dry day.",
+    "pairWith": [
+      {
+        "kind": "beach",
+        "slug": "harlyn-bay",
+        "why": "a bigger beach where dogs aren’t restricted by the Council"
+      },
+      {
+        "kind": "town",
+        "slug": "padstow",
+        "why": "for supper and the harbour"
+      },
+      {
+        "kind": "attraction",
+        "slug": "trevose-head-lighthouse",
+        "why": "a headland outing for a clear day"
+      }
+    ]
+  },
+  "tips": [
+    "Hold on to children and dogs near the Round Hole and stay back from the edge.",
+    "Shop in Padstow on your way in, so you needn’t go out again on the first evening."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – Trevone",
+      "url": "https://en.wikipedia.org/wiki/Trevone",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/29289585",
+      "licence": "ODbL"
+    }
+  ]
+}

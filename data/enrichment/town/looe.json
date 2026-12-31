@@ -1,0 +1,68 @@
+{
+  "slug": "looe",
+  "written": "2026-12-31",
+  "overview": [
+    "Looe is two towns in one, East and West, facing each other across a river and joined by a Victorian bridge. East Looe has the sandy beach, the Banjo Pier and a grid of narrow streets packed with shops and pubs. West Looe climbs the opposite bank and leads out to stony Hannafore and its view of Looe Island.",
+    "This is a full seaside holiday town, and it has been one since Victorian times. You can do the beach, the shops, the quay and a train ride without touching the car, which makes it an easy week with children."
+  ],
+  "suits": [
+    "families who want beach, shops and food all within walking distance",
+    "people arriving by train",
+    "anyone who likes a bit of bustle on holiday"
+  ],
+  "thinkTwice": [
+    "Tourism is the main business, so expect it to be busy in the summer months.",
+    "The valley sides are steep, and low-lying parts of the town can flood on very high tides, so ask about both if you’re booking a cottage.",
+    "It’s well to the east: Newquay, Padstow and Truro are all more than an hour’s drive."
+  ],
+  "onFoot": {
+    "text": "About 20 places to eat are mapped within a 15-minute walk, plus small supermarkets, bakeries and pharmacies. East Looe Beach is a couple of minutes from the centre. The museum is in the Old Guildhall, tucked among the narrow streets.",
+    "source": 1
+  },
+  "parking": {
+    "text": "Millpool Car Park, about half a mile up the river, is the one to try for a longer stay. East Looe Parking is closer in, about 400 yards from the centre. Both are mapped as pay parking.",
+    "source": 1
+  },
+  "gettingAround": {
+    "text": "Looe station is just north of the bridge, with roughly hourly trains up the valley to Liskeard for the main line. By car, Polperro is about 11 minutes, Liskeard 18 and the Eden Project 43.",
+    "source": 0
+  },
+  "week": {
+    "slot": "A classic seaside week",
+    "text": "Spend a couple of days on East Looe Beach, one on the coast path towards Talland and Polperro, and one on the branch line to Liskeard. If you’ve got teenagers, Adrenalin Quarry is about 15 minutes’ drive. Smaller beaches at Plaidy and Millendreath make a change if the main one is full.",
+    "pairWith": [
+      {
+        "kind": "beach",
+        "slug": "east-looe-beach",
+        "why": "the broad sandy town beach"
+      },
+      {
+        "kind": "town",
+        "slug": "polperro",
+        "why": "the next harbour village along the coast"
+      },
+      {
+        "kind": "attraction",
+        "slug": "adrenalin-quarry",
+        "why": "for older children with energy to burn"
+      }
+    ]
+  },
+  "tips": [
+    "Staying in East Looe puts you nearest the sand, while West Looe is across the bridge.",
+    "Look at the tide times if you’ve parked or booked near the waterfront."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – Looe",
+      "url": "https://en.wikipedia.org/wiki/Looe",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/relation/5839318",
+      "licence": "ODbL"
+    }
+  ],
+  "reviewedByRob": false
+}

@@ -1,0 +1,88 @@
+{
+  "slug": "portwrinkle-harbour-beach",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "A tiny beach beside a tiny harbour, at the quiet western end of Whitsand Bay. It’s only about 55 metres across, so treat it as part of a visit to Portwrinkle and not as a destination in its own right.",
+    "The village used to live by fishing, and the walls of its 17th-century pilchard cellars are still up. With a cove on either side and rock pools in between, there’s enough here for a relaxed morning."
+  ],
+  "expect": [
+    {
+      "title": "The old harbour",
+      "text": "A small harbour from the village’s fishing days, with the pilchard cellar walls nearby.",
+      "source": 0
+    },
+    {
+      "title": "Pools between the coves",
+      "text": "There are plenty of rock pools along the shore either side of the harbour.",
+      "source": 0
+    },
+    {
+      "title": "Two more beaches",
+      "text": "Sheltered, sandy Hoodny Cove is just to the west. Finnygook, to the east, is the one for surfers.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Dogs",
+      "text": "Not allowed from 1 July to 31 August between 10am and 6pm.",
+      "source": 2
+    },
+    {
+      "label": "Parking",
+      "text": "The nearest mapped car park is about 250 metres away.",
+      "source": 1
+    },
+    {
+      "label": "Food",
+      "text": "There’s a small café in the village, behind the beach.",
+      "source": 0
+    },
+    {
+      "label": "Lifeguards",
+      "text": "None are listed at Portwrinkle.",
+      "source": null
+    }
+  ],
+  "week": {
+    "slot": "An hour or two",
+    "text": "Come at low tide for the pools, have a look round the harbour and then settle on whichever neighbouring cove suits the family. It makes a peaceful stop between Looe and the Rame peninsula.",
+    "pairWith": [
+      {
+        "kind": "beach",
+        "slug": "hoodny-cove",
+        "why": "sandier and sheltered, a few steps away"
+      },
+      {
+        "kind": "beach",
+        "slug": "finnygook-beach",
+        "why": "the bigger beach across the village"
+      },
+      {
+        "kind": "beach",
+        "slug": "tregantle-beach",
+        "why": "for a long stretch of sand"
+      }
+    ]
+  },
+  "tips": [
+    "Use this one for pottering and one of the coves for spreading out.",
+    "Dog owners in high summer should come before 10am or after 6pm."
+  ],
+  "sources": [
+    {
+      "label": "Visit Cornwall",
+      "url": "https://www.visitcornwall.com/things-to-do/beaches/portwrinkle-beach"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/997966126",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    }
+  ]
+}

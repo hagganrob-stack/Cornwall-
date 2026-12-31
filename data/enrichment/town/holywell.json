@@ -1,0 +1,68 @@
+{
+  "slug": "holywell",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Holywell is a small village behind a very sandy beach, with a dune system about 5,000 years old, one pub and three holiday parks. If the view seems familiar, that may be because Poldark and a Bond film were both shot on the beach.",
+    "Expect a holiday-park week built around the beach. Newquay and Perranporth are each about 15 minutes away when you’ve had enough sand."
+  ],
+  "suits": [
+    "families staying at a holiday park or campsite",
+    "children keen to try sandboarding",
+    "Poldark fans"
+  ],
+  "thinkTwice": [
+    "The holy-well cave at the north end could be reached at low water until a cliff collapse in August 2026. Don’t plan a trip around it, and stay clear of the cliff.",
+    "The Treguth Inn is the only place to eat mapped within a 15-minute walk.",
+    "Outside the holiday parks and campsites, there’s little accommodation mapped, and the nearest supermarket is about 4.6 km away in a straight line."
+  ],
+  "onFoot": {
+    "text": "Holywell Beach is about 800 m from the village, with RNLI lifeguards in season. The Treguth Inn, a surf school and the shop at Trevornick are all mapped within a kilometre or so.",
+    "source": 1
+  },
+  "parking": {
+    "text": "Three parking areas are mapped within a kilometre, the closest about 200 m from the centre. They aren’t named on the map.",
+    "source": 1
+  },
+  "gettingAround": {
+    "text": "Crantock is about 7 minutes’ drive, Perranporth 14, Newquay 15 and Truro 26. The Eden Project takes about 45 minutes. The nearest station is in Newquay.",
+    "source": 1
+  },
+  "week": {
+    "slot": "A dunes-and-sea week",
+    "text": "This is a good base for a hot, settled spell, when you’ll hardly move the car. If the forecast is poor, look at Newquay instead, where there’s far more under cover.",
+    "pairWith": [
+      {
+        "kind": "beach",
+        "slug": "porth-joke",
+        "why": "a cove on the walk towards Crantock"
+      },
+      {
+        "kind": "town",
+        "slug": "perranporth",
+        "why": "for more shops and places to eat"
+      },
+      {
+        "kind": "attraction",
+        "slug": "blue-reef-aquarium-newquay",
+        "why": "something under cover when the forecast is poor"
+      }
+    ]
+  },
+  "tips": [
+    "Pack something to slide on, as people sandboard on the dunes in summer.",
+    "Check the latest cliff warnings before exploring either end of the beach."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – Holywell, Cornwall",
+      "url": "https://en.wikipedia.org/wiki/Holywell,_Cornwall",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/29289147",
+      "licence": "ODbL"
+    }
+  ]
+}

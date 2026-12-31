@@ -1,0 +1,68 @@
+{
+  "slug": "boscastle",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Boscastle runs up two river valleys from a natural harbour whose stone walls date from 1584. The National Trust looks after both sides of the harbour and much of the land around, so good walks begin at the bottom of the village.",
+    "It works well for a week of walking, history and pub suppers. It works less well as a beach base, because what you have at the bottom of the village is a harbour, and the sand is a drive away."
+  ],
+  "suits": [
+    "walkers and Thomas Hardy readers",
+    "couples who’d rather have a harbour than a beach",
+    "families keen on Tintagel Castle, waterfalls and odd museums"
+  ],
+  "thinkTwice": [
+    "No beach is listed in the village. The nearest are two small coves, Benoath Cove and Bossiney Haven, about 10 minutes’ drive away, and no lifeguard cover is noted for either.",
+    "There’s a small shop and a bakery, but for a supermarket or a pharmacy you’ll be driving to Tintagel.",
+    "It is a long haul to the south and west: over an hour to Truro and about an hour and a half to St Ives."
+  ],
+  "onFoot": {
+    "text": "A Nisa shop and the Boscastle Bakery are both in the village, and six pubs and restaurants are mapped within a 15-minute walk, among them The Wellington, The Cobweb Inn and The Rocket Store. The Museum of Witchcraft and Magic is about 200 m away.",
+    "source": 1
+  },
+  "parking": {
+    "text": "The Cobweb Car Park is about 170 m from the village centre and is one of two mapped within a kilometre. With so few, a cottage that has its own space is worth looking for.",
+    "source": 1
+  },
+  "gettingAround": {
+    "text": "Tintagel is about 11 minutes’ drive, Crackington Haven 13 and Bude 25. Allow about 45 minutes to Padstow and just under an hour to the Eden Project. The closest mapped station, Bodmin Parkway, is about 17 miles off in a straight line.",
+    "source": 1
+  },
+  "week": {
+    "slot": "A week of walks and legends",
+    "text": "Give one day to the harbour, the museum and the Valency Valley, and another to Tintagel. St Nectan’s Waterfall and Rocky Valley lie between the two villages, so they slot in without a long drive.",
+    "pairWith": [
+      {
+        "kind": "attraction",
+        "slug": "tintagel-castle",
+        "why": "the big day out in this corner"
+      },
+      {
+        "kind": "attraction",
+        "slug": "st-nectans-waterfall",
+        "why": "a waterfall between here and Tintagel"
+      },
+      {
+        "kind": "attraction",
+        "slug": "rocky-valley",
+        "why": "a short outing on the way to Tintagel"
+      }
+    ]
+  },
+  "tips": [
+    "If Hardy interests you, visit St Juliot church, where he worked as the restoration architect and met his first wife.",
+    "The old harbour stables are a youth hostel popular with walkers, handy if you only need a bed for a night or two."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – Boscastle",
+      "url": "https://en.wikipedia.org/wiki/Boscastle",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/401881392",
+      "licence": "ODbL"
+    }
+  ]
+}

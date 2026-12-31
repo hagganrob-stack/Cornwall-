@@ -1,0 +1,72 @@
+{
+  "slug": "portscatho",
+  "written": "2026-12-31",
+  "overview": [
+    "Portscatho faces east across Gerrans Bay from the Roseland Peninsula, with a small quay, an old stone jetty and a few local fishing boats. It runs into its neighbour Gerrans, and the two together give you a shop, pubs and somewhere to eat without starting the car.",
+    "A week here is mostly beaches. There are nine within about three miles, most of them sandy, and the longest drive to any of them is around 15 minutes. What you give up is quick access to everything else: Falmouth looks close on the map, but the water in between makes it a 45-minute drive."
+  ],
+  "suits": [
+    "beach-hopping families happy to stay on the Roseland for most of the week",
+    "walkers who want the coast path running through the village",
+    "people who like a working quay but don’t need a town"
+  ],
+  "thinkTwice": [
+    "Falmouth, Newquay and the far west are all long drives, and even Truro is about 32 minutes away.",
+    "There’s no supermarket or pharmacy mapped in the village; St Mawes, about 13 minutes’ drive, is the nearest place with a pharmacy.",
+    "The beach in the village itself is mainly rock with patches of sand, so for a proper sandcastle day you’ll be heading along to Porthcurnick or further."
+  ],
+  "onFoot": {
+    "text": "Porthscatho Stores is right in the centre, and seven places to eat are mapped within a 15-minute walk, including the Plume of Feathers and the Standard Inn. The village shore, mostly rocky, is on the doorstep. At low tide it joins up with the sand at Porthcurnick, under half a mile away.",
+    "source": 2
+  },
+  "parking": {
+    "text": "Portscatho Square has a small parking area in the middle of the village, and New Road Car Park is about a quarter of a mile out. Check the signs at both for current charges and time limits.",
+    "source": 1
+  },
+  "gettingAround": {
+    "text": "Plan on having a car. The closest railway station on the map is in Falmouth, but that’s across the water, so Truro is the realistic one. Allow about 13 minutes to St Mawes, 32 to Truro and 43 to the Eden Project.",
+    "source": 1
+  },
+  "week": {
+    "slot": "A Roseland beach week",
+    "text": "Give most of your days to the peninsula and save one for a longer trip. Towan and Porthbean are both about six minutes’ drive, so you can wait to see what the weather does before choosing. The King Harry Ferry, about 24 minutes away, leads on naturally to Trelissick on the same outing.",
+    "pairWith": [
+      {
+        "kind": "beach",
+        "slug": "porthcurnick",
+        "why": "the sandy neighbour, joined to the village shore at low tide"
+      },
+      {
+        "kind": "attraction",
+        "slug": "national-trust-st-anthony-head",
+        "why": "a headland walk at the end of the peninsula"
+      },
+      {
+        "kind": "town",
+        "slug": "st-mawes",
+        "why": "the nearest pharmacy and a change of harbour"
+      }
+    ]
+  },
+  "tips": [
+    "If you’re bringing a dog in July or August, check the daytime restriction on the village beach before you set off.",
+    "Do a big food shop on the way in, then top up at the village stores."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – Portscatho",
+      "url": "https://en.wikipedia.org/wiki/Portscatho",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/29285392",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Visit Cornwall – Portscatho Beach",
+      "url": "https://www.visitcornwall.com/things-to-do/beaches/portscatho-beach"
+    }
+  ],
+  "reviewedByRob": false
+}

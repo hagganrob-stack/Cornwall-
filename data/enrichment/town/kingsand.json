@@ -1,0 +1,68 @@
+{
+  "slug": "kingsand",
+  "written": "2026-12-31",
+  "overview": [
+    "Until 1844, Kingsand was in Devon and its next-door neighbour Cawsand was in Cornwall. A house called Devon Corn still marks the old line. Today the two run together on the edge of Cawsand Bay, with old fish cellars, a seafront clock tower and tales of smuggling.",
+    "Pick Kingsand for a slow week by the water. It has beaches of its own, Kingsand Beach and shingly Girt Beach, the coast path runs through the village, and you can walk to Mount Edgcumbe Country Park."
+  ],
+  "suits": [
+    "people who’d enjoy an old fishing village with a bit of history",
+    "walkers on the coast path",
+    "campers, with three campsites mapped in the area"
+  ],
+  "thinkTwice": [
+    "It’s remote from the rest of the county by road: Looe is about 36 minutes and Newquay 75.",
+    "The seafront takes the weather when it’s rough; the clock tower building was badly damaged by storms in 2014 and has since been restored.",
+    "The village beaches mix sand with shingle, so they’re better for pottering than for ball games."
+  ],
+  "onFoot": {
+    "text": "The Spar is about 100 yards from the centre. Kingsand Beach and Girt Beach are both in the village, and Cawsand’s beach is about a quarter of a mile away. The map data doesn’t list places to eat, although there are pubs here, so look up menus and opening times first.",
+    "source": 0
+  },
+  "parking": {
+    "text": "Central Car Park is about 150 yards from the centre and is mapped as pay parking. Two other parking areas are mapped close by.",
+    "source": 1
+  },
+  "gettingAround": {
+    "text": "A bus links the village with Torpoint, Cremyll and Plymouth, and a passenger ferry sails from Cawsand Beach to Plymouth’s Barbican in summer. By car, Torpoint is about 17 minutes and the Eden Project 58.",
+    "source": 0
+  },
+  "week": {
+    "slot": "A week on Cawsand Bay",
+    "text": "Walk to Mount Edgcumbe one day and take the boat to Plymouth another. When you want proper sand, Freathy and Tregonhawke are about ten minutes’ drive or less. If you’re here around May Day, look out for the Black Prince procession, when a flower-covered boat is carried through the villages.",
+    "pairWith": [
+      {
+        "kind": "town",
+        "slug": "cawsand",
+        "why": "next door, with the larger beach and the ferry"
+      },
+      {
+        "kind": "attraction",
+        "slug": "mount-edgcumbe-house-and-country-park",
+        "why": "reachable on foot through the park"
+      },
+      {
+        "kind": "beach",
+        "slug": "freathy-beach",
+        "why": "lifeguarded in season, on the open coast"
+      }
+    ]
+  },
+  "tips": [
+    "Look for the boundary marker on Devon Corn as you walk between the villages.",
+    "Ask about parking when you book, as the car park is shared by two villages."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – Kingsand",
+      "url": "https://en.wikipedia.org/wiki/Kingsand",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/320749075",
+      "licence": "ODbL"
+    }
+  ],
+  "reviewedByRob": false
+}

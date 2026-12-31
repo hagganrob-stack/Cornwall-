@@ -1,0 +1,69 @@
+{
+  "slug": "cadgwith",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Fishermen still work from the beach at Cadgwith, landing crab and lobster. The cottages, some thatched, climb both sides of the valley, and a small headland called the Todden splits the shore into a working beach and a little swimming cove.",
+    "It’s tiny, and tourism now brings in more than fishing. A week here is about slowing down: crab for lunch, a stretch of coast path, and an evening in a pub thought to be over 400 years old, where the local singers sometimes perform."
+  ],
+  "suits": [
+    "couples after a small fishing village",
+    "coast path walkers",
+    "seafood fans",
+    "families with older children who don’t need a big sandy beach on the doorstep"
+  ],
+  "thinkTwice": [
+    "No food shop is mapped within a kilometre, and the nearest supermarket is in Mullion, about 11 minutes’ drive.",
+    "The main beach is shingle and shared with the fishing boats, and the swimming cove mixes sand with large boulders.",
+    "You’re about 45 minutes from Penzance and 42 from Falmouth, so this isn’t a base for touring the county."
+  ],
+  "onFoot": {
+    "text": "Both beaches are in the village. For food there’s the Cadgwith Cove Inn, the Old Cellars café and Cadgwith Cove Crab, which is the full list on the map. A playground is mapped about half a kilometre away.",
+    "source": 1
+  },
+  "parking": {
+    "text": "The nearest car park is about 250 metres from the cove, with a path leading down past the little church. Ask about unloading if your cottage is right by the water.",
+    "source": 1
+  },
+  "gettingAround": {
+    "text": "The Lizard is about 8 minutes’ drive, Mullion 11 and Coverack 19. There’s no practical station: allow about 42 minutes to Falmouth’s.",
+    "source": 1
+  },
+  "week": {
+    "slot": "A slow fishing-cove week",
+    "text": "Alternate days in the village with short trips around the Lizard. Kennack Sands is the one to save for a proper beach day.",
+    "pairWith": [
+      {
+        "kind": "beach",
+        "slug": "kennack-sands",
+        "why": "the big sandy beach nearby, with lifeguards in season"
+      },
+      {
+        "kind": "town",
+        "slug": "the-lizard",
+        "why": "lunch by the green and a walk to the point"
+      },
+      {
+        "kind": "attraction",
+        "slug": "national-trust-old-serpentine-works",
+        "why": "a short outing a few minutes up the road"
+      }
+    ]
+  },
+  "tips": [
+    "Winds from the east or south-east can bring rough water into the cove, so check the forecast before planning a swim.",
+    "Houses here are popular as holiday lets, but there aren’t many, so book well ahead."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – Cadgwith",
+      "url": "https://en.wikipedia.org/wiki/Cadgwith",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/29282484",
+      "licence": "ODbL"
+    }
+  ]
+}

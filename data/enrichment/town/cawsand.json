@@ -1,0 +1,68 @@
+{
+  "slug": "cawsand",
+  "written": "2026-12-31",
+  "overview": [
+    "Cawsand and Kingsand are twin villages with no gap between them, looking out over Plymouth Sound from the Rame Peninsula. Cawsand has the main beach, a mix of sand and shingle with rock pools, and in summer a passenger ferry leaves for Plymouth.",
+    "You’re inside Mount Edgcumbe Country Park here, in what’s often called Cornwall’s Forgotten Corner. It makes a gentle week of rock pools, walks and the odd boat trip, a long way from Newquay and St Ives."
+  ],
+  "suits": [
+    "families with young rock-poolers",
+    "walkers who want a country park and the coast on the doorstep",
+    "people who like the idea of going to the city by boat"
+  ],
+  "thinkTwice": [
+    "You’re at the far south-eastern tip, so the rest of Cornwall is a long drive: about 58 minutes to the Eden Project and 79 to Truro.",
+    "The beach is small and part shingle; for a long sandy one you’ll drive to Whitsand Bay.",
+    "The nearest supermarket and pharmacy are in the Millbrook direction, over a mile away."
+  ],
+  "onFoot": {
+    "text": "The beach is about 200 yards from the centre, and there’s a Spar a similar distance away in Kingsand. The village has pubs, although the map data doesn’t list any places to eat, so check what’s open before you rely on it.",
+    "source": 0
+  },
+  "parking": {
+    "text": "Central Car Park, about 200 yards away, serves both villages and is mapped as pay parking. There are two electric car chargers mapped nearby.",
+    "source": 1
+  },
+  "gettingAround": {
+    "text": "There’s a bus to Plymouth and, in summer, the ferry. By car, Mount Edgcumbe is about seven minutes, Torpoint 17, Looe 36. The nearest stations are across the water in Plymouth.",
+    "source": 0
+  },
+  "week": {
+    "slot": "A Forgotten Corner week",
+    "text": "Use the ferry as a day out in its own right. On hot days, head for Tregonhawke or Freathy on Whitsand Bay, both with seasonal RNLI lifeguards. Otherwise stay local: beach in the morning, Mount Edgcumbe in the afternoon.",
+    "pairWith": [
+      {
+        "kind": "attraction",
+        "slug": "mount-edgcumbe-house-and-country-park",
+        "why": "a house and parkland close by"
+      },
+      {
+        "kind": "beach",
+        "slug": "tregonhawke-beach",
+        "why": "a large sandy beach on Whitsand Bay"
+      },
+      {
+        "kind": "town",
+        "slug": "kingsand",
+        "why": "the other half of the village, on foot"
+      }
+    ]
+  },
+  "tips": [
+    "Bringing a dog? Check the July and August restriction on Cawsand Beach.",
+    "Check the ferry’s dates and the weather before you plan a Plymouth trip."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – Cawsand",
+      "url": "https://en.wikipedia.org/wiki/Cawsand",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/320748936",
+      "licence": "ODbL"
+    }
+  ],
+  "reviewedByRob": false
+}

@@ -1,0 +1,68 @@
+{
+  "slug": "porthtowan",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Porthtowan is a surf beach with a village store, a play park and a bar overlooking the sand. Old engine houses stand on the hills behind, one of them now somebody’s home.",
+    "Think of it as a simple beach base in the middle of the mining coast. St Agnes and Portreath are about 10 minutes either side, and Truro is under 25."
+  ],
+  "suits": [
+    "surfers and families who live on the beach",
+    "people interested in Cornwall’s mines",
+    "campers and holiday-park guests"
+  ],
+  "thinkTwice": [
+    "Eating out is very limited just now. The Blue Bar is the only place mapped nearby, and the Unicorn pub and the beach café were both reported closed in 2026, so check before you count on either.",
+    "Dogs are restricted on the beach from mid-May to the end of September.",
+    "No supermarket or pharmacy is mapped in the village; both are around 4 km away in a straight line."
+  ],
+  "onFoot": {
+    "text": "The beach is about 300 m away and has RNLI lifeguards in season. Porthtowan Village Store, the play park, a surf shop and the Blue Bar are all mapped within a few hundred metres.",
+    "source": 1
+  },
+  "parking": {
+    "text": "Porthtowan Beach Long Stay Car Park has about 137 spaces and is about 230 m from the centre. Five parking areas are mapped within a kilometre.",
+    "source": 1
+  },
+  "gettingAround": {
+    "text": "St Agnes is about 9 minutes’ drive, Portreath 11 and Truro 23. St Ives, Penzance, Falmouth and Newquay all come in at 32 to 34 minutes, which is handy for varied days out. Redruth has the nearest station.",
+    "source": 1
+  },
+  "week": {
+    "slot": "A surf week with mines on the side",
+    "text": "Let the surf forecast choose your beach days. On flat or wet days there’s plenty of mining history within a quarter of an hour, some of it in museums.",
+    "pairWith": [
+      {
+        "kind": "attraction",
+        "slug": "wheal-coates",
+        "why": "a former mine near the cliffs"
+      },
+      {
+        "kind": "attraction",
+        "slug": "kresen-kernow",
+        "why": "a museum for a wet day"
+      },
+      {
+        "kind": "town",
+        "slug": "portreath",
+        "why": "a harbour village with more places to eat"
+      }
+    ]
+  },
+  "tips": [
+    "There’s a tidal pool among the rocks, but it’s only reachable at low tide and the old steps down are in poor repair, so watch the time and your footing.",
+    "Bring a few days’ groceries if you’re arriving late."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – Porthtowan",
+      "url": "https://en.wikipedia.org/wiki/Porthtowan",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/10221149857",
+      "licence": "ODbL"
+    }
+  ]
+}

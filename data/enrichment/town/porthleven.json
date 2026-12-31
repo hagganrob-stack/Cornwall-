@@ -1,0 +1,69 @@
+{
+  "slug": "porthleven",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Come to Porthleven for the harbour and stay for dinner. It’s a fishing port of about 3,000 people with a clock tower at the harbour mouth, a long sandy beach beside it and about eleven places to eat within a 15-minute walk.",
+    "Surfers know it for a different reason. The reef by the harbour produces powerful waves, often over two metres, and a picture of the clock tower behind a breaking wave sometimes turns up on the BBC forecast."
+  ],
+  "suits": [
+    "food lovers who want to walk to a different restaurant each night",
+    "experienced surfers",
+    "families who like a harbour town with a big beach alongside"
+  ],
+  "thinkTwice": [
+    "This coast gets serious seas, and the harbour is no place to be in a storm: two police officers died in 1978 when their car was swept in.",
+    "There’s no railway anywhere close: the nearest station in a straight line is St Erth, about 13 km away.",
+    "It isn’t central, with St Ives about 35 minutes’ drive and the Eden Project nearly 70."
+  ],
+  "onFoot": {
+    "text": "A Costcutter, a pasty bakery and a pharmacy are all around 100 metres from the centre. The restaurants include Kota Food & Wine, Amélie, and the Mussel Shoal, with the Harbour Inn for a pub. Four playgrounds are within a kilometre.",
+    "source": 1
+  },
+  "parking": {
+    "text": "Kittos Field is the handiest named car park, about 120 metres from the centre, and charges. Highburrow, roughly 800 metres out, is marked as free on the map; check the signs.",
+    "source": 1
+  },
+  "gettingAround": {
+    "text": "Helston is about 6 minutes’ drive, Penzance 23, Falmouth 28 and Truro 36. The Lizard villages take a little longer than they look: Mullion is about 21 minutes.",
+    "source": 1
+  },
+  "week": {
+    "slot": "A harbour-and-restaurants week",
+    "text": "Beach or coast path by day, a table by the harbour at night. It’s also well placed for trying the Lizard one day and Mount’s Bay the next.",
+    "pairWith": [
+      {
+        "kind": "beach",
+        "slug": "porthleven-sands",
+        "why": "the long sandy beach next to the harbour, lifeguarded in season"
+      },
+      {
+        "kind": "town",
+        "slug": "helston",
+        "why": "a market town with a cinema for a wet day"
+      },
+      {
+        "kind": "beach",
+        "slug": "rinsey",
+        "why": "a smaller cove to the west"
+      }
+    ]
+  },
+  "tips": [
+    "Book the restaurants you really want before you travel.",
+    "In rough weather, watch from well back and keep off the harbour walls and pier.",
+    "Beginners should look for lessons elsewhere rather than the reef."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – Porthleven",
+      "url": "https://en.wikipedia.org/wiki/Porthleven",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/relation/5847010",
+      "licence": "ODbL"
+    }
+  ]
+}

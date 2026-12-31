@@ -1,0 +1,69 @@
+{
+  "slug": "padstow",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Padstow is a small harbour town with a very big name for food. Rick Stein’s restaurants made it famous, people travel a long way to eat here, and the harbour these days is mostly for yachts, though a few fishing boats remain.",
+    "For a week’s stay you get plenty on foot, including the harbour, bakeries, the lobster hatchery and the ferry to Rock. Several good beaches are a few minutes’ drive to the west."
+  ],
+  "suits": [
+    "food lovers who want to walk home after supper",
+    "couples and families who enjoy a busy harbour",
+    "anyone who likes the idea of a beach day by ferry"
+  ],
+  "thinkTwice": [
+    "This is one of the coast’s well-known destinations, and people come a long way for the restaurants. If you want somewhere small, look at Harlyn or Porthcothan instead.",
+    "No lifeguarded beach is listed in the town itself. The nearest is Trevone, about 7 minutes’ drive away.",
+    "The nearest useful railway station is Bodmin Parkway, about 19 miles off by road, though a bus does link the two."
+  ],
+  "onFoot": {
+    "text": "About 18 places to eat and drink are mapped within a 15-minute walk, plus bakeries, a Spar, a pharmacy and, a bit further out, a Tesco. The National Lobster Hatchery is about 300 m from the centre, and sandy St George’s Cove is a little over a kilometre away.",
+    "source": 1
+  },
+  "parking": {
+    "text": "Ten parking areas are mapped within a kilometre. South Quay (about 150 spaces) is right by the harbour, Railway (about 262) and Lawns are a couple of hundred metres off, and Link Road is the big long-stay one, with about 312 spaces.",
+    "source": 1
+  },
+  "gettingAround": {
+    "text": "The Black Tor Ferry takes foot passengers over to Rock all year; driving round takes about half an hour. By car, Trevone is about 5 minutes, Harlyn 8, Newquay 34, and the Eden Project and Truro about 40.",
+    "source": 0
+  },
+  "week": {
+    "slot": "A food-and-harbour week",
+    "text": "Book your one or two special meals first and plan around them. Mornings are for the beaches west of town, and a fine day is the one for taking the ferry and walking the sands on the Rock side.",
+    "pairWith": [
+      {
+        "kind": "attraction",
+        "slug": "national-lobster-hatchery",
+        "why": "a short indoor visit by the harbour"
+      },
+      {
+        "kind": "beach",
+        "slug": "trevone-beach",
+        "why": "the closest beach with seasonal lifeguards"
+      },
+      {
+        "kind": "town",
+        "slug": "rock",
+        "why": "the other side of the ferry crossing"
+      }
+    ]
+  },
+  "tips": [
+    "Choose a place to stay with its own parking if you can, then leave the car there.",
+    "Daymer Bay and Brea Beach look close on a map but are across the estuary, so go by ferry and on foot.",
+    "Reserve well ahead for the big-name restaurants."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – Padstow",
+      "url": "https://en.wikipedia.org/wiki/Padstow",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/relation/3520296",
+      "licence": "ODbL"
+    }
+  ]
+}

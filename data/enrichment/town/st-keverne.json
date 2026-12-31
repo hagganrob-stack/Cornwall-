@@ -1,0 +1,68 @@
+{
+  "slug": "st-keverne",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "St Keverne is an inland village on the eastern Lizard, with the sea a few minutes away in several directions but not at the door. It has a Spar, two pubs and a very large church with a spire, which is unusual for Cornwall.",
+    "The parish takes in around ten miles of coast, including Porthallow, Porthoustock and Coverack. It’s also where the Cornish rebellion of 1497 began, led by the village blacksmith Michael An Gof, whose statue is here."
+  ],
+  "suits": [
+    "people who want pubs and a shop on foot and a different cove each day",
+    "walkers and history lovers",
+    "visitors who’ve done the busier parts of Cornwall already"
+  ],
+  "thinkTwice": [
+    "You’ll be driving to the beach: Leggan Cove, the nearest on the map, is small and about four minutes away.",
+    "Falmouth is close as the gull flies but about 44 minutes by road, because the Helford River is in the way.",
+    "No supermarket is mapped within about 10 km, so the village Spar has to cover most of the week."
+  ],
+  "onFoot": {
+    "text": "The Spar is in the centre. The White Hart, the Three Tuns, the Greenhouse and Roskilly’s are all mapped within about a 15-minute walk, and there are two playgrounds.",
+    "source": 1
+  },
+  "parking": {
+    "text": "Three parking areas are mapped within a kilometre, one of them right in the middle of the village. No names are given.",
+    "source": 1
+  },
+  "gettingAround": {
+    "text": "Coverack is about 6 minutes’ drive, Helford 13, Cadgwith 18 and Gweek 20. Penzance is about 47 minutes and Truro 51. There’s no usable station on this side of the river.",
+    "source": 1
+  },
+  "week": {
+    "slot": "A quiet eastern-Lizard week",
+    "text": "Take one stretch of coast a day and come back to the pub. Keep a day for the seals at Gweek and another for the south of the peninsula.",
+    "pairWith": [
+      {
+        "kind": "town",
+        "slug": "coverack",
+        "why": "the nearest harbour village, with its own beach"
+      },
+      {
+        "kind": "town",
+        "slug": "helford",
+        "why": "a riverside village with a seasonal foot ferry"
+      },
+      {
+        "kind": "attraction",
+        "slug": "cornish-seal-sanctuary",
+        "why": "an easy choice with children"
+      }
+    ]
+  },
+  "tips": [
+    "Look in at the churchyard gate for the cannon recovered from a naval wreck on the Manacles.",
+    "Plan Falmouth as a full day, not a quick trip."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – St Keverne",
+      "url": "https://en.wikipedia.org/wiki/St_Keverne",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/29285197",
+      "licence": "ODbL"
+    }
+  ]
+}

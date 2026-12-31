@@ -1,0 +1,88 @@
+{
+  "slug": "talland-sand",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Between Looe and Polperro the lanes drop down to Talland Bay, where two small coves sit side by side. Talland Sand is the larger of them, and it has a useful quality for a small beach: there’s still some sand at high tide.",
+    "It’s a quiet, green place with a café, clear water for a swim and the remains of a French trawler among the rocks. The hard part is the drive, because the lanes are narrow and the hills are steep."
+  ],
+  "expect": [
+    {
+      "title": "Pools between the coves",
+      "text": "Low tide uncovers rock pools between Talland Sand and its smaller, less sandy neighbour, Rotterdam Beach.",
+      "source": 0
+    },
+    {
+      "title": "The wreck of the Marguerite",
+      "text": "The boiler of this French trawler, which ran aground in 1922, still lies among the rocks.",
+      "source": 0
+    },
+    {
+      "title": "Swimming and fishing",
+      "text": "Both coves are suitable for swimming, and there are good places to fish.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Getting there",
+      "text": "Narrow lanes and steep hills. Take your time, and think twice about bringing anything large.",
+      "source": 0
+    },
+    {
+      "label": "Parking",
+      "text": "It’s limited, so don’t leave it until midday in summer.",
+      "source": 0
+    },
+    {
+      "label": "Facilities",
+      "text": "Toilets near the main beach have been seasonal. There are cafés at the bay.",
+      "source": 0
+    },
+    {
+      "label": "Lifeguards",
+      "text": "None are listed for Talland.",
+      "source": null
+    },
+    {
+      "label": "Dogs",
+      "text": "It isn’t on the Council’s restricted list, but check for signs.",
+      "source": 1
+    }
+  ],
+  "week": {
+    "slot": "Half a day",
+    "text": "It’s a peaceful answer to busy Looe or Polperro. Have the beach in the morning, then do the village in the late afternoon when the day visitors are leaving.",
+    "pairWith": [
+      {
+        "kind": "town",
+        "slug": "polperro",
+        "why": "for the harbour and supper"
+      },
+      {
+        "kind": "attraction",
+        "slug": "polperro-model-village",
+        "why": "a small treat for children"
+      },
+      {
+        "kind": "beach",
+        "slug": "east-looe-beach",
+        "why": "a livelier town beach"
+      }
+    ]
+  },
+  "tips": [
+    "Arrive early in summer, since there’s no quick alternative if the parking is full.",
+    "At low tide, see who can find the boiler first."
+  ],
+  "sources": [
+    {
+      "label": "Visit Cornwall",
+      "url": "https://www.visitcornwall.com/things-to-do/beaches/talland-bay-beach"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    }
+  ]
+}

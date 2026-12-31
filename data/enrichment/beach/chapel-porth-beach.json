@@ -1,0 +1,102 @@
+{
+  "slug": "chapel-porth-beach",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Where a narrow valley meets the sea near St Agnes, Chapel Porth changes completely with the tide. At low water there’s a big sweep of golden sand with caves and rock pools; at high water you’re left with a cramped patch of rocks.",
+    "It belongs to the National Trust and is popular with surfers and walkers, with the old Wheal Coates tin mine standing on the cliff above. Families will enjoy it too, provided you plan the visit around the tide table."
+  ],
+  "expect": [
+    {
+      "title": "Caves and pools",
+      "text": "Both appear when the sea goes out, so low tide is the time to bring curious children.",
+      "source": 0
+    },
+    {
+      "title": "Atlantic surf",
+      "text": "It faces north-west into the swell, and surfers rate it when the conditions line up.",
+      "source": 0
+    },
+    {
+      "title": "Wheal Coates",
+      "text": "The ruined tin mine sits up on the cliffs, and you can carry on along the coast from there to St Agnes village.",
+      "source": 0
+    },
+    {
+      "title": "A café by the beach",
+      "text": "A small café sits just back from the shore and is known for its ‘hedgehog’: ice cream covered in clotted cream and hazelnuts.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Tide",
+      "text": "Don’t come at high tide expecting to lay out a rug: there’s very little room on the rocks.",
+      "source": 0
+    },
+    {
+      "label": "Parking",
+      "text": "The National Trust runs a car park here, free to members. Overnight camping isn’t allowed.",
+      "source": 0
+    },
+    {
+      "label": "Lifeguards",
+      "text": "RNLI lifeguards patrol in season; check the RNLI website for this year’s dates.",
+      "source": 3
+    },
+    {
+      "label": "Dogs",
+      "text": "Not allowed from 1 July to 31 August between 10am and 6pm. Outside those times there’s no Council restriction.",
+      "source": 2
+    },
+    {
+      "label": "Toilets",
+      "text": "Public toilets are mapped at the beach.",
+      "source": 1
+    }
+  ],
+  "week": {
+    "slot": "Half a day",
+    "text": "Pair a couple of hours on the low-tide sand with the walk up to Wheal Coates. In winter it still works as a wave-watching stop with a hot drink.",
+    "pairWith": [
+      {
+        "kind": "attraction",
+        "slug": "wheal-coates",
+        "why": "the mine ruins on the cliff above"
+      },
+      {
+        "kind": "town",
+        "slug": "st-agnes",
+        "why": "the village at the end of the cliff walk"
+      },
+      {
+        "kind": "beach",
+        "slug": "trevaunance-cove",
+        "why": "a cove on the other side of St Agnes"
+      }
+    ]
+  },
+  "tips": [
+    "Start back from the caves well before the tide turns, so you aren’t hurried by the water.",
+    "Read the lifeguards’ board before you go in: this coast takes the full swell."
+  ],
+  "sources": [
+    {
+      "label": "Visit Cornwall",
+      "url": "https://www.visitcornwall.com/things-to-do/beaches/chapel-porth-beach"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/880115255",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    },
+    {
+      "label": "RNLI",
+      "url": "https://rnli.org/find-my-nearest/lifeguarded-beaches/chapel-porth-beach"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "slug": "callington",
+  "written": "2026-12-31",
+  "overview": [
+    "Callington stands at a crossroads between two moors, Dartmoor on one side and Bodmin Moor on the other. It’s a former agricultural market town with a Tesco, a handful of pubs and takeaways, and Kit Hill rising to 333 metres about a mile away.",
+    "You’d stay for the Tamar Valley and the hills, not the sea. Cotehele is about 13 minutes’ drive, and there are a hill fort and a 16th-century holy well even closer. It’s a down-to-earth base for the eastern edge of the county."
+  ],
+  "suits": [
+    "walkers and history lovers who’d enjoy the Tamar Valley",
+    "people visiting both sides of the Devon border",
+    "anyone who wants everyday shops close to a rural cottage"
+  ],
+  "thinkTwice": [
+    "Beaches are a drive away: Portwrinkle is about 31 minutes and Looe about 33.",
+    "There’s no railway station in the town; the line closed in 1966, and Gunnislake is now the nearest.",
+    "Most of the county’s big sights are far off, with the Eden Project about 46 minutes away and Truro 67."
+  ],
+  "onFoot": {
+    "text": "Tesco, a Spar and a pharmacy are all within about 650 yards of the centre. Eight places to eat are mapped within a 15-minute walk, including Indian, Mexican and pizza. There are a dozen playgrounds mapped in the area.",
+    "source": 1
+  },
+  "parking": {
+    "text": "Saltash Road Car Park is about a fifth of a mile from the centre, and three more parking areas are mapped nearby.",
+    "source": 1
+  },
+  "gettingAround": {
+    "text": "The A388 and A390 meet here. Calstock is about 13 minutes’ drive, Saltash 15, Liskeard 17 and Launceston 18. For a day by train, the Tamar Valley Line runs from Gunnislake and Calstock to Plymouth.",
+    "source": 1
+  },
+  "week": {
+    "slot": "A Tamar Valley week",
+    "text": "Save the clearest day for Kit Hill. Allow a good half-day for Cotehele. Cadson Bury and Dupath Well are both short stops, around five minutes’ drive each, and work well on the day you arrive.",
+    "pairWith": [
+      {
+        "kind": "attraction",
+        "slug": "national-trust-cotehele",
+        "why": "the historic estate in the valley"
+      },
+      {
+        "kind": "town",
+        "slug": "calstock",
+        "why": "a riverside village under a railway viaduct"
+      },
+      {
+        "kind": "attraction",
+        "slug": "cadson-bury-hill-fort-national-trust",
+        "why": "a hill fort for a short walk"
+      }
+    ]
+  },
+  "tips": [
+    "Choose a cottage on the Tamar side if Cotehele and Calstock are the main draw.",
+    "Take the train from Calstock for a day in Plymouth instead of driving in."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – Callington",
+      "url": "https://en.wikipedia.org/wiki/Callington,_Cornwall",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/relation/5847057",
+      "licence": "ODbL"
+    }
+  ],
+  "reviewedByRob": false
+}

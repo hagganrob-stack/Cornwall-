@@ -1,0 +1,68 @@
+{
+  "slug": "hayle",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Hayle grew up as an industrial port, building steam engines that were shipped all over the world. As a holiday base its strengths are practical: a railway station, a supermarket and pubs in the middle of town, and short drives to the far west.",
+    "St Ives and Penzance are both under 20 minutes’ drive. If you want to see the far west without staying in St Ives itself, this is a sensible choice."
+  ],
+  "suits": [
+    "people arriving by train",
+    "families with young children, who’ll like Paradise Park",
+    "practical types who want a supermarket nearby and good road links"
+  ],
+  "thinkTwice": [
+    "The town centre isn’t on the beach. Hayle Towans is about 1.7 km away in a straight line and about 9 minutes by car.",
+    "It’s a town with an industrial past, so if you want a pretty harbour outside the window, look at St Ives.",
+    "The rest of the county takes longer: allow nearly an hour to Padstow or the Eden Project."
+  ],
+  "onFoot": {
+    "text": "The station is about 230 m from the centre and an Asda about 400 m. Nine cafés, pubs and restaurants are mapped within a 15-minute walk, and Paradise Park is about a kilometre away.",
+    "source": 1
+  },
+  "parking": {
+    "text": "Commercial Road and Foundry Square car parks are both about 450 m from the centre, among a dozen parking areas mapped within a kilometre.",
+    "source": 1
+  },
+  "gettingAround": {
+    "text": "Hayle has its own station. By car, Lelant is about 8 minutes, Gwithian 9, St Ives 17, Penzance 18 and Truro 31.",
+    "source": 1
+  },
+  "week": {
+    "slot": "A see-the-far-west week",
+    "text": "Use Hayle as a hub: a St Ives day, a Penzance and Marazion day, then beach time on the Towans in between. Paradise Park will cope with a showery morning if you have small children.",
+    "pairWith": [
+      {
+        "kind": "attraction",
+        "slug": "paradise-park-and-junglebarn",
+        "why": "indoor play for little ones"
+      },
+      {
+        "kind": "beach",
+        "slug": "hayle-towans-beach",
+        "why": "the town’s big sandy beach"
+      },
+      {
+        "kind": "town",
+        "slug": "st-ives",
+        "why": "the obvious day trip"
+      }
+    ]
+  },
+  "tips": [
+    "Porth Kidney Sands looks a short hop on the map but is across the estuary, so allow about 11 minutes by car.",
+    "Bringing a dog? Porth Kidney has no Council restriction listed, while Hayle Towans restricts dogs in July and August."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – Hayle",
+      "url": "https://en.wikipedia.org/wiki/Hayle",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/relation/5845294",
+      "licence": "ODbL"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "slug": "porthluney-beach",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "How many beaches have a castle behind them? Porthluney does: Caerhays Castle and its gardens stand behind this sandy, south-facing cove. It’s privately owned, and local families love it.",
+    "It’s simple to use as well. The car park is directly behind the sand, with toilets and a picnic area, so it’s a good choice when you’ve small children, grandparents or a lot of kit."
+  ],
+  "expect": [
+    {
+      "title": "Room to play",
+      "text": "There’s a big spread of golden sand with space for cricket, castles and everything else.",
+      "source": 0
+    },
+    {
+      "title": "Rocks on the west side",
+      "text": "Low tide opens up the rocks at the western end for exploring.",
+      "source": 0
+    },
+    {
+      "title": "Caerhays Castle",
+      "text": "The grounds can be visited, and spring is the time to do it. Check opening before you travel.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Parking",
+      "text": "The car park directly behind the beach has a daily charge.",
+      "source": 0
+    },
+    {
+      "label": "Lifeguards",
+      "text": "There’s no lifeguard cover. The swimming is good, but you’ll need to do the watching.",
+      "source": 0
+    },
+    {
+      "label": "Dogs",
+      "text": "Allowed all year, though owners are asked to use leads for the warmer half of the year. Look at the signs when you arrive.",
+      "source": 0
+    },
+    {
+      "label": "Food",
+      "text": "Cafés here have been seasonal pop-ups, so bring a picnic out of season.",
+      "source": 0
+    }
+  ],
+  "week": {
+    "slot": "Most of a day",
+    "text": "In spring, see the castle gardens in the morning and have the beach after lunch. In summer just settle in, because there’s plenty to keep everyone happy without moving the car.",
+    "pairWith": [
+      {
+        "kind": "town",
+        "slug": "mevagissey",
+        "why": "a harbour town for the evening"
+      },
+      {
+        "kind": "town",
+        "slug": "portloe",
+        "why": "a small village along the coast"
+      },
+      {
+        "kind": "beach",
+        "slug": "hemmick-beach",
+        "why": "the next cove towards Gorran Haven"
+      }
+    ]
+  },
+  "tips": [
+    "Walk to the far side at low tide for the rocks.",
+    "Pack a cricket bat, as there’s space to use it."
+  ],
+  "sources": [
+    {
+      "label": "Visit Cornwall",
+      "url": "https://www.visitcornwall.com/things-to-do/beaches/porthluney-cove-beach-caerhays"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "slug": "gweek",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Gweek is a river village, not a beach one. It sits at the very top of the navigable Helford, with a boatyard full of small marine businesses, a pub, a shop and the Cornish Seal Sanctuary a couple of hundred metres from the centre.",
+    "What it offers as a base is position: Helston is about 12 minutes one way, Falmouth about 24 the other, and the Lizard is on your side of the river. It was once a busy port in its own right, handling Helston’s trade."
+  ],
+  "suits": [
+    "families with seal-mad children",
+    "boat people",
+    "anyone who wants to split a week between Falmouth and the Lizard"
+  ],
+  "thinkTwice": [
+    "There’s no beach nearby: only one is mapped within 5 km, and that’s a 19-minute drive.",
+    "The Black Swan is the one place to eat mapped in walking distance.",
+    "You’ll need a car for nearly everything, from the supermarket in Helston to the closest stations over at Falmouth."
+  ],
+  "onFoot": {
+    "text": "Gweek Village Stores and the Black Swan are in the centre, and the seal sanctuary is close enough to walk to. A playground is mapped about 700 metres away.",
+    "source": 1
+  },
+  "parking": {
+    "text": "The village hall car park, about 250 metres from the centre, is the only one mapped and is marked as free. Check the notices before leaving a car overnight.",
+    "source": 1
+  },
+  "gettingAround": {
+    "text": "Helston is about 12 minutes’ drive, Mullion 16, Porthleven 17 and Mawnan Smith 18. Truro is about 32 minutes and Penzance 35.",
+    "source": 1
+  },
+  "week": {
+    "slot": "A riverside touring week",
+    "text": "See the seals first, while everyone’s fresh. After that, point the car a different way each day: Lizard, Porthleven, Falmouth and the Helford gardens.",
+    "pairWith": [
+      {
+        "kind": "attraction",
+        "slug": "cornish-seal-sanctuary",
+        "why": "on the doorstep, so you can be there at opening"
+      },
+      {
+        "kind": "attraction",
+        "slug": "glendurgan",
+        "why": "a garden further down the Helford"
+      },
+      {
+        "kind": "town",
+        "slug": "porthleven",
+        "why": "the nearest place with both a big beach and restaurants"
+      }
+    ]
+  },
+  "tips": [
+    "Ask your host about the river at different states of the tide before planning any paddling or boating.",
+    "Curious about odd stones? The holed Tolvan Stone is a short way north, but it’s behind a farm, so ask locally before you go looking."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – Gweek",
+      "url": "https://en.wikipedia.org/wiki/Gweek",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/relation/5886593",
+      "licence": "ODbL"
+    }
+  ]
+}

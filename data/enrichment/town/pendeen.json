@@ -1,0 +1,68 @@
+{
+  "slug": "pendeen",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Pendeen is tin country: Geevor mine is on the edge of the village and old engine houses dot the land below Boscaswell. It makes a good base for a week of mining history, coast walks and small beaches, at the far end of Cornwall from the big resorts.",
+    "This is a working village with a primary school, a Spar, a playground, a football club and a silver band. The lighthouse stands on the headland about a mile away, and the coast path passes within a kilometre."
+  ],
+  "suits": [
+    "families curious about how the mines worked",
+    "walkers who want the coast path close by",
+    "campers, with three campsites mapped nearby"
+  ],
+  "thinkTwice": [
+    "Beaches here take some effort: Boat Cove and Portheras Cove are each about 1.5 km away in a straight line, and no lifeguard cover is noted for either.",
+    "The nearest supermarket is in St Just, about six minutes’ drive, and a train means going to Penzance.",
+    "It’s a long way from everywhere else in the county, with Truro about 55 minutes away and the Eden Project about 80."
+  ],
+  "onFoot": {
+    "text": "The Spar and a playground are in the village, and four places to eat are mapped within a 15-minute walk, including the North Inn and the Trewellard Arms. Geevor is under a kilometre away.",
+    "source": 1
+  },
+  "parking": {
+    "text": "Nine parking areas are mapped within a kilometre, though the only named one, Croft Mear, has just four spaces. Ask your host where guests usually leave the car.",
+    "source": 1
+  },
+  "gettingAround": {
+    "text": "Penzance, about 16 minutes’ drive, has the nearest station. St Ives is about 25 minutes along the B3306 and Sennen Cove about 17.",
+    "source": 1
+  },
+  "week": {
+    "slot": "A mining-coast week",
+    "text": "Do Geevor early in the week, because the ruins along this coast make more sense afterwards. Then alternate cove days with the stone circles and quoits inland.",
+    "pairWith": [
+      {
+        "kind": "attraction",
+        "slug": "geevor-tin-mine-museum",
+        "why": "the former tin mine right beside the village"
+      },
+      {
+        "kind": "beach",
+        "slug": "portheras-cove",
+        "why": "the closest sandy cove of any size"
+      },
+      {
+        "kind": "town",
+        "slug": "st-just",
+        "why": "a small town for supplies, pubs and an evening out"
+      }
+    ]
+  },
+  "tips": [
+    "Check tide times before setting off for a cove: only one of the three local beaches can be reached at every state of the tide.",
+    "If you have a dog, neither Boat Cove nor Portheras Cove has a Council restriction."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – Pendeen",
+      "url": "https://en.wikipedia.org/wiki/Pendeen",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/29170535",
+      "licence": "ODbL"
+    }
+  ]
+}

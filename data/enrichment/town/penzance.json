@@ -1,0 +1,70 @@
+{
+  "slug": "penzance",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Penzance is the end of the railway line and the practical capital of the far west. You trade a beach at the door for proper shops, three supermarkets, a cinema, gardens and a seafront lido, all in one walkable town.",
+    "Chapel Street is the one to wander, with the Egyptian House and the Admiral Benbow pub, while the promenade and the Art Deco Jubilee Pool face Mount’s Bay. Morrab Gardens grows tender plants that struggle outdoors in most of the country."
+  ],
+  "suits": [
+    "car-free visitors and anyone coming by train",
+    "people who want to explore west Cornwall in short hops",
+    "mixed groups who need wet-day options",
+    "anyone who prefers a real town to a resort"
+  ],
+  "thinkTwice": [
+    "You won’t roll out of bed onto sand: the closest beach is shingle, and sandy Long Rock is over 2 km away.",
+    "It’s a working town with a parish of around 20,000 people, so look elsewhere if you’re dreaming of a cottage in a quiet cove.",
+    "The rest of Cornwall is a long haul, with Padstow over an hour away and Bude nearly two."
+  ],
+  "onFoot": {
+    "text": "About twenty places to eat are mapped within a 15-minute walk, along with supermarkets, bakeries, the Savoy Cinema and the Jubilee Pool. Penlee House and Morrab Gardens are each about half a kilometre from the centre.",
+    "source": 1
+  },
+  "parking": {
+    "text": "Harbour Long Stay is the useful one for a full day, about 250 metres from the centre. Clarence Street is short stay, and Town Hall and St Erbyn’s are both about 400 metres out. All of them charge.",
+    "source": 1
+  },
+  "gettingAround": {
+    "text": "The station is about 400 metres from the centre and is where the Cornish Main Line ends. By car, Marazion is about 9 minutes, St Ives 19, Porthcurno about 20 and Truro 42.",
+    "source": 1
+  },
+  "week": {
+    "slot": "A week of short trips",
+    "text": "Use the town as a hub: one day at the Mount, one in St Ives, one or two on the Land’s End coast, and leave slack for the pool and the gardens.",
+    "pairWith": [
+      {
+        "kind": "attraction",
+        "slug": "st-michaels-mount",
+        "why": "the tidal island across the bay"
+      },
+      {
+        "kind": "attraction",
+        "slug": "penlee-house-gallery-and-museum",
+        "why": "a gallery in the middle of town for a grey day"
+      },
+      {
+        "kind": "town",
+        "slug": "marazion",
+        "why": "the small town at the landward end of the causeway"
+      }
+    ]
+  },
+  "tips": [
+    "Check the tide before choosing your day for St Michael’s Mount.",
+    "Look up Jubilee Pool sessions before promising anyone a swim.",
+    "If you’re coming without a car, choose somewhere near the station end of town."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – Penzance",
+      "url": "https://en.wikipedia.org/wiki/Penzance",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/relation/5845647",
+      "licence": "ODbL"
+    }
+  ]
+}

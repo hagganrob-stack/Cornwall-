@@ -1,0 +1,69 @@
+{
+  "slug": "sennen-cove",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "You stay in Sennen Cove for the beach. The village is a few dozen houses, mostly granite, strung above the southern end of Whitesand Bay, and the sand runs away north from there towards Gwynver.",
+    "Surfing sets the tone, with gear for hire beside the beach, a lifeboat station and a small fishing fleet behind the breakwater. Land’s End is about half an hour’s walk along the coast path, so you can leave the car behind for that one."
+  ],
+  "suits": [
+    "surfers and families who live in the sea",
+    "people who want sand first and shops a distant second",
+    "coast path walkers"
+  ],
+  "thinkTwice": [
+    "Only three places to eat are mapped within a 15-minute walk, and many of the smaller cafés and shops close outside the main season.",
+    "The last stretch of road down to the village is steep, which you’ll notice with a pushchair or heavy bags.",
+    "The nearest supermarket is the Co-op in St Just, about 11 minutes’ drive, and the station is in Penzance, about 19."
+  ],
+  "onFoot": {
+    "text": "The beach, the Old Success Inn and Shantys Fish Bar are all close at hand, and surf shops are mapped a few hundred metres away. The First & Last Inn is up in the main part of Sennen, at the top of the hill.",
+    "source": 1
+  },
+  "parking": {
+    "text": "Three pay car parks are named: Sennen Harbour, about 200 metres from the centre, Sennen Beach at about 300, and Sennen Beach Higher, a longer walk back at about 800 metres.",
+    "source": 1
+  },
+  "gettingAround": {
+    "text": "There are bus links to Penzance and Land’s End, but check who is running them now. Driving, Porthcurno is about 10 minutes, Penzance 19 and St Ives 36. Truro is nearly an hour.",
+    "source": 1
+  },
+  "week": {
+    "slot": "A surf-and-sand week",
+    "text": "Plan around the sea: beach on settled days, the coast path or Porthcurno when it’s rough. One trip to Penzance covers a rainy day and the big shop.",
+    "pairWith": [
+      {
+        "kind": "beach",
+        "slug": "gwynver-beach",
+        "why": "the far end of the same bay, with no Council dog restriction"
+      },
+      {
+        "kind": "attraction",
+        "slug": "the-minack-theatre",
+        "why": "an open-air theatre above the sea near Porthcurno"
+      },
+      {
+        "kind": "attraction",
+        "slug": "cape-cornwall",
+        "why": "a headland to walk on a day off from the beach"
+      }
+    ]
+  },
+  "tips": [
+    "Dogs are kept off Sennen beach for much of the season, so head for Gwynver with yours.",
+    "Bring groceries with you if you’re arriving late.",
+    "Swim between the lifeguards’ flags when they’re on duty."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – Sennen Cove",
+      "url": "https://en.wikipedia.org/wiki/Sennen_Cove",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/29170134",
+      "licence": "ODbL"
+    }
+  ]
+}

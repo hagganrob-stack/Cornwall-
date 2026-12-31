@@ -1,0 +1,88 @@
+{
+  "slug": "crinnis-beach",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Crinnis is part of Carlyon Bay, the long run of sand below the cliffs between Charlestown and Par. It faces south, is a good size and has a car park and toilets close by, so it’s one of the simpler beaches to manage around St Austell.",
+    "In summer the wider Carlyon Bay beach is used for organised events and live music, with pop-up food stalls. That’s either a reason to come or a reason to pick a different evening, depending on your family."
+  ],
+  "expect": [
+    {
+      "title": "Plenty of sand",
+      "text": "It’s mapped at around 660 metres long, so there’s room for beach games away from other people’s towels.",
+      "source": 1
+    },
+    {
+      "title": "Summer events",
+      "text": "Carlyon Bay hosts music, outdoor theatre and beach sports over the summer. Look up what’s on before you go.",
+      "source": 0
+    },
+    {
+      "title": "Cliffs and coast walks",
+      "text": "The bay is backed by cliffs, with coastal walks starting from it.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Parking",
+      "text": "A car park is mapped around 70 metres from the beach.",
+      "source": 1
+    },
+    {
+      "label": "Toilets",
+      "text": "Public toilets are mapped about 90 metres away.",
+      "source": 1
+    },
+    {
+      "label": "Lifeguards",
+      "text": "None are listed for Crinnis, so assume nobody is watching the water unless signs tell you otherwise.",
+      "source": null
+    },
+    {
+      "label": "Dogs",
+      "text": "It isn’t on the Council’s list of restricted beaches, but private beaches can have their own rules, so check the signs.",
+      "source": 2
+    }
+  ],
+  "week": {
+    "slot": "A flexible half-day",
+    "text": "The Eden Project is only a short drive away, which makes Crinnis handy for the hours before or after. Children who have had enough of plants and paths can finish the day running about on the sand.",
+    "pairWith": [
+      {
+        "kind": "attraction",
+        "slug": "eden-project",
+        "why": "the big day out nearby"
+      },
+      {
+        "kind": "town",
+        "slug": "charlestown",
+        "why": "a harbour village for a meal"
+      },
+      {
+        "kind": "attraction",
+        "slug": "pinetum-gardens",
+        "why": "a quieter garden visit"
+      }
+    ]
+  },
+  "tips": [
+    "Check the events list first, so a music night doesn’t take you by surprise.",
+    "Bring lunch unless you know the food stalls are running."
+  ],
+  "sources": [
+    {
+      "label": "Visit Cornwall",
+      "url": "https://www.visitcornwall.com/things-to-do/beaches/carlyon-bay"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/291298888",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "slug": "downderry-beach",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "A long ribbon of grey sand and shingle runs below the sea wall at Downderry, a village about five miles east of Looe. It isn’t the golden sand of the postcards, but it’s sheltered, relaxed and has a shop, a pub and a café close at hand.",
+    "People come to swim, snorkel, fish and poke about in the rock pools that show at low tide. Dog owners like it as well, since there’s no Council restriction here at any time of year."
+  ],
+  "expect": [
+    {
+      "title": "Low-tide rock pools",
+      "text": "When the sea goes out it uncovers pools full of life all along this long beach.",
+      "source": 0
+    },
+    {
+      "title": "The sea wall walk",
+      "text": "The official coast path follows the village road, but most walkers use the sea wall instead because it’s safer.",
+      "source": 0
+    },
+    {
+      "title": "Sheltered swimming",
+      "text": "The beach is a local favourite for a swim or a snorkel when it’s calm.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Walking east",
+      "text": "You can walk along the beach towards Batten Cliffs, but there’s no safe way back up to the coast path from there. Go on a falling tide and come back the way you came.",
+      "source": 0
+    },
+    {
+      "label": "A naturist stretch",
+      "text": "That same walk leads towards an unofficial naturist beach, worth knowing before you set off with the family.",
+      "source": 0
+    },
+    {
+      "label": "Parking and toilets",
+      "text": "A car park is mapped around 70 metres from the beach and public toilets about 150 metres away.",
+      "source": 1
+    },
+    {
+      "label": "Lifeguards",
+      "text": "None are listed at Downderry. Seaton, the next beach west, has seasonal RNLI cover.",
+      "source": null
+    }
+  ],
+  "week": {
+    "slot": "A lazy half-day",
+    "text": "It suits a day when you want to do very little within reach of a pub lunch. Walk the sea wall towards Seaton if legs need stretching.",
+    "pairWith": [
+      {
+        "kind": "beach",
+        "slug": "seaton-beach",
+        "why": "next door, with lifeguards in season"
+      },
+      {
+        "kind": "beach",
+        "slug": "finnygook-beach",
+        "why": "a surfier beach to the east"
+      },
+      {
+        "kind": "town",
+        "slug": "seaton",
+        "why": "for the country park behind the beach"
+      }
+    ]
+  },
+  "tips": [
+    "Bring something padded to sit on: much of the beach is shingle.",
+    "Come at low tide if rock pools are the plan."
+  ],
+  "sources": [
+    {
+      "label": "Visit Cornwall",
+      "url": "https://www.visitcornwall.com/things-to-do/beaches/downderry-beach"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/996061039",
+      "licence": "ODbL"
+    }
+  ]
+}

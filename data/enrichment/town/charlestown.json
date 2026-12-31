@@ -1,0 +1,68 @@
+{
+  "slug": "charlestown",
+  "written": "2026-12-31",
+  "overview": [
+    "If you’ve watched Poldark, you’ve seen Charlestown. The harbour was laid out by Charles Rashleigh in the 1790s, later shipped copper and china clay, and has changed relatively little since, which is handy for film crews. Tall ships have long used it as a base.",
+    "It’s a compact place with a cluster of pubs and restaurants around the dock and the Eden Project nine minutes up the road. That combination makes it an easy week: old harbour at breakfast, big day out, dinner on foot."
+  ],
+  "suits": [
+    "couples and families who want character and the Eden Project close together",
+    "fans of period drama and old ships",
+    "people who want to walk to dinner"
+  ],
+  "thinkTwice": [
+    "It’s a visitor village, so expect it to be busiest in summer and noticeably quieter out of season.",
+    "The nearest railway station is in St Austell, about a mile and a half away, so it’s not quite door to door by train.",
+    "The western half of Cornwall is a trek: St Ives and Penzance are both about 66 minutes’ drive."
+  ],
+  "onFoot": {
+    "text": "Eleven places to eat are mapped within a 15-minute walk, among them the Rashleigh Arms, the Longstore and Springtide. Tesco is about half a mile inland. Duporth, the nearest mapped beach, is a sandy one under half a mile away in a straight line.",
+    "source": 1
+  },
+  "parking": {
+    "text": "Charlestown Car Park is about 100 yards from the harbour and is mapped as pay parking. Several more parking areas are mapped nearby, though many aren’t named and may be private.",
+    "source": 1
+  },
+  "gettingAround": {
+    "text": "St Austell station is about six minutes’ drive. Fowey is about 16 minutes, Mevagissey 14, Truro 31, and Newquay and Padstow about 38 each.",
+    "source": 1
+  },
+  "week": {
+    "slot": "A week of short drives",
+    "text": "Eden, Heligan, Mevagissey and Fowey are all within about 16 minutes, so you can do something each morning and still have the afternoon on a beach. Pinetum Gardens is only about three minutes away and suits the day you arrive or leave.",
+    "pairWith": [
+      {
+        "kind": "attraction",
+        "slug": "eden-project",
+        "why": "close enough to go early and be back for lunch"
+      },
+      {
+        "kind": "beach",
+        "slug": "crinnis-beach",
+        "why": "a large sandy beach nearby"
+      },
+      {
+        "kind": "town",
+        "slug": "fowey",
+        "why": "a river town for a contrasting harbour day"
+      }
+    ]
+  },
+  "tips": [
+    "Book dinner ahead in the school holidays.",
+    "If you’re hoping to see tall ships, check what’s in harbour before you build a day around it."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – Charlestown",
+      "url": "https://en.wikipedia.org/wiki/Charlestown,_Cornwall",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/311747096",
+      "licence": "ODbL"
+    }
+  ],
+  "reviewedByRob": false
+}

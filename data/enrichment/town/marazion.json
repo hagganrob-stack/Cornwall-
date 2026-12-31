@@ -1,0 +1,68 @@
+{
+  "slug": "marazion",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "St Michael’s Mount sits half a mile offshore, joined to Marazion by a causeway at low water and by passenger boats when the tide’s in. Stay in the town and you can cross when the tide suits you, with no parking to find first.",
+    "It’s a small place with around 1,300 people, some art galleries, a couple of food shops and a long history as a market town: the name comes from the Cornish for ’Thursday market’. On the western side there’s an RSPB reserve, Marazion Marsh."
+  ],
+  "suits": [
+    "families who want a beach and a tidal island without driving",
+    "birdwatchers, with the marsh at the edge of town",
+    "people who want Mount’s Bay but not a big town"
+  ],
+  "thinkTwice": [
+    "The town beach is mapped as shingle, so for a large sandy one you’ll be driving to Long Rock or Praa Sands.",
+    "Trains pass but don’t stop: the station here closed in 1964, and Penzance is about nine minutes’ drive.",
+    "There are only about three places to eat mapped within a 15-minute walk, plus a bakery."
+  ],
+  "onFoot": {
+    "text": "Marazion Beach is about 100 metres from the centre and has lifeguards in season. You also have a bakery, a pharmacy and two small food shops close by, and two playgrounds within a kilometre. The Kings Arms and the Fire Engine are among the places to eat.",
+    "source": 1
+  },
+  "parking": {
+    "text": "Nine parking areas are mapped within a kilometre, one of them practically in the centre. They aren’t named, and day visitors to the Mount need them too, so a place with its own space is a real help.",
+    "source": 1
+  },
+  "gettingAround": {
+    "text": "Penzance is about 9 minutes’ drive, Perranuthnoe 6 and St Ives 21. Truro and Falmouth are both a little over 40 minutes.",
+    "source": 1
+  },
+  "week": {
+    "slot": "A Mount’s Bay week",
+    "text": "Look at the tide times on day one and pencil in the Mount around them. Fill the rest with a garden, a sandier beach along the bay and a day in St Ives.",
+    "pairWith": [
+      {
+        "kind": "attraction",
+        "slug": "st-michaels-mount",
+        "why": "the reason most people come, and you’re already here"
+      },
+      {
+        "kind": "attraction",
+        "slug": "tremenheere-sculpture-gardens",
+        "why": "art and planting a short drive inland"
+      },
+      {
+        "kind": "beach",
+        "slug": "perranuthnoe-beach",
+        "why": "the next lifeguarded beach along the coast"
+      }
+    ]
+  },
+  "tips": [
+    "Check causeway times each day and leave plenty of margin on the walk back.",
+    "The nearest supermarket is a Morrisons about 3 km towards Penzance; do the main shop on the way in."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – Marazion",
+      "url": "https://en.wikipedia.org/wiki/Marazion",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/relation/5846798",
+      "licence": "ODbL"
+    }
+  ]
+}

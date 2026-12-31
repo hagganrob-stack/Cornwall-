@@ -1,0 +1,69 @@
+{
+  "slug": "perranporth",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Perranporth is a small seaside town that opens straight on to two miles of sand. Everything is packed in at the southern end: car parks, shops, cafés, pubs, a boating lake and a little museum, with the dunes stretching away north.",
+    "It’s a good all-rounder for a family week. Truro is about 20 minutes inland, and St Agnes with its mining coast is about 10 minutes south."
+  ],
+  "suits": [
+    "families who want shops, cafés and beach within a few minutes’ walk",
+    "surfers and kitesurfers",
+    "campers and caravanners, with about a dozen sites mapped",
+    "dog owners, as no Council restriction is listed on the beach"
+  ],
+  "thinkTwice": [
+    "Hotels and B&Bs are thin on the map, with only one of each, so you’ll mainly be choosing between self-catering, camping and holiday parks.",
+    "Rip currents form near Chapel Rock on a falling tide and can be dangerous, so swim where the lifeguards tell you to.",
+    "The old railway closed in the 1960s. Newquay has the nearest mapped station, about 19 minutes’ drive away."
+  ],
+  "onFoot": {
+    "text": "Perran Beach is about 400 m from the centre. A Co-op, a bakery, a pharmacy, a launderette and about 15 places to eat are mapped within a 15-minute walk.",
+    "source": 1
+  },
+  "parking": {
+    "text": "Wheal Leisure and Perranporth Beach car parks are both within about 200 m of the centre, and Droskyn, with about 240 spaces, is about 400 m away. A dozen parking areas are mapped in all.",
+    "source": 1
+  },
+  "gettingAround": {
+    "text": "St Agnes is about 10 minutes’ drive, Truro and Newquay both about 19, Falmouth 37 and St Ives 40. The Eden Project is about 45 minutes. A National Express coach also runs from London.",
+    "source": 0
+  },
+  "week": {
+    "slot": "A classic seaside week",
+    "text": "With two miles of sand, walk north if you want more room. Use a cooler day for the old mines around St Agnes, and a wet one for Truro.",
+    "pairWith": [
+      {
+        "kind": "town",
+        "slug": "st-agnes",
+        "why": "an old mining village with its own cove"
+      },
+      {
+        "kind": "attraction",
+        "slug": "wheal-coates",
+        "why": "a former mine near the St Agnes cliffs"
+      },
+      {
+        "kind": "attraction",
+        "slug": "chapel-rock-pool",
+        "why": "a rock pool close to the town"
+      }
+    ]
+  },
+  "tips": [
+    "If you walk to the far northern end, know that naturists use that stretch.",
+    "Look up festival dates before booking: there’s a sea-shanty weekend in spring and a music festival held in the dunes."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – Perranporth",
+      "url": "https://en.wikipedia.org/wiki/Perranporth",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/1600818794",
+      "licence": "ODbL"
+    }
+  ]
+}

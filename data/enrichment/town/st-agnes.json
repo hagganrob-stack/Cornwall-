@@ -1,0 +1,68 @@
+{
+  "slug": "st-agnes",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "St Agnes mined copper, tin and arsenic until the 1920s, and mining history is a big part of what there is to see. The village itself has a bakery, a pharmacy and a few shops, with the sandy cove of Trevaunance close by and heathland on the hill they call the Beacon.",
+    "It makes an active week: the Beacon to climb, the cliffs to walk and three lifeguarded beaches within about 11 minutes’ drive. Truro is about 20 minutes away for a rainy day."
+  ],
+  "suits": [
+    "walkers and anyone who likes mining history",
+    "families who want everyday shops and a beach nearby",
+    "campers, with about eight campsites mapped"
+  ],
+  "thinkTwice": [
+    "Trevaunance Cove is about a kilometre from the village centre, so you’ll be carrying the beach kit or moving the car.",
+    "Only a couple of places to eat turn up on the map within a 15-minute walk. It may be missing some, so check what’s open before you rely on it.",
+    "No hotels are mapped here, and the nearest full supermarket is about 5 km away."
+  ],
+  "onFoot": {
+    "text": "A Costcutter, a bakery and a pharmacy are all mapped within about 350 m of the centre, and there are four playgrounds within a kilometre. Trevaunance Cove, with seasonal lifeguards, is about 900 m away.",
+    "source": 1
+  },
+  "parking": {
+    "text": "Reppers Combe Long Stay Car Park, with about 70 spaces, is about 600 m from the centre. Six parking areas are mapped within a kilometre.",
+    "source": 1
+  },
+  "gettingAround": {
+    "text": "Perranporth and Porthtowan are each about 10 minutes’ drive, Truro 20, Newquay 26, and Falmouth and St Ives 34 to 40. The Eden Project is about 47 minutes. Redruth is the nearest station.",
+    "source": 1
+  },
+  "week": {
+    "slot": "A walking and mining week",
+    "text": "Go up the Beacon on your first clear day to get your bearings. Late summer is a lovely time for the cliffs, when the heather and gorse are both in flower.",
+    "pairWith": [
+      {
+        "kind": "attraction",
+        "slug": "wheal-coates",
+        "why": "the mine site to see first"
+      },
+      {
+        "kind": "beach",
+        "slug": "trevaunance-cove",
+        "why": "the village’s own beach"
+      },
+      {
+        "kind": "beach",
+        "slug": "chapel-porth-beach",
+        "why": "a small beach close to Wheal Coates"
+      }
+    ]
+  },
+  "tips": [
+    "Dogs are welcome at Trevaunance all year as far as Council rules go, but Chapel Porth has a July and August restriction.",
+    "Do your big shop in Perranporth or Truro and use the village shops to top up."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – St Agnes, Cornwall",
+      "url": "https://en.wikipedia.org/wiki/St_Agnes,_Cornwall",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/29288752",
+      "licence": "ODbL"
+    }
+  ]
+}

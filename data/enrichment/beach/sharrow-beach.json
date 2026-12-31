@@ -1,0 +1,97 @@
+{
+  "slug": "sharrow-beach",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Sharrow is a small beach in the middle of Whitsand Bay, about 140 metres long on the map, with Freathy to one side and Tregantle to the other. When the tide drops, the bay’s beaches run together and you’re no longer on a small beach at all.",
+    "Whitsand Bay’s beaches lie at the foot of steep paths and steps, so this is a place for the reasonably fit. The bay as a whole is known for having space even in summer."
+  ],
+  "expect": [
+    {
+      "title": "A long walk at low tide",
+      "text": "The wider bay has more than three miles of sand between Rame Head and Portwrinkle.",
+      "source": 0
+    },
+    {
+      "title": "Rock pools",
+      "text": "You’ll find pools along the bay once the water has gone down.",
+      "source": 0
+    },
+    {
+      "title": "Steady swell",
+      "text": "The bay draws surfers all through the year.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Getting down",
+      "text": "Visitor information for the bay describes steep paths and steps. Allow time and energy for the return.",
+      "source": 0
+    },
+    {
+      "label": "Parking",
+      "text": "A car park is mapped about 90 metres from the beach, but remember that’s measured flat and the climb isn’t.",
+      "source": 1
+    },
+    {
+      "label": "Facilities",
+      "text": "No toilets or café are mapped at Sharrow.",
+      "source": 1
+    },
+    {
+      "label": "Lifeguards",
+      "text": "RNLI lifeguards patrol in season.",
+      "source": 3
+    },
+    {
+      "label": "Dogs",
+      "text": "Not on the Council’s list of restricted beaches.",
+      "source": 2
+    }
+  ],
+  "week": {
+    "slot": "Half a day",
+    "text": "Plan on arriving as the tide goes out and leaving before it’s back up. It suits a family with confident walkers who are happy to bring their own lunch.",
+    "pairWith": [
+      {
+        "kind": "beach",
+        "slug": "freathy-beach",
+        "why": "the next beach along"
+      },
+      {
+        "kind": "attraction",
+        "slug": "national-trust-antony",
+        "why": "a house and garden inland"
+      },
+      {
+        "kind": "town",
+        "slug": "cawsand",
+        "why": "a village for supper"
+      }
+    ]
+  },
+  "tips": [
+    "Bring lunch and water down in one trip.",
+    "Don’t let a low-tide stroll take you too far from your way back up."
+  ],
+  "sources": [
+    {
+      "label": "Visit Cornwall",
+      "url": "https://www.visitcornwall.com/things-to-do/beaches/whitsand-bay"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/225176332",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    },
+    {
+      "label": "RNLI",
+      "url": "https://rnli.org/find-my-nearest/lifeguarded-beaches/sharrow-beach"
+    }
+  ]
+}

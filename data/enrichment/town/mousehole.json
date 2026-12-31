@@ -1,0 +1,68 @@
+{
+  "slug": "mousehole",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "A small fishing village wrapped around a harbour, with a little beach a few steps from the centre: that’s Mousehole, about two and a half miles south of Penzance. It suits an unhurried week with a town close enough for everything the village lacks.",
+    "There’s a lot of story here for the size of it. Spanish raiders attacked in 1595 and only one building survived, and every December the village celebrates Tom Bawcock’s Eve with stargazy pie, fish heads poking through the crust. Children may know it already from The Mousehole Cat."
+  ],
+  "suits": [
+    "couples and families with young children who want a harbour to potter around",
+    "people who like a village base with Penzance close by",
+    "winter visitors who enjoy Christmas lights"
+  ],
+  "thinkTwice": [
+    "The village beach is small, and the other beaches closest to you, Sandy Cove and Wherry Town, are shingle rather than sand.",
+    "Just three places to eat are mapped within a 15-minute walk, so book ahead or be ready to go to Newlyn or Penzance.",
+    "The nearest supermarket is in Newlyn, about six minutes’ drive."
+  ],
+  "onFoot": {
+    "text": "The harbour beach, a playground and a small food shop are all within about 100 metres of the centre. For dinner, the map shows 2 Fore Street, the Old Coastguard and Mousehole Deli & Kitchen.",
+    "source": 1
+  },
+  "parking": {
+    "text": "Six parking areas are mapped within a kilometre, with one very close to the harbour. None is named, so ask your host which one takes overnight cars.",
+    "source": 1
+  },
+  "gettingAround": {
+    "text": "Newlyn is about six minutes by car and Penzance, for trains, about 12. Marazion is 19, St Ives about half an hour and Truro a little over 50 minutes.",
+    "source": 1
+  },
+  "week": {
+    "slot": "A slow week by the harbour",
+    "text": "Two or three days in the village, two in and around Penzance, then one out to St Michael’s Mount. If the weather turns, the galleries and gardens are only a short drive away.",
+    "pairWith": [
+      {
+        "kind": "town",
+        "slug": "newlyn",
+        "why": "a working fishing port with a cinema and seafood restaurants"
+      },
+      {
+        "kind": "attraction",
+        "slug": "the-merry-maidens-stone-circle",
+        "why": "a stone circle off the road west"
+      },
+      {
+        "kind": "attraction",
+        "slug": "penlee-house-gallery-and-museum",
+        "why": "art and local history for a damp afternoon"
+      }
+    ]
+  },
+  "tips": [
+    "Coming in December? Look up the dates for the lights and Tom Bawcock’s Eve well before you book.",
+    "Dogs are restricted on the village beach in high summer; Sandy Cove has no Council restriction."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – Mousehole",
+      "url": "https://en.wikipedia.org/wiki/Mousehole",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/29170208",
+      "licence": "ODbL"
+    }
+  ]
+}

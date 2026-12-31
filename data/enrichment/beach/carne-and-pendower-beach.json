@@ -1,0 +1,93 @@
+{
+  "slug": "carne-and-pendower-beach",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Two neighbouring National Trust beaches on the Roseland that turn into one at low tide, giving you more than a mile of sand to walk along. Nare Head rises to about 300 feet at the eastern end, and the whole beach faces south across Gerrans Bay.",
+    "It’s a gentle sort of place, liked by families, walkers and dog owners more than thrill-seekers. The catch is the tide: at high water there isn’t much beach left at all, and it can be a tight squeeze getting here down the lanes."
+  ],
+  "expect": [
+    {
+      "title": "A long low-tide walk",
+      "text": "As the water drops, Carne and Pendower join up and you can wander from one to the other on sand and shingle.",
+      "source": 1
+    },
+    {
+      "title": "Rock pools and soft cliffs",
+      "text": "The low cliffs and pools behind Pendower are protected as a Site of Special Scientific Interest for their geology and wildlife.",
+      "source": 1
+    },
+    {
+      "title": "Surf, occasionally",
+      "text": "Surfers do turn up when the conditions suit, though most people come to walk, dig or do nothing.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Getting there",
+      "text": "The lanes down to the beach are very narrow. Take it slowly and be ready to reverse.",
+      "source": 0
+    },
+    {
+      "label": "Parking",
+      "text": "National Trust members park free in the beach car park. Overnight camping isn’t allowed.",
+      "source": 0
+    },
+    {
+      "label": "Facilities",
+      "text": "Public toilets and a café or kiosk are mapped close to the sand. Check the café is open before relying on it for lunch.",
+      "source": 2
+    },
+    {
+      "label": "Dogs",
+      "text": "Welcome all year, as long as they’re kept under close control.",
+      "source": 0
+    },
+    {
+      "label": "Lifeguards",
+      "text": "None are listed for this beach, so keep a close eye on children in the water.",
+      "source": null
+    }
+  ],
+  "week": {
+    "slot": "Half a day, around low tide",
+    "text": "Aim to arrive as the tide is going out and you’ll have the most sand and the longest walk. It’s a good choice for a slow day on the Roseland, with a village to potter round afterwards.",
+    "pairWith": [
+      {
+        "kind": "town",
+        "slug": "portscatho",
+        "why": "a village further round the bay"
+      },
+      {
+        "kind": "town",
+        "slug": "portloe",
+        "why": "a small village on the other side of Nare Head"
+      },
+      {
+        "kind": "beach",
+        "slug": "porthcurnick",
+        "why": "a sandy cove known for its rock pools"
+      }
+    ]
+  },
+  "tips": [
+    "Look up low tide first; it makes the difference between a mile of beach and a strip.",
+    "If you have time, Veryan is about a mile inland and has unusual round thatched houses."
+  ],
+  "sources": [
+    {
+      "label": "Visit Cornwall",
+      "url": "https://www.visitcornwall.com/things-to-do/beaches/carne-beach"
+    },
+    {
+      "label": "Visit Cornwall",
+      "url": "https://www.visitcornwall.com/things-to-do/beaches/pendower-beach"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/164595752",
+      "licence": "ODbL"
+    }
+  ]
+}

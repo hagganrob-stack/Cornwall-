@@ -1,0 +1,68 @@
+{
+  "slug": "perranuthnoe",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Perranuthnoe is a village with a beach and very little else, and that’s the appeal. The shore is about 400 metres from the middle, lifeguards cover it in season, and St Michael’s Mount is only a few minutes’ drive round the bay.",
+    "The church tower and north aisle go back to around 1500, and there were tin and copper mines in the surrounding land until 1900. These days you’d come for quiet evenings and a choice of small coves to the east."
+  ],
+  "suits": [
+    "families who want to walk to a lifeguarded beach",
+    "self-caterers who like an early night",
+    "people who want St Ives and Penzance both within easy reach"
+  ],
+  "thinkTwice": [
+    "No food shop is mapped in the village: the closest is at Goldsithney, over a kilometre away, and the nearest supermarket is Morrisons near Penzance.",
+    "Nowhere to eat is mapped within a 15-minute walk either, so check what’s open before you rely on eating in the village.",
+    "Very few places to stay show up on the map, so the good weeks may go early."
+  ],
+  "onFoot": {
+    "text": "The beach is about 400 metres away and there’s a playground within a kilometre. Beyond that, expect to drive, even for a loaf of bread.",
+    "source": 1
+  },
+  "parking": {
+    "text": "Two parking areas are mapped, the nearer about 250 metres from the centre. Neither is named, so follow the signs or ask your host.",
+    "source": 1
+  },
+  "gettingAround": {
+    "text": "Marazion is about 6 minutes’ drive, Praa Sands 8, Penzance 11 and St Ives 23. St Erth is the closest station in a straight line, but Penzance is the obvious one to use.",
+    "source": 1
+  },
+  "week": {
+    "slot": "A quiet beach week",
+    "text": "Have three or four days on the sand and in the coves, then use the short drives for the Mount, Penzance and a big-beach day at Praa Sands.",
+    "pairWith": [
+      {
+        "kind": "beach",
+        "slug": "praa-sands",
+        "why": "a much larger sandy beach for a change of scale"
+      },
+      {
+        "kind": "town",
+        "slug": "marazion",
+        "why": "shops, a bakery and the crossing to the Mount"
+      },
+      {
+        "kind": "attraction",
+        "slug": "national-trust-godolphin",
+        "why": "an estate and garden inland when it’s too breezy for the beach"
+      }
+    ]
+  },
+  "tips": [
+    "Arrive with a full cool box.",
+    "Dogs are restricted on the main beach in high summer, but Piskies, Bessy’s and King’s coves have no Council restriction."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – Perranuthnoe",
+      "url": "https://en.wikipedia.org/wiki/Perranuthnoe",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/relation/5869189",
+      "licence": "ODbL"
+    }
+  ]
+}

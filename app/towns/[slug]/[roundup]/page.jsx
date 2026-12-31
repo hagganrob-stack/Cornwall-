@@ -43,6 +43,7 @@ export default async function Page({ params }) {
       intro={r.intro}
       criteria={`${r.criteria} Within ${radius} km of ${t.name}.`}
       distanceFrom={t.name}
+      from={`w/${t.slug}`}
       crumbs={[['Home', '/'], [region.name, `/regions/${region.slug}/`], [t.name, `/towns/${t.slug}/`], [r.label]]}
       items={items}
       sources={kind !== 'beach' ? [{ label: 'Google Maps listings (via SerpApi)', url: 'https://www.google.com/maps' }, { label: 'Each attraction’s official website (linked on its page)', url: '/editorial-policy/' }] : undefined}

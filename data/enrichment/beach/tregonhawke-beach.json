@@ -1,0 +1,97 @@
+{
+  "slug": "tregonhawke-beach",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Tregonhawke is one of the longer beaches in Whitsand Bay, at roughly a mile on the map. It faces south-west and has lifeguards in season, and there are a couple of cafés mapped close by, which you can’t say of Freathy next door.",
+    "As with all of Whitsand Bay, there’s no easy way to the sand. You come down steep paths and steps, and you go back up them with sandy children, so honest planning helps."
+  ],
+  "expect": [
+    {
+      "title": "Miles of sand",
+      "text": "At low tide the beaches of the bay join up into a very long walk.",
+      "source": 0
+    },
+    {
+      "title": "Surf all year",
+      "text": "Whitsand Bay has a dependable swell, and surfers use it in winter as well as summer.",
+      "source": 0
+    },
+    {
+      "title": "Rock pools",
+      "text": "They’re scattered along the bay and full of small sea life.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Getting down",
+      "text": "Steep paths and steps, the same as elsewhere on the bay. Leave the pushchair behind.",
+      "source": 0
+    },
+    {
+      "label": "Parking",
+      "text": "A car park is mapped about 100 metres from the beach, though the height difference makes it feel further.",
+      "source": 1
+    },
+    {
+      "label": "Food and toilets",
+      "text": "Two cafés or kiosks are mapped within 300 metres. No public toilets are mapped, so plan ahead.",
+      "source": 1
+    },
+    {
+      "label": "Lifeguards",
+      "text": "RNLI lifeguards patrol in season.",
+      "source": 3
+    },
+    {
+      "label": "Dogs",
+      "text": "It isn’t on the Council’s list of restricted beaches.",
+      "source": 2
+    }
+  ],
+  "week": {
+    "slot": "A full beach day",
+    "text": "Once you’re down, stay down. Bring lunch, or check that a café is open, and make a day of it with older children who can carry their own towels.",
+    "pairWith": [
+      {
+        "kind": "town",
+        "slug": "cawsand",
+        "why": "for a drink in a waterside village"
+      },
+      {
+        "kind": "beach",
+        "slug": "cawsand-beach",
+        "why": "a smaller beach by the village"
+      },
+      {
+        "kind": "attraction",
+        "slug": "mount-edgcumbe-house-and-country-park",
+        "why": "for a day off from the sand"
+      }
+    ]
+  },
+  "tips": [
+    "Agree a meeting point: it’s a long beach and easy to lose people on.",
+    "Turn back in good time if you walk along the bay at low tide."
+  ],
+  "sources": [
+    {
+      "label": "Visit Cornwall",
+      "url": "https://www.visitcornwall.com/things-to-do/beaches/whitsand-bay"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/225175786",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    },
+    {
+      "label": "RNLI",
+      "url": "https://rnli.org/find-my-nearest/lifeguarded-beaches/Whitsand-Bay-Tregonhawke-Beach"
+    }
+  ]
+}

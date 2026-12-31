@@ -1,0 +1,69 @@
+{
+  "slug": "bude",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Bude is a proper seaside town rather than a village: supermarkets, a launderette, a canal, a small castle that is now a heritage centre, and three beaches inside the town itself. It makes an easy, self-contained week where the car can stay put for days at a time.",
+    "It also sits right at the top of Cornwall, close to Boscastle and Tintagel and a very long way from St Ives. Come for the north-east corner of the county and you’ll do well; come hoping to see all of it and you’ll spend the week driving."
+  ],
+  "suits": [
+    "families who want beaches, shops and supper all within a walk",
+    "surfers and beginners who like a choice of beaches",
+    "anyone spending the week around Bude, Boscastle and Tintagel",
+    "dog owners, as several of the coves have no Council dog restriction"
+  ],
+  "thinkTwice": [
+    "The far west is a slog from here: about an hour and three-quarters to St Ives or Penzance, and more than an hour and a quarter to Truro.",
+    "No railway station is mapped anywhere near. The closest is Gunnislake, about 26 miles off in a straight line, so plan on coming by car.",
+    "Summerleaze and Crooklets both restrict dogs from May to the end of September, so check the dates before you bring one to the main beaches."
+  ],
+  "onFoot": {
+    "text": "Summerleaze Beach is about 400 m from the centre, with Middle Beach and Crooklets within roughly a kilometre; all three have RNLI lifeguards in season. The map shows three supermarkets and 18 places to eat and drink within about a 15-minute walk.",
+    "source": 1
+  },
+  "parking": {
+    "text": "Around 29 parking areas are mapped within a kilometre of the centre, including An Mor Car Park about 300 m away. Ask whether your accommodation has its own space, so you can leave the car there and walk to the sand.",
+    "source": 1
+  },
+  "gettingAround": {
+    "text": "Allow about 7 minutes’ drive to Widemouth Bay, 25 to Boscastle, 35 to Tintagel and just under an hour to Padstow. The Eden Project is about 70 minutes each way.",
+    "source": 1
+  },
+  "week": {
+    "slot": "A week in the far north",
+    "text": "Keep three or four days for the town beaches and the canal, then give one day to Boscastle and Tintagel together. If Eden is on your list, set aside a whole day for it, or stop there on the way in or out if your route allows.",
+    "pairWith": [
+      {
+        "kind": "beach",
+        "slug": "crooklets-beach",
+        "why": "another lifeguarded town beach when you fancy a change"
+      },
+      {
+        "kind": "attraction",
+        "slug": "the-castle-bude",
+        "why": "a heritage centre for a wet morning"
+      },
+      {
+        "kind": "town",
+        "slug": "widemouth-bay",
+        "why": "a long sandy beach with surf schools"
+      }
+    ]
+  },
+  "tips": [
+    "Look up the tide times before you visit Sandymouth: shingle sits below the cliffs there and the big stretch of sand only shows at low tide.",
+    "Walk down to the sea lock on the canal, where the gates are still worked by hand."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – Bude",
+      "url": "https://en.wikipedia.org/wiki/Bude",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/33795930",
+      "licence": "ODbL"
+    }
+  ]
+}
