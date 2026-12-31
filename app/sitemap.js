@@ -1,3 +1,4 @@
+import { ARTICLES, ARTICLE_DATE } from '../data/articles';
 import { beaches, towns, regions, attractions } from '../lib/data';
 import { TTD_ROUNDUPS, ttdRoundupPath, townTtdPairs, townTtdPath } from '../lib/ttd';
 import { FOOD_ROUNDUPS, foodRoundupPath, townFoodPairs, townFoodPath } from '../lib/foodRoundups';
@@ -18,6 +19,7 @@ export default function sitemap() {
     u('/towns/'),
     u('/my-week/'),
     ...['/guides/', '/weeks/', '/walks/', '/months/', '/events/', '/where-to-stay/', '/raining/', '/compare/'].map((p) => u(p)),
+    ...ARTICLES.map(([s]) => u(`/guides/${s}/`, ARTICLE_DATE)),
     ...PRACTICAL.map(([s]) => u(`/guides/${s}/`)),
     ...weeks.map((w) => u(`/weeks/${w.slug}/`)),
     ...walks.map((w) => u(`/walks/${w.slug}/`)),

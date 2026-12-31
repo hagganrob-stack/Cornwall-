@@ -1,3 +1,4 @@
+import InOurGuides from '../../../components/InOurGuides';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { towns, townBySlug, regionBySlug, beachBySlug, attractionBySlug, heroImage } from '../../../lib/data';
@@ -129,6 +130,7 @@ export default async function TownPage({ params }) {
           <Stays list={stays} name={t.name} slug={t.slug} />
           <WalksHere walks={walksNearTown(t)} title={`Coast path walks from ${t.name}`} />
           <p className="mt-14 text-[17px]">Still deciding? <Link href={`/compare/#w=${t.slug}`}>Compare {t.name} with somewhere else</Link> or <Link href="/where-to-stay/">take the quiz</Link>.</p>
+          <InOurGuides about={`w/${t.slug}`} />
           <AuthorBio />
           <Sources sources={[...(e?.sources || []), ...t.sources.filter((s) => !e?.sources?.some((x) => x.url === s.url))]} lastChecked={t.lastChecked} />
       </Container>

@@ -12,7 +12,7 @@ import SunMap from '../components/SunMap';
 import TodayPanel from '../components/TodayPanel';
 import WeekStarter from '../components/WeekStarter';
 import Waves from '../components/Waves';
-import { weeks } from '../lib/weeks';
+import { fullWeeks } from '../lib/weeks';
 import { walks } from '../lib/walks';
 import { Container, SectionHeading } from '../components/Blocks';
 
@@ -112,9 +112,9 @@ export default function Home() {
       </Container>
 
       <Container className="mt-24 sm:mt-28">
-        <SectionHeading action={<Link href="/weeks/" className="link-arrow !text-base">All six weeks</Link>}>Or borrow a ready-made week</SectionHeading>
+        <SectionHeading action={<Link href="/weeks/" className="link-arrow !text-base">3, 5 and 7 day plans</Link>}>Or borrow a ready-made week</SectionHeading>
         <div className="scroller -mx-4 gap-4 px-4 sm:mx-0 sm:grid sm:grid-cols-2 sm:gap-5 sm:px-0 lg:grid-cols-3">
-          {weeks.map((w) => <Tile key={w.slug} className="w-[78vw] sm:w-auto min-h-[330px]" href={`/weeks/${w.slug}/`} title={w.short} sub={`Seven days from ${w.town.name}`} img={w.img} />)}
+          {fullWeeks.map((w) => <Tile key={w.slug} className="w-[78vw] sm:w-auto min-h-[330px]" href={`/weeks/${w.slug}/`} title={w.short} sub={`Seven days from ${w.town.name}`} img={w.img} />)}
         </div>
       </Container>
 

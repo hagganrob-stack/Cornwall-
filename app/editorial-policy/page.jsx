@@ -42,7 +42,7 @@ export default function EditorialPolicy() {
       <h2>Our rules</h2>
       <ul>
         <li>We only state a fact when a source confirms it. Otherwise the page says “not stated”.</li>
-        <li>No superlatives the facts don’t support: we won’t call a beach “the best” or “hidden”.</li>
+        <li>We only use “best” when the page explains how we chose, for example “best places to surf, by level”. The reasons have to be things you can check, such as distance, climb, shelter or lifeguards. We don’t call places “hidden”, and nobody can pay to be picked.</li>
         <li>First-hand opinions and stories only appear where we have actually visited, marked with a “We’ve been” badge.</li>
         <li>Every page shows when it was last checked and lists its sources.</li>
       </ul>

@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import Image from 'next/image';
 import { notFound } from 'next/navigation';
-import { weeks, weekBySlug, facts, imgSrc } from '../../../lib/weeks';
+import { weeks, weekBySlug, facts, imgSrc, dayCount } from '../../../lib/weeks';
 import { heroImage } from '../../../lib/data';
 import { mins } from '../../../lib/minutes';
 import { project } from '../../../lib/projection';
@@ -15,7 +15,7 @@ export const dynamicParams = false;
 export const generateStaticParams = () => weeks.map((w) => ({ slug: w.slug }));
 export async function generateMetadata({ params }) {
   const w = weekBySlug((await params).slug);
-  return { title: `${w.name} in Cornwall: a day-by-day plan`, description: `${w.line} Seven days based in ${w.town.name}, with drive times, ready to open and change in our planner.`, alternates: { canonical: `/weeks/${w.slug}/` } };
+  return { title: w.pageTitle || `${w.name} in Cornwall: a day-by-day plan`, description: `${w.line} ${dayCount(w)} days based in ${w.town.name}, with drive times, ready to open and change in our planner.`, alternates: { canonical: `/weeks/${w.slug}/` } };
 }
 
 export default async function WeekPage({ params }) {
@@ -31,7 +31,7 @@ export default async function WeekPage({ params }) {
   const dots = pts.map((p, i) => { const same = pts.slice(0, i).filter((q) => Math.hypot(q[0] - p[0], q[1] - p[1]) < 26 * u).length; return [p[0] + same * 27 * u, p[1]]; });
   return (
     <article>
-      <Hero crumbs={[['Home', '/'], ['Ready-made weeks', '/weeks/'], [w.name]]} lastChecked="2026-12-31" image={w.img} title={w.name} kicker={`Seven days, based in ${w.town.name}`} lat={w.town.lat} lng={w.town.lng} actions={<><a href={w.plan} className="btn-primary">Open in my planner</a><Link href={`/towns/${w.town.slug}/`} className="btn-ghost">About {w.town.name}</Link></>} />
+      <Hero crumbs={[['Home', '/'], ['Itineraries', '/weeks/'], [w.name]]} lastChecked="2026-12-31" image={w.img} title={w.name} kicker={`${dayCount(w)} days, based in ${w.town.name}`} lat={w.town.lat} lng={w.town.lng} actions={<><a href={w.plan} className="btn-primary">Open in my planner</a><Link href={`/towns/${w.town.slug}/`} className="btn-ghost">About {w.town.name}</Link></>} />
       <Container className="mt-10 grid grid-cols-1 gap-14 lg:grid-cols-[minmax(0,1fr)_400px]">
         <div>
           <p className="max-w-[56ch] font-[family-name:var(--font-display)] text-[1.7rem] leading-[1.4]">{w.line}</p>
@@ -66,7 +66,7 @@ export default async function WeekPage({ params }) {
         </div>
         <aside className="lg:sticky lg:top-24 lg:self-start">
           <div className="overflow-hidden rounded-[2rem] bg-atlantic-800 text-white">
-            <svg viewBox={`${cx - span / 2} ${cy - span / 2} ${span} ${span}`} className="coast-map block w-full" style={{ '--land': '#1d4f7c', '--edge': '#8fdcd2', '--ink': '#fff', '--devon': '#234663' }} role="img" aria-label={`Map of the week: ${w.days.map((d, i) => `day ${i + 1}, ${d.items[0].name}`).join('; ')}`}>
+            <svg viewBox={`${cx - span / 2} ${cy - span / 2} ${span} ${span}`} className="coast-map block w-full" style={{ '--land': '#1d4f7c', '--edge': '#8fdcd2', '--ink': '#fff', '--devon': '#234663' }} role="img" aria-label={`Map of the trip: ${w.days.map((d, i) => `day ${i + 1}, ${d.items[0].name}`).join('; ')}`}>
               <CoastBase labels={[]} />
               {dots.map((p, i) => <line key={i} x1={home[0]} y1={home[1]} x2={p[0]} y2={p[1]} stroke="#8fdcd2" strokeWidth={2 * u} strokeDasharray={`${5 * u} ${5 * u}`} />)}
               <circle cx={home[0]} cy={home[1]} r={8 * u} fill="#fff" />
@@ -77,7 +77,7 @@ export default async function WeekPage({ params }) {
         </aside>
       </Container>
       <Container>
-        <section className="mt-20"><SectionHeading>Other weeks</SectionHeading><ul className="flex flex-wrap gap-3">{weeks.filter((x) => x !== w).map((x) => <li key={x.slug}><Link href={`/weeks/${x.slug}/`} className="pill-link">{x.short}</Link></li>)}</ul></section>
+        <section className="mt-20"><SectionHeading>Other plans</SectionHeading><ul className="flex flex-wrap gap-3">{weeks.filter((x) => x !== w).map((x) => <li key={x.slug}><Link href={`/weeks/${x.slug}/`} className="pill-link">{x.short}</Link></li>)}</ul></section>
         <AuthorBio />
         <Sources sources={[...new Map(w.days.flatMap((d) => d.items.flatMap((x) => x.p.sources || [])).map((s) => [s.url, s])).values()].slice(0, 8)} lastChecked="2026-12-31" note="This is a suggested plan built from the facts in our listings, not a diary of a trip we’ve taken. Drive times are estimates from mapped roads without traffic. Each place page has its own full list of sources." />
       </Container>

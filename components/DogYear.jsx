@@ -12,7 +12,7 @@ export default function DogYear({ b, children }) {
   const l = r ? pos(r.from) : 0, w = r ? pos(r.to, true) - l : 0;
   return (
     <section className="mt-14" aria-labelledby="dogs-h">
-      <h2 id="dogs-h" className="text-3xl sm:text-4xl">Can the dog come?</h2>
+      <h2 id="dogs-h" className="scroll-mt-24 text-3xl sm:text-4xl">Can the dog come?</h2>
       <p className="mt-3 max-w-[62ch] text-[17px] leading-relaxed text-atlantic-950/80">{b.dogs.summary} {children}</p>
       <div className="mt-6" role="img" aria-label={r ? `${r.type === 'leads' ? 'On leads' : 'No dogs'} from ${day(r.from)} to ${day(r.to)}${hours(r)}. No Council restriction for the rest of the year.` : 'No Council restriction in any month.'}>
         <div className="relative h-16 overflow-hidden rounded-2xl bg-seaglass-300">

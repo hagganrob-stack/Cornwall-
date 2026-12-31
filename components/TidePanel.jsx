@@ -38,7 +38,7 @@ export default function TidePanel({ name, spot, lat, lng }) {
   const light = day ? lows.filter((e) => e.ms > at(date, day.sun.rise) && e.ms < at(date, day.sun.set)) : [];
   return (
     <section className="mt-14" aria-labelledby="tide-h">
-      <h2 id="tide-h" className="text-3xl sm:text-4xl">When’s the tide out?</h2>
+      <h2 id="tide-h" className="scroll-mt-24 text-3xl sm:text-4xl">When’s the tide out?</h2>
       <div className="mt-5 min-h-[420px] overflow-hidden rounded-[2rem] bg-seaglass-100 p-5 sm:min-h-[430px] sm:p-8">
         <div className="flex flex-wrap items-end justify-between gap-4">
           <p className="max-w-[34ch] font-[family-name:var(--font-display)] text-[1.45rem] leading-snug" aria-live="polite">

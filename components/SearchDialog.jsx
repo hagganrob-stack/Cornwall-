@@ -1,4 +1,5 @@
 'use client';
+import { ARTICLES } from '../data/articles';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { useRouter } from 'next/navigation';
 import Link from 'next/link';
@@ -9,16 +10,17 @@ import { usePlaces, hrefOf } from '../lib/usePlaces';
 const norm = (s) => (s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[’']/g, '');
 const ICON = { b: 'beach', t: 'things', f: 'food', w: 'towns', r: 'towns' };
 const PAGES = [
+  ...ARTICLES.map(([s, t, , k]) => [t, `/guides/${s}/`, k]),
   ['Dog-friendly beaches', '/beaches/dog-friendly/', 'dogs dog friendly beach'],
   ['Family-friendly beaches', '/beaches/family-friendly/', 'kids children family beach'],
-  ['Rainy-day things to do', '/things-to-do/rainy-day/', 'rain wet weather indoor'],
-  ['Things to do with kids', '/things-to-do/with-kids/', 'kids children family'],
+  ['What to do when it rains', '/things-to-do/rainy-day/', 'rainy day rain wet weather indoor activities'],
+  ['Family days out', '/things-to-do/with-kids/', 'things to do with kids children family'],
   ['Free things to do', '/things-to-do/free/', 'free cheap'],
-  ['Sunday roasts', '/food-and-drink/sunday-roast/', 'roast sunday pub'],
+  ['Sunday roasts and Sunday lunch', '/food-and-drink/sunday-roast/', 'roast sunday pub lunch'],
   ['Places to eat with sea views', '/food-and-drink/sea-views/', 'sea view restaurant'],
-  ['Ready-made weeks', '/weeks/', 'itinerary plan toddlers teenagers dog budget winter car'],
+  ['Itineraries: 3, 5 and 7 days', '/weeks/', 'itinerary itineraries 3 day 5 day 7 day plan toddlers teenagers dog budget winter car'],
   ['Coast path walks', '/walks/', 'walk hike walking coast path'],
-  ['When to go', '/months/', 'month weather season when january february march april may june july august september october november december'],
+  ['The best time to visit', '/months/', 'when to go month weather season when january february march april may june july august september october november december'],
   ['Where should we stay?', '/where-to-stay/', 'quiz hotel cottage campsite stay accommodation b&b'],
   ['It’s raining, now what?', '/raining/', 'rain wet indoor today'],
   ['Compare beaches or towns', '/compare/', 'compare versus side by side'],

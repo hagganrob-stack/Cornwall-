@@ -1,3 +1,4 @@
+import InOurGuides from '../../../components/InOurGuides';
 import { away } from '../../../lib/driveServer';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
@@ -112,6 +113,7 @@ export default async function AttractionPage({ params }) {
           ) : null}
 
           <StayNearby place={a} />
+          <InOurGuides about={`t/${a.slug}`} />
           <Sources sources={[...(e?.sources || []), ...a.sources.filter((s) => !e?.sources?.some((x) => x.url === s.url))]} lastChecked={a.lastChecked} note="Opening hours and categories come from the place’s Google Maps listing; we never use Google’s photos, reviews or descriptions." />
         </div>
 

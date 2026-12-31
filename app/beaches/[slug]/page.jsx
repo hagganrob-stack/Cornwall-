@@ -1,3 +1,4 @@
+import InOurGuides from '../../../components/InOurGuides';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { beaches, beachBySlug, townBySlug, regionBySlug, heroImage, displayName, isLifeguarded, has } from '../../../lib/data';
@@ -17,6 +18,7 @@ import { tideSpot } from '../../../lib/tides';
 import GettingDown from '../../../components/GettingDown';
 import { WalksHere } from '../../../components/TownGuide';
 import { walksAtBeach } from '../../../lib/walks';
+import BeachAnswers, { BeachParking } from '../../../components/BeachAnswers';
 import DogYear from '../../../components/DogYear';
 import OsmMap from '../../../components/OsmMap';
 import Nearby from '../../../components/Nearby';
@@ -85,6 +87,7 @@ export default async function BeachPage({ params }) {
           <EnrichedNote e={e} />
           {b.altNames?.length ? <p className="mt-2 text-sm text-atlantic-950/60">Also known as {b.altNames.join(', ')}.</p> : null}
 
+          {b.noAccess ? null : <BeachAnswers b={b} e={e} name={name} />}
           {isLifeguarded(b) ? (
             <Callout title="Lifeguards">
               {b.lifeguards.note} <a href={b.lifeguards.rnliPage} rel="nofollow noopener" target="_blank">RNLI page for {b.lifeguards.unit}</a>
@@ -95,6 +98,7 @@ export default async function BeachPage({ params }) {
           <Forecast lat={b.lat} lng={b.lng} bearing={b.noAccess ? null : b.facing.bearing ?? null} name={name} />
           {has(b.facing) ? <SunDial name={name} bearing={b.facing.bearing} lat={b.lat} lng={b.lng} /> : null}
           <DogYear b={b}>{b.dogs.mapPdf ? <a href={b.dogs.mapPdf} rel="nofollow noopener" target="_blank">Council map of the restricted area (PDF)</a> : null}</DogYear>
+          {b.noAccess ? null : <BeachParking b={b} e={e} name={name} />}
 
           {b.noAccess ? null : <GettingDown slug={b.slug} />}
           <EnrichedExpect e={e} title="What’s it like?" />
@@ -130,6 +134,7 @@ export default async function BeachPage({ params }) {
           ) : null}
 
           <WalksHere walks={walksAtBeach(b.slug)} title="Walks that pass this way" />
+          <InOurGuides about={`b/${b.slug}`} />
           <Sources sources={[...(e?.sources || []), ...b.sources.filter((s) => !e?.sources?.some((x) => x.url === s.url))]} lastChecked={b.lastChecked} note={b.curated ? b.curated.note : ''} />
         </div>
 

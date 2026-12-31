@@ -15,7 +15,7 @@ const SOURCES = [
 ];
 
 // Shared layout for /beaches/<roundup>/ and /towns/<town>/<roundup>-beaches/.
-export default function Roundup({ title, intro, criteria, crumbs, items, secondary, distanceFrom, from, path, kind = 'beach', sources, banner }) {
+export default function Roundup({ title, intro, criteria, crumbs, items, secondary, distanceFrom, from, path, kind = 'beach', sources, banner, lead, more }) {
   const base = kind === 'attraction' ? '/things-to-do/' : kind === 'food' ? '/food-and-drink/' : '/beaches/';
   const all = [...items, ...(secondary?.items || [])].map((x) => x.b);
   const hero = heroImage(items.map((x) => x.b).find((b) => heroImage(b)?.width > 1500) || items[0]?.b);
@@ -32,6 +32,7 @@ export default function Roundup({ title, intro, criteria, crumbs, items, seconda
       )}
       <Container className="mt-8">
         <p className="max-w-[68ch] text-sm text-atlantic-950/60"><strong>How we chose them:</strong> {criteria}</p>
+        {lead}
         <div className="mt-10">
           <CardGrid>{items.map(card)}</CardGrid>
         </div>
@@ -42,6 +43,7 @@ export default function Roundup({ title, intro, criteria, crumbs, items, seconda
             <CardGrid>{secondary.items.map(card)}</CardGrid>
           </section>
         ) : null}
+        {more}
         <AuthorBio />
         <Sources sources={sources || SOURCES} lastChecked={latestChecked(all)} />
       </Container>

@@ -1,5 +1,29 @@
-// Six ready-made weeks. Items are [kind, slug]: b beach, t thing to do, f food. Planning advice only, never claimed experience.
+// Ready-made trips: six themed weeks, plus shorter trips (with `pageTitle`) for people who only have three or five days. Items are [kind, slug]: b beach, t thing to do, f food. Planning advice only, never claimed experience.
 export const WEEKS = [
+  {
+    slug: '3-days', name: 'Three days in Cornwall', pageTitle: 'Cornwall itinerary: 3 days in the far west', short: 'Three days', base: 'st-ives', photo: ['b', 'porthcurno'],
+    line: 'One corner of Cornwall, seen properly, instead of the whole county through a windscreen.',
+    why: 'With three days we’d stay in the far west. St Ives has beaches, galleries and food you can walk to, and Land’s End, the Minack and St Michael’s Mount are all close enough for a relaxed day out. Leave Eden and the north coast for next time.',
+    days: [
+      ['St Ives on foot', 'Park once, or come by train, and leave the car alone. Take the gallery in the middle of the day and the beach at either end.', [['b', 'porthmeor-beach'], ['t', 'tate-st-ives'], ['f', 'sloop-inn']]],
+      ['Round the end of the country', 'Start at Porthcurno before the car park fills, look round the Minack on the cliff above, then finish at Sennen for the sunset. Check the theatre’s visiting times first, because they change on performance days.', [['b', 'porthcurno'], ['t', 'the-minack-theatre'], ['b', 'sennen-cove'], ['f', 'old-success-inn-sennen-cove']]],
+      ['A castle in the sea', 'You walk to St Michael’s Mount over the causeway at low tide and go by boat when it’s covered, so look at the tide before breakfast. Marazion is on the way home for most people.', [['t', 'st-michaels-mount'], ['b', 'marazion-beach'], ['f', 'the-kings-arms-marazion']]],
+    ],
+    tips: ['Coming from up-country, count half a day each way for the journey. Two nights gives you one full day and two halves.', 'St Ives is slow to park in from late morning in the holidays. The park-and-ride trains are easier.', 'Got a wet day? Swap Porthcurno’s beach for the telegraph museum behind it.'],
+  },
+  {
+    slug: '5-days', name: 'Five days in Cornwall', pageTitle: 'Cornwall itinerary: 5 days from one base', short: 'Five days', base: 'truro', photo: ['b', 'kynance-cove'],
+    line: 'Both coasts, the Lizard, St Ives and the Eden Project, without changing beds.',
+    why: 'Truro isn’t by the sea, and that’s why it works. It’s in the middle, so each day goes in a different direction and nothing is much more than an hour away. It also has a mainline station and plenty of places to eat once you’re back.',
+    days: [
+      ['Falmouth, gently', 'An easy first day after the drive: a castle with a view, a beach, and supper in town.', [['t', 'pendennis-castle'], ['b', 'gyllyngvase-beach'], ['f', 'gylly-beach-cafe']]],
+      ['The Lizard', 'Pick this day by the tide, because Kynance needs low water. Britain’s most southerly point is ten minutes further on.', [['b', 'kynance-cove'], ['t', 'national-trust-lizard-point'], ['f', 'polpeor-cafe']]],
+      ['St Ives', 'Go early or go by train, changing at St Erth. Galleries, then sand, then chips you’ll have to defend from the gulls.', [['t', 'tate-st-ives'], ['b', 'porthminster-beach'], ['f', 'the-rum-and-crab-shack']]],
+      ['Eden and a harbour', 'Eden takes most of a day. Charlestown is close by for a walk round the tall-ship harbour and an early supper.', [['t', 'eden-project'], ['f', 'rashleigh-arms-charlestown']]],
+      ['North coast cliffs', 'Engine houses on the cliff at Wheal Coates and a cove below that’s all sand at low tide. The pub at Trevaunance Cove rounds it off.', [['t', 'wheal-coates'], ['b', 'chapel-porth-beach'], ['f', 'the-driftwood-spars']]],
+    ],
+    tips: ['Keep the Lizard day loose and move it to suit low tide and the weather.', 'Five days with small children? Drop St Ives and have a second beach day at Falmouth.', 'Eden is usually cheaper if you book ahead. It’s also your wet-weather day, so don’t fix it too early.'],
+  },
   {
     slug: 'with-toddlers', name: 'A week with toddlers', short: 'With toddlers', base: 'falmouth', kids: true, photo: ['b', 'gyllyngvase-beach'],
     line: 'Short drives, sand near the toilets, and something under a roof most days.',

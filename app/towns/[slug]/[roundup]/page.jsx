@@ -1,8 +1,9 @@
 import { notFound } from 'next/navigation';
-import { townBySlug, regionBySlug } from '../../../../lib/data';
+import { townBySlug, regionBySlug, beachBySlug } from '../../../../lib/data';
 import { ROUNDUPS, townRoundupPairs, townRoundupBeaches } from '../../../../lib/roundups';
 import { TTD_ROUNDUPS, townTtdPairs, townTtdItems } from '../../../../lib/ttd';
 import { FOOD_ROUNDUPS, townFoodPairs, townFoodItems } from '../../../../lib/foodRoundups';
+import DogTable from '../../../../components/DogTable';
 import Roundup from '../../../../components/Roundup';
 
 // /towns/<town>/<roundup>-beaches/ and /towns/<town>/<roundup>-things-to-do/, only where 3+ places qualify.
@@ -46,6 +47,7 @@ export default async function Page({ params }) {
       from={`w/${t.slug}`}
       crumbs={[['Home', '/'], [region.name, `/regions/${region.slug}/`], [t.name, `/towns/${t.slug}/`], [r.label]]}
       items={items}
+      lead={kind === 'beach' && r.slug === 'dog-friendly' ? <DogTable town={t} items={t.beachesNearby.map((n) => ({ ...n, b: beachBySlug(n.slug) })).filter((n) => n.b)} /> : undefined}
       sources={kind !== 'beach' ? [{ label: 'Google Maps listings (via SerpApi)', url: 'https://www.google.com/maps' }, { label: 'Each attraction’s official website (linked on its page)', url: '/editorial-policy/' }] : undefined}
     />
   );
