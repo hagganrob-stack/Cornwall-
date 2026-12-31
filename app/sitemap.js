@@ -22,7 +22,7 @@ export default function sitemap() {
     ...weeks.map((w) => u(`/weeks/${w.slug}/`)),
     ...walks.map((w) => u(`/walks/${w.slug}/`)),
     ...months.map((m) => u(`/months/${m.slug}/`)),
-    ...['/about/', '/editorial-policy/', '/affiliate-disclosure/', '/corrections/'].map((p) => u(p)),
+    ...['/about/', '/editorial-policy/', '/affiliate-disclosure/', '/corrections/', '/privacy/'].map((p) => u(p)),
     ...regions.map((r) => u(`/regions/${r.slug}/`)),
     ...Object.values(ROUNDUPS).map((r) => u(roundupPath(r))),
     ...townRoundupPairs().map(({ town, roundup }) => u(townRoundupPath(town, roundup))),

@@ -36,6 +36,7 @@ export default function SiteHeader({ logo }) {
     return () => window.removeEventListener('keydown', f);
   }, []);
   useEffect(() => setSearch(false), [path]);
+  useEffect(() => { const f = () => setSearch(true); window.addEventListener('open-search', f); return () => window.removeEventListener('open-search', f); }, []);
   const on = (h) => (path?.startsWith(h) || (h === '/guides/' && GUIDES.test(path || '')) ? 'page' : undefined);
 
   return (

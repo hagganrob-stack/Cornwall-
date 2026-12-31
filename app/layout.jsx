@@ -75,7 +75,7 @@ export default function RootLayout({ children }) {
               <div>
                 <p className="mb-4 text-[14px] font-medium text-white/70">About this guide</p>
                 <ul className="space-y-2 text-[15px]">
-                  {[['About', '/about/'], ['Editorial policy', '/editorial-policy/'], ['Affiliate disclosure', '/affiliate-disclosure/'], ['Corrections', '/corrections/']].map(([l, h]) => (
+                  {[['About', '/about/'], ['Editorial policy', '/editorial-policy/'], ['Affiliate disclosure', '/affiliate-disclosure/'], ['Corrections', '/corrections/'], ['Privacy', '/privacy/']].map(([l, h]) => (
                     <li key={h}><Link href={h} className="text-white/80 no-underline hover:text-seaglass-300">{l}</Link></li>
                   ))}
                 </ul>
