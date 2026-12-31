@@ -1,0 +1,92 @@
+{
+  "slug": "vault-beach",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Vault Beach is the long curve you see below the coast path between Gorran Haven and Dodman Point. From above it looks like sand; get down there and most of it turns out to be fine shingle, with a strip of sand appearing as the tide drops.",
+    "Its other name, Bow Beach, comes from that crescent shape. There is over half a mile to spread out along, and the steep walk in keeps numbers down."
+  ],
+  "expect": [
+    {
+      "title": "Shingle first, sand later",
+      "text": "The sand shows at low tide. Points at both ends give shelter from most winds, and the beach looks south-east, away from the prevailing westerlies.",
+      "source": 0
+    },
+    {
+      "title": "A bit of film history",
+      "text": "The main stretch was a location for Richard Curtis's film About Time.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Getting down",
+      "text": "There is no way to drive to it. You walk in from the coast path and the descent is steep, which also means a steep climb back.",
+      "source": 1
+    },
+    {
+      "label": "Parking",
+      "text": "The nearest mapped car park is about 200 m from the beach in a straight line. You can also park in Gorran Haven and pick up the coast path at Foxhole Lane.",
+      "source": 2
+    },
+    {
+      "label": "Facilities",
+      "text": "No toilets or café are mapped at the beach, so use those in Gorran Haven first and carry your own water and food.",
+      "source": 2
+    },
+    {
+      "label": "Naturists",
+      "text": "The far southern end, furthest from the path down, is used by naturists in warm weather.",
+      "source": 0
+    },
+    {
+      "label": "Dogs",
+      "text": "No council dog restriction is listed here. Privately owned beaches can set their own rules, so read any signs when you arrive.",
+      "source": 3
+    }
+  ],
+  "week": {
+    "slot": "A dry morning, before the cliff shadow",
+    "text": "The beach faces south-east and Dodman Point throws its shadow over it in the evening, so come early in the day.",
+    "pairWith": [
+      {
+        "kind": "town",
+        "slug": "gorran-haven",
+        "why": "For toilets, food and an easier, sandier beach once you have climbed back up."
+      },
+      {
+        "kind": "beach",
+        "slug": "hemmick-beach",
+        "why": "Another quiet beach, on the other side of the Dodman."
+      },
+      {
+        "kind": "town",
+        "slug": "mevagissey",
+        "why": "A working harbour for the rest of the day."
+      }
+    ]
+  },
+  "tips": [
+    "Pack beach shoes: fine shingle is hard work in bare feet over this distance.",
+    "If you have the legs for it, carry on along the coast path above the beach to the prehistoric earthwork on Dodman Point."
+  ],
+  "sources": [
+    {
+      "label": "iWalk Cornwall – Vault beach",
+      "url": "https://www.iwalkcornwall.co.uk/walks/beach/vault"
+    },
+    {
+      "label": "South West Coast Path – Gorran Haven and Dodman Point walk",
+      "url": "https://www.southwestcoastpath.org.uk/walksdb/37/"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/161696952",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    }
+  ]
+}

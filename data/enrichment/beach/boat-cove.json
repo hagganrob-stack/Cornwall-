@@ -1,0 +1,86 @@
+{
+  "slug": "boat-cove",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Boat Cove is a tiny inlet beside Portheras Cove, near Pendeen, joined to its bigger neighbour by rocks at low tide. It has an unusual claim to fame: a home-made swimming pool.",
+    "In the 1960s a miner from Geevor, some workmates and a good deal of dynamite made a pool in the rocks here, with the police's permission. His children learned to swim in it. He never did."
+  ],
+  "expect": [
+    {
+      "title": "A cove for looking around",
+      "text": "The pool and the rocks are the interest. For sand, walk on to Portheras.",
+      "source": 1
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Rockfall",
+      "text": "The cliffs around Portheras are unstable and drop rocks onto the beach. Sit well away from the bottom of them.",
+      "source": 0
+    },
+    {
+      "label": "Swimming",
+      "text": "Rip currents are common at Portheras next door, there is no lifeguard and help is far away. Stay out if there is any surf.",
+      "source": 0
+    },
+    {
+      "label": "Getting there",
+      "text": "It is on the coast path. The nearest public car park on the map is about 570 m away in a straight line.",
+      "source": 2
+    },
+    {
+      "label": "Tide",
+      "text": "The rocks between the two coves are only passable at low tide.",
+      "source": 0
+    },
+    {
+      "label": "Dogs",
+      "text": "No council dog restriction is listed here. Privately owned beaches can set their own rules, so read any signs when you arrive.",
+      "source": 3
+    }
+  ],
+  "week": {
+    "slot": "With a morning at Portheras or Geevor",
+    "text": "Look in at low tide, after the mine museum if you want the story to make sense.",
+    "pairWith": [
+      {
+        "kind": "beach",
+        "slug": "portheras-cove",
+        "why": "The sandy one, right next door."
+      },
+      {
+        "kind": "attraction",
+        "slug": "geevor-tin-mine-museum",
+        "why": "Where the pool-builders worked."
+      },
+      {
+        "kind": "attraction",
+        "slug": "the-count-house-botallack-mine",
+        "why": "More clifftop mining history down the coast."
+      }
+    ]
+  },
+  "tips": [
+    "Don't jump or dive into the pool. Nobody checks its depth or what the sea has left in it."
+  ],
+  "sources": [
+    {
+      "label": "iWalk Cornwall – Portheras Cove",
+      "url": "https://www.iwalkcornwall.co.uk/walks/beach/portheras_cove"
+    },
+    {
+      "label": "iWalk Cornwall – Pendeen to Portheras Cove walk",
+      "url": "https://www.iwalkcornwall.co.uk/walk/pendeen_to_portheras_cove?Mode=map"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/388716638",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    }
+  ]
+}

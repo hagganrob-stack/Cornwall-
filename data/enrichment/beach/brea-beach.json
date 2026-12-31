@@ -1,0 +1,81 @@
+{
+  "slug": "brea-beach",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "This is the long beach at Rock, running along the Camel Estuary towards Brea Hill with Padstow across the water. At low tide it carries on round to Daymer Bay and the two make one enormous sheet of sand."
+  ],
+  "expect": [
+    {
+      "title": "Boats at one end",
+      "text": "The sand around the slipways is used for launching, so expect trailers and vehicles there. Walk a few minutes north for more peace.",
+      "source": 0
+    },
+    {
+      "title": "Dunes behind",
+      "text": "They back the beach towards Brea Hill, though the sea has taken a long strip of them since 2015.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Crumbling sand cliffs",
+      "text": "What is left of the damaged dunes has steep edges that can collapse. Don't let children dig or sit below them.",
+      "source": 0
+    },
+    {
+      "label": "Parking and toilets",
+      "text": "Rock Quarry Car Park is about 80 m from the beach and public toilets about 70 m, both in a straight line. Two cafés or kiosks are mapped within 300 m.",
+      "source": 1
+    },
+    {
+      "label": "Lifeguards",
+      "text": "None are listed, and this is a river mouth with boats using the channel. Swim close in, if at all.",
+      "source": 1
+    },
+    {
+      "label": "Dogs",
+      "text": "No council dog restriction is listed here. Privately owned beaches can set their own rules, so read any signs when you arrive.",
+      "source": 2
+    }
+  ],
+  "week": {
+    "slot": "Low tide, with a ferry ride",
+    "text": "Walk up the sand to Daymer, back past the dunes, then cross to Padstow.",
+    "pairWith": [
+      {
+        "kind": "beach",
+        "slug": "daymer-bay",
+        "why": "Joined on at low tide."
+      },
+      {
+        "kind": "town",
+        "slug": "padstow",
+        "why": "A ferry ride away."
+      },
+      {
+        "kind": "town",
+        "slug": "rock",
+        "why": "For food behind the beach."
+      }
+    ]
+  },
+  "tips": [
+    "Keep to the marked path through the dunes. It has been moved back from the edge for a reason."
+  ],
+  "sources": [
+    {
+      "label": "iWalk Cornwall – Rock beach",
+      "url": "https://www.iwalkcornwall.co.uk/walks/beach/rock"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/relation/2194118",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "slug": "fox-cove",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "You can't get down to Fox Cove from the coast path, and you shouldn't try. The cliffs are unstable, and a big rockfall in 2020 took part of the old path with it. What you can do is stop on the headland between Porthcothan and Treyarnon and look in.",
+    "It has one very good story. In May 1969 a tanker on its way to be scrapped was driven in here in thick mist, while the rescue services searched the wrong side of Cornwall because the crew thought they were off the Lizard."
+  ],
+  "expect": [
+    {
+      "title": "A bench with a view",
+      "text": "The path runs round the back of the cove between fences, with a bench on the headland.",
+      "source": 1
+    },
+    {
+      "title": "The wreck",
+      "text": "The ship was broken up where she lay. Pieces could still be seen in 2015.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "No access to the sand",
+      "text": "The cove is mapped as a beach, but there is no way down from the path.",
+      "source": 0
+    },
+    {
+      "label": "Unstable cliffs",
+      "text": "The path has already been moved back once. Stay behind the fences and keep dogs on a lead.",
+      "source": 0
+    }
+  ],
+  "week": {
+    "slot": "On the walk from Porthcothan to Treyarnon",
+    "text": "Two or three minutes at the bench, then on to a beach you can use.",
+    "pairWith": [
+      {
+        "kind": "beach",
+        "slug": "treyarnon-beach",
+        "why": "The nearest beach to the north with proper access."
+      },
+      {
+        "kind": "beach",
+        "slug": "porthcothan-beach",
+        "why": "A good place to begin the walk."
+      },
+      {
+        "kind": "beach",
+        "slug": "pepper-cove",
+        "why": "The next inlet, with a smuggling story."
+      }
+    ]
+  },
+  "tips": [
+    "A misty day suits the story of the shipwreck, but it doesn't suit cliff edges. Pick a clear one."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – Treyarnon",
+      "url": "https://en.wikipedia.org/wiki/Treyarnon",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "iWalk Cornwall – Porthcothan to Harlyn walk",
+      "url": "https://www.iwalkcornwall.co.uk/walk/porthcothan_to_harlyn_bus?Mode=map"
+    }
+  ]
+}

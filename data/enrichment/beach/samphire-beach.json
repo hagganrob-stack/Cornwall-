@@ -1,0 +1,76 @@
+{
+  "slug": "samphire-beach",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Samphire Beach is a small, stony beach below the fields between Talland Bay and Looe, near Portnadler Bay. It is coarse sand and shingle with a few rock pools, and you will only come across it on foot."
+  ],
+  "expect": [
+    {
+      "title": "The plant behind the name",
+      "text": "Rock samphire has been picked for food since Celtic times and was so popular as a pickle that it nearly died out. Look, but leave it growing.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Getting down",
+      "text": "Go to the bottom corner of the field and look for a stile. Steps lead down from there.",
+      "source": 0
+    },
+    {
+      "label": "Parking",
+      "text": "Hendersick car park is the closest on the map, about 640 m away in a straight line.",
+      "source": 1
+    },
+    {
+      "label": "Facilities",
+      "text": "No toilets, café or lifeguards are mapped here.",
+      "source": 1
+    },
+    {
+      "label": "Dogs",
+      "text": "No council dog restriction is listed here. Privately owned beaches can set their own rules, so read any signs when you arrive.",
+      "source": 2
+    }
+  ],
+  "week": {
+    "slot": "A breather on the walk to Looe",
+    "text": "Ten minutes with your boots off, then on along the coast.",
+    "pairWith": [
+      {
+        "kind": "town",
+        "slug": "looe",
+        "why": "The end of the walk, with places to eat."
+      },
+      {
+        "kind": "beach",
+        "slug": "talland-sand",
+        "why": "Where the walk begins."
+      },
+      {
+        "kind": "beach",
+        "slug": "east-looe-beach",
+        "why": "Soft sand when you get there."
+      }
+    ]
+  },
+  "tips": [
+    "If you want longer in the water, the next bay east, Portnadler, is sheltered by Looe Island and good for snorkelling."
+  ],
+  "sources": [
+    {
+      "label": "iWalk Cornwall – Talland Bay to Looe walk",
+      "url": "https://www.iwalkcornwall.co.uk/walk/talland_bay_to_looe?Mode=map"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/367006561",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    }
+  ]
+}

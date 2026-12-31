@@ -1,0 +1,86 @@
+{
+  "slug": "cellars-beach",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Cellars Beach is a small beach on the St Mawes side of St Anthony Head, down the path from the church at Place. It is a stop on a walk rather than a day out, and the walk is a very good one: ferries, woods, a Norman church door and a lighthouse."
+  ],
+  "expect": [
+    {
+      "title": "On the coast path",
+      "text": "The path drops to the beach from Amsterdam Point, then carries on through the woods to the church.",
+      "source": 1
+    },
+    {
+      "title": "Pilchard days",
+      "text": "The cottages at the mouth of nearby Place Creek began as cellars where fish was processed for export across the Channel.",
+      "source": 1
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Getting there",
+      "text": "The small ferry from St Mawes lands at Place, and the path to the beach goes up through the churchyard. Check that the ferry is running before you rely on it.",
+      "source": 0
+    },
+    {
+      "label": "By car",
+      "text": "There is very little space to park at Place. Use the car parks at Porth or St Anthony Head and walk.",
+      "source": 0
+    },
+    {
+      "label": "Facilities",
+      "text": "No toilets, café or lifeguards are mapped here.",
+      "source": 2
+    },
+    {
+      "label": "Dogs",
+      "text": "No council dog restriction is listed here. Privately owned beaches can set their own rules, so read any signs when you arrive.",
+      "source": 3
+    }
+  ],
+  "week": {
+    "slot": "A day of ferries and footpaths",
+    "text": "Cross from St Mawes, walk out to the lighthouse and stop here on the way.",
+    "pairWith": [
+      {
+        "kind": "town",
+        "slug": "st-mawes",
+        "why": "Where the ferry leaves from."
+      },
+      {
+        "kind": "attraction",
+        "slug": "national-trust-st-anthony-head",
+        "why": "The lighthouse and wartime battery."
+      },
+      {
+        "kind": "beach",
+        "slug": "towan",
+        "why": "The big beach on the other side of the headland."
+      }
+    ]
+  },
+  "tips": [
+    "Pack lunch. There is nowhere on this part of the walk to buy it.",
+    "Look inside St Anthony's Church as you pass."
+  ],
+  "sources": [
+    {
+      "label": "Fal River – Creeks and cliffs walk",
+      "url": "https://www.falriver.co.uk/see-and-do/walks/creeks-and-cliffs"
+    },
+    {
+      "label": "South West Coast Path – St Anthony Head walk",
+      "url": "https://www.southwestcoastpath.org.uk/walksdb/654/printable/"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/281878421",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    }
+  ]
+}

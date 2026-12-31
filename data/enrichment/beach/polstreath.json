@@ -1,0 +1,89 @@
+{
+  "slug": "polstreath",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Polstreath is Mevagissey's nearest beach, about a quarter of an hour's walk north of the harbour and at the bottom of nearly 200 steps. The steps are the price of a much quieter beach than you would expect this close to the village."
+  ],
+  "expect": [
+    {
+      "title": "Sand and shingle",
+      "text": "It is a mix of both, with a rock shelf at the left-hand end when the tide is low.",
+      "source": 0
+    },
+    {
+      "title": "Sun in the morning",
+      "text": "It faces into Mevagissey Bay and has the sun early in the day. High cliffs keep off the westerly wind.",
+      "source": 2
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "The steps",
+      "text": "They are steep, and one walking guide counts 187 of them. Leave this one out if anyone in your group is unsteady or you have a pushchair.",
+      "source": 1
+    },
+    {
+      "label": "Parking",
+      "text": "A public car park is mapped about 145 m away in a straight line, but the steps are the hard part, not the distance.",
+      "source": 3
+    },
+    {
+      "label": "Facilities",
+      "text": "None are mapped at the beach, and no lifeguards. Use the toilets in Mevagissey before you walk over.",
+      "source": 3
+    },
+    {
+      "label": "Dogs",
+      "text": "No council dog restriction is listed here. Privately owned beaches can set their own rules, so read any signs when you arrive.",
+      "source": 4
+    }
+  ],
+  "week": {
+    "slot": "A morning swim before the harbour gets busy",
+    "text": "Go down early for the sun, then walk back into the village for lunch.",
+    "pairWith": [
+      {
+        "kind": "town",
+        "slug": "mevagissey",
+        "why": "Fifteen minutes away on foot."
+      },
+      {
+        "kind": "attraction",
+        "slug": "the-lost-gardens-of-heligan",
+        "why": "A good afternoon after a beach morning."
+      },
+      {
+        "kind": "beach",
+        "slug": "pentewan-beach",
+        "why": "Bigger and flatter if the steps rule this one out."
+      }
+    ]
+  },
+  "tips": [
+    "Carry everything in a backpack. You will want a free hand on the way up."
+  ],
+  "sources": [
+    {
+      "label": "iWalk Cornwall – Polstreath beach",
+      "url": "https://www.iwalkcornwall.co.uk/walks/beach/polstreath"
+    },
+    {
+      "label": "Mevagissey.net – local beaches",
+      "url": "https://mevagissey.net/beaches.htm"
+    },
+    {
+      "label": "iWalk Cornwall – Pentewan to Mevagissey walk",
+      "url": "https://www.iwalkcornwall.co.uk/walk/pentewan_to_mevagissey?Mode=map"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/161612584",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    }
+  ]
+}

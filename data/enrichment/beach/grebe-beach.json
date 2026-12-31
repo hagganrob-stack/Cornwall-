@@ -1,0 +1,95 @@
+{
+  "slug": "grebe-beach",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Grebe Beach is a quiet curve of sand and shingle on the Helford River, below the woods round the corner from Durgan. It is roughly twice as big as Durgan's own beach and most people don't get this far.",
+    "The bird has nothing to do with it. The name comes from Grebe Rock, and that from the Cornish word for a reef."
+  ],
+  "expect": [
+    {
+      "title": "Pebbles to sand",
+      "text": "The top is pebbly. The most sand is on the left as the tide goes out.",
+      "source": 0
+    },
+    {
+      "title": "Trees on the beach",
+      "text": "A fallen tree lies across the pebbly end, and another trunk half-buried in the sand has been worn smooth by the sea.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Getting down",
+      "text": "A path leaves the Durgan lane, or you can walk through the pines from Bosveal car park. Tree roots make it uneven.",
+      "source": 1
+    },
+    {
+      "label": "Parking",
+      "text": "Bosveal Car Park is about 430 m away in a straight line.",
+      "source": 3
+    },
+    {
+      "label": "Toilets",
+      "text": "There are none on the beach. The nearest are in Durgan, about ten minutes on foot.",
+      "source": 1
+    },
+    {
+      "label": "Currents",
+      "text": "The river runs strongly, above all halfway between high and low tide. Swim close to the shore around slack water.",
+      "source": 2
+    },
+    {
+      "label": "Dogs",
+      "text": "No council dog restriction is listed here. Privately owned beaches can set their own rules, so read any signs when you arrive.",
+      "source": 4
+    }
+  ],
+  "week": {
+    "slot": "A slow afternoon after a garden",
+    "text": "See Glendurgan, then walk down for a swim or a picnic.",
+    "pairWith": [
+      {
+        "kind": "attraction",
+        "slug": "glendurgan",
+        "why": "The valley garden just above."
+      },
+      {
+        "kind": "town",
+        "slug": "mawnan-smith",
+        "why": "The nearest village."
+      },
+      {
+        "kind": "beach",
+        "slug": "trebah",
+        "why": "The next cove upriver, but you have to go through the garden to reach it."
+      }
+    ]
+  },
+  "tips": [
+    "Take a flask and a rug. It is a sitting-and-watching-boats sort of beach."
+  ],
+  "sources": [
+    {
+      "label": "iWalk Cornwall – Grebe beach",
+      "url": "https://www.iwalkcornwall.co.uk/walks/beach/grebe_beach"
+    },
+    {
+      "label": "Countryfile – Grebe Beach",
+      "url": "https://www.countryfile.com/go-outdoors/days-out/grebe-beach-cornwall"
+    },
+    {
+      "label": "iWalk Cornwall – Helford Passage beaches",
+      "url": "https://www.iwalkcornwall.co.uk/walks/beach/helford_passage"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/131206215",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    }
+  ]
+}

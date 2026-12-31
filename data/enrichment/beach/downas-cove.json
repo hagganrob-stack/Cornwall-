@@ -1,0 +1,81 @@
+{
+  "slug": "downas-cove",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Downas Cove takes some getting to. It sits under Beagles Point between Coverack and Kennack Sands, with no road near it, so your company is likely to be other walkers and the odd snorkeller."
+  ],
+  "expect": [
+    {
+      "title": "Snorkelling",
+      "text": "The water between here and Lankidden is known for its marine life and the shapes of the serpentine rock below the surface.",
+      "source": 0
+    },
+    {
+      "title": "Two different beaches",
+      "text": "At high tide it is a heap of serpentine boulders. At low tide there is fine pale sand, with pools around the edges.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Getting there",
+      "text": "Only on foot, along the coast path. The nearest public car park on the map is nearly 2 km away in a straight line, and the path is longer.",
+      "source": 0
+    },
+    {
+      "label": "You are on your own",
+      "text": "No toilets, café or lifeguards are mapped here. Tell someone where you are going, and don't snorkel alone.",
+      "source": 1
+    },
+    {
+      "label": "Tide",
+      "text": "Check it before you start walking, because there is no sand at high water.",
+      "source": 0
+    },
+    {
+      "label": "Dogs",
+      "text": "No council dog restriction is listed here. Privately owned beaches can set their own rules, so read any signs when you arrive.",
+      "source": 2
+    }
+  ],
+  "week": {
+    "slot": "A calm day with low tide after lunch",
+    "text": "Walk in with a picnic and a mask, and allow plenty of time for the way back.",
+    "pairWith": [
+      {
+        "kind": "town",
+        "slug": "coverack",
+        "why": "A natural starting point."
+      },
+      {
+        "kind": "beach",
+        "slug": "kennack-sands",
+        "why": "Easy sand at the other end of the walk."
+      },
+      {
+        "kind": "beach",
+        "slug": "porthbeer-cove",
+        "why": "A similar cove, much nearer the road."
+      }
+    ]
+  },
+  "tips": [
+    "Wear shoes that can cope with wet boulders. Serpentine is slippery."
+  ],
+  "sources": [
+    {
+      "label": "iWalk Cornwall – Downas Cove",
+      "url": "https://www.iwalkcornwall.co.uk/walks/beach/downas_cove"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/797972290",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    }
+  ]
+}

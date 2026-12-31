@@ -1,0 +1,90 @@
+{
+  "slug": "whipsiderry-beach",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Whipsiderry is the cave-lined stretch of sand north of Porth, on the edge of Newquay. The steps down were shut after a series of large cliff falls, and Visit Newquay still lists them as closed until further notice.",
+    "The one other way on is across the sand from Porth, and that disappears as the tide comes in. Unless you know this coast well, enjoy it from the cliff path."
+  ],
+  "expect": [
+    {
+      "title": "Caves with stories",
+      "text": "A cavern on the side of Porth Island once held candlelit concerts, with a harmonium wheeled in at low tide. It was judged unsafe and blown up in 1987; the square blocks at the foot of the cliff are what is left.",
+      "source": 2
+    },
+    {
+      "title": "Low-tide sand",
+      "text": "When the sea is out there is a broad beach with rock pools.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "The steps are closed",
+      "text": "A locked gate and steel fencing were put up because more rock could fall. The council said it was not meant to be permanent, but no reopening date was found.",
+      "source": 1
+    },
+    {
+      "label": "Don't get cut off",
+      "text": "The route from Porth beach is very tidal, and with the steps shut your way out is the way you came. If the sea traps you, call 999 and ask for the Coastguard.",
+      "source": 0
+    },
+    {
+      "label": "Stay away from the cliffs",
+      "text": "There have been three major collapses here. Don't sit or walk under the rock face.",
+      "source": 1
+    },
+    {
+      "label": "Lifeguards",
+      "text": "There are none on this beach.",
+      "source": 0
+    },
+    {
+      "label": "Dogs",
+      "text": "No council dog restriction is listed here. Privately owned beaches can set their own rules, so read any signs when you arrive.",
+      "source": 3
+    }
+  ],
+  "week": {
+    "slot": "A cliff-top walk from Porth",
+    "text": "See it from above on the way to or from Watergate Bay and save the swimming for a beach with proper access.",
+    "pairWith": [
+      {
+        "kind": "beach",
+        "slug": "porth-beach",
+        "why": "Wide, easy to get onto and the natural swap."
+      },
+      {
+        "kind": "attraction",
+        "slug": "trevelgue-head",
+        "why": "The headland with the old hillfort, just along the path."
+      },
+      {
+        "kind": "beach",
+        "slug": "watergate-beach",
+        "why": "Miles of sand to the north."
+      }
+    ]
+  },
+  "tips": [
+    "Check Visit Newquay or ask locally before you go, in case the position on the steps has changed."
+  ],
+  "sources": [
+    {
+      "label": "Visit Newquay – Whipsiderry Beach",
+      "url": "https://www.visitnewquay.org/things-to-do/whipsiderry-beach-p1373533"
+    },
+    {
+      "label": "Newquay Voice – lockable gate at Whipsiderry",
+      "url": "https://www.voicenewspapers.co.uk/news/lockable-gate-installed-at-the-entrance-to-a-newquay-beach-following-safety-concerns-707783"
+    },
+    {
+      "label": "iWalk Cornwall – Whipsiderry beach",
+      "url": "https://www.iwalkcornwall.co.uk/walks/beach/whipsiderry"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    }
+  ]
+}

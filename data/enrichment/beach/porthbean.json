@@ -1,0 +1,76 @@
+{
+  "slug": "porthbean",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Porthbean is a pair of small beaches on the Roseland, one either side of Needle Rock, a short way along the coast path from Porthcurnick. Say it \"Perbayn\" and you will sound local; it is Cornish for small cove."
+  ],
+  "expect": [
+    {
+      "title": "Two beaches and a rock",
+      "text": "Both are coarse sand and shingle. Low water uncovers rock shelves with plenty of pools.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Watch the third beach",
+      "text": "You can clamber over the rocks to another cove beyond, but it is cut off at high tide. Go early in the falling tide or not at all.",
+      "source": 0
+    },
+    {
+      "label": "Parking",
+      "text": "New Road Car Park is the closest on the map, more than 1 km away in a straight line. This is a walk-in beach.",
+      "source": 1
+    },
+    {
+      "label": "Facilities",
+      "text": "No toilets, café or lifeguards are mapped here.",
+      "source": 1
+    },
+    {
+      "label": "Dogs",
+      "text": "No council dog restriction is listed here. Privately owned beaches can set their own rules, so read any signs when you arrive.",
+      "source": 2
+    }
+  ],
+  "week": {
+    "slot": "After lunch at Porthcurnick",
+    "text": "Start on the bigger beach, then walk round for the rock pools at low tide.",
+    "pairWith": [
+      {
+        "kind": "beach",
+        "slug": "porthcurnick",
+        "why": "The starting point, with more sand."
+      },
+      {
+        "kind": "town",
+        "slug": "portscatho",
+        "why": "The village to the south."
+      },
+      {
+        "kind": "beach",
+        "slug": "carne-and-pendower-beach",
+        "why": "Long and wide, further round the bay."
+      }
+    ]
+  },
+  "tips": [
+    "Wear sandals you can get wet. The sand is rough and the pools are the main attraction."
+  ],
+  "sources": [
+    {
+      "label": "iWalk Cornwall – Porthbean beach",
+      "url": "https://www.iwalkcornwall.co.uk/walks/beach/porthbean"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/180163894",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    }
+  ]
+}

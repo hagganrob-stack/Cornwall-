@@ -1,0 +1,82 @@
+{
+  "slug": "bamaluz-beach",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Bamaluz is the small cove below St Ives Museum, between the harbour and Porthgwidden. Most visitors walk past on their way to the bigger beaches, which is a good part of its appeal.",
+    "It lives by the tide. At high water you may see only boulders; a few hours later there is a neat patch of sand."
+  ],
+  "expect": [
+    {
+      "title": "Round the pier on the sand",
+      "text": "On a low tide the cove joins the harbour beach, and you can walk round the outside of the pier.",
+      "source": 1
+    },
+    {
+      "title": "An old mine",
+      "text": "The Wheal Dream tin mine stood here and part of its wall survives. The beach name comes from Cornish for greystone mine.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "The tide is quick",
+      "text": "It comes in fast and catches people out. On the biggest spring tides the beach all but vanishes.",
+      "source": 0
+    },
+    {
+      "label": "Shade",
+      "text": "The walls that shelter it also block some of the sun, so bring a jumper.",
+      "source": 0
+    },
+    {
+      "label": "Dogs",
+      "text": "There is no summer ban here, unusual for central St Ives, so expect plenty of them.",
+      "source": 0
+    },
+    {
+      "label": "Parking and toilets",
+      "text": "A public car park is mapped about 150 m away in a straight line, with toilets at the beach and plenty of cafés around.",
+      "source": 2
+    }
+  ],
+  "week": {
+    "slot": "A low-tide break from the shops",
+    "text": "Good for an hour with a dog or a book, rather than a full day.",
+    "pairWith": [
+      {
+        "kind": "attraction",
+        "slug": "st-ives-museum",
+        "why": "Directly above the beach."
+      },
+      {
+        "kind": "beach",
+        "slug": "porthgwidden-beach",
+        "why": "The next cove along."
+      },
+      {
+        "kind": "attraction",
+        "slug": "tate-st-ives",
+        "why": "A short walk across town."
+      }
+    ]
+  },
+  "tips": [
+    "Sit near the steps, not at the far end, once the tide has turned."
+  ],
+  "sources": [
+    {
+      "label": "St Ives Town Council – Bamaluz Beach",
+      "url": "https://stivestowncouncil-cornwall.gov.uk/places/bamaluz-beach"
+    },
+    {
+      "label": "iWalk Cornwall – Bamaluz beach",
+      "url": "https://www.iwalkcornwall.co.uk/walks/beach/bamaluz"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/183750281",
+      "licence": "ODbL"
+    }
+  ]
+}

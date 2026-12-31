@@ -46,6 +46,8 @@ export default function BeachFinder({ rows, regions }) {
         (!s || r.name.toLowerCase().includes(s) || r.town.toLowerCase().includes(s)) &&
         (!region || r.region === region) &&
         (dogMonth === '' || (dogMonth === 'any' ? !r.dogsListed : !restricted(r, +dogMonth) || r.dogsLeads)) &&
+        // Asking for shelter, a sunset or lifeguards means you want to be on the sand.
+        (!r.noAccess || (wind === '' && sunset == null && dogMonth === '' && !TOGGLES.some(([k]) => need[k]))) &&
         (wind === '' || sheltered(r.bearing, +wind)) &&
         (sunset == null || (r.bearing != null && angle(r.bearing, sunset) <= 45)) &&
         TOGGLES.every(([k]) => !need[k] || r[k])
@@ -54,6 +56,7 @@ export default function BeachFinder({ rows, regions }) {
   useEffect(() => setShown(PAGE), [list]);
   const mapPoints = useMemo(() => list.map((r) => ({ slug: r.slug, name: r.name, lat: r.lat, lng: r.lng, kind: r.dogsListed ? 'season' : 'ok', sub: r.town, href: `/beaches/${r.slug}/` })), [list]);
   const dogLabel = (r) => {
+    if (r.noAccess) return ['No access to the sand', 'bg-coral-100 text-atlantic-950'];
     if (!r.dogsListed) return ['Dogs welcome', 'bg-seaglass-100 text-seaglass-600'];
     if (r.dogsLeads) return ['Dogs on leads in season', 'bg-coral-100 text-coral-700'];
     if (r.dogsAllYear) return ['No dogs', 'bg-coral-100 text-coral-700'];

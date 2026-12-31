@@ -1,0 +1,95 @@
+{
+  "slug": "rosemullion-beach",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "This is the long shingle shore on the south side of Rosemullion Head, around Prisk Cove, just outside the mouth of the Helford. Come for rock pools and a walk, not for sand."
+  ],
+  "expect": [
+    {
+      "title": "Seaweed and pools",
+      "text": "Low tide uncovers part of a reef along the side of the headland. The sheltered corner there is thick with different seaweeds.",
+      "source": 1
+    },
+    {
+      "title": "Two wrecks",
+      "text": "The Endeavour went down at the foot of the headland in 1804 and the Alma in 1895.",
+      "source": 0
+    },
+    {
+      "title": "Birds",
+      "text": "Watch for oystercatchers along the shore and stonechats in the scrub.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Getting down",
+      "text": "From the headland, cross two stiles and keep to the hedge on the sea side until you see the way onto the beach.",
+      "source": 0
+    },
+    {
+      "label": "Parking",
+      "text": "A public car park by Mawnan church is about 400 m away in a straight line.",
+      "source": 2
+    },
+    {
+      "label": "Tide",
+      "text": "There is shingle at any state of the tide, but you need low water for the pools.",
+      "source": 1
+    },
+    {
+      "label": "Facilities",
+      "text": "No toilets, café or lifeguards are mapped here.",
+      "source": 2
+    },
+    {
+      "label": "Dogs",
+      "text": "No council dog restriction is listed here. Privately owned beaches can set their own rules, so read any signs when you arrive. Cattle sometimes graze down to the beach, so keep a lead handy.",
+      "source": 3
+    }
+  ],
+  "week": {
+    "slot": "Low tide on a walk round the head",
+    "text": "Start at the church, do the headland, then spend an hour among the rocks.",
+    "pairWith": [
+      {
+        "kind": "attraction",
+        "slug": "glendurgan",
+        "why": "A garden to add afterwards."
+      },
+      {
+        "kind": "beach",
+        "slug": "maenporth-beach",
+        "why": "Sand and an easier approach to the north."
+      },
+      {
+        "kind": "town",
+        "slug": "mawnan-smith",
+        "why": "The village inland, for food."
+      }
+    ]
+  },
+  "tips": [
+    "In spring, look for bluebells under the trees on the way round."
+  ],
+  "sources": [
+    {
+      "label": "South West Coast Path – Rosemullion Head walk",
+      "url": "https://www.southwestcoastpath.org.uk/walksdb/210/printable/"
+    },
+    {
+      "label": "iWalk Cornwall – Mawnan walk",
+      "url": "https://www.iwalkcornwall.co.uk/walk/mawnan?Mode=map"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/1425972153",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    }
+  ]
+}

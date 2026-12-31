@@ -1,0 +1,87 @@
+{
+  "slug": "polpero-beach",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "This is Polperro's own little beach, just outside the harbour mouth. It only shows when the tide goes out and it is more shingle than sand, so treat it as part of a visit to the village.",
+    "What it does have is a cave, Willy Wilcox's, which smugglers are believed to have used."
+  ],
+  "expect": [
+    {
+      "title": "Smugglers' tales",
+      "text": "One story has a tunnel running under the village to the back of the cave.",
+      "source": 0
+    },
+    {
+      "title": "A pool to swim in",
+      "text": "There is a man-made tidal pool at the foot of Chapel Cliff, on the right as you look out of the harbour, where generations of local people learned to swim.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Tide",
+      "text": "No tide out, no beach. Look at the times before you promise anyone a dig.",
+      "source": 0
+    },
+    {
+      "label": "Parking",
+      "text": "Don't try to drive into the village. Use the large car park at the top and walk down.",
+      "source": 0
+    },
+    {
+      "label": "Toilets and food",
+      "text": "Public toilets are mapped by the beach, with five cafés or kiosks within 300 m.",
+      "source": 1
+    },
+    {
+      "label": "Lifeguards",
+      "text": "None are listed here.",
+      "source": 1
+    },
+    {
+      "label": "Dogs",
+      "text": "No council dog restriction is listed here. Privately owned beaches can set their own rules, so read any signs when you arrive.",
+      "source": 2
+    }
+  ],
+  "week": {
+    "slot": "Low tide on a Polperro day",
+    "text": "See the harbour and the museum, then the cave, then find some lunch.",
+    "pairWith": [
+      {
+        "kind": "town",
+        "slug": "polperro",
+        "why": "The village is the main event."
+      },
+      {
+        "kind": "attraction",
+        "slug": "polperro-harbour-heritage-museum",
+        "why": "For the smuggling and fishing story."
+      },
+      {
+        "kind": "beach",
+        "slug": "talland-sand",
+        "why": "For a proper beach stop, along the coast path to the east."
+      }
+    ]
+  },
+  "tips": [
+    "Take a torch for the cave, and only go in while the tide is falling."
+  ],
+  "sources": [
+    {
+      "label": "Visit Cornwall – Polperro",
+      "url": "https://www.visitcornwall.com/places/polperro"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/59039760",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    }
+  ]
+}

@@ -69,7 +69,7 @@ export default function Home() {
                 <a href="#today" className="inline-flex h-14 items-center rounded-full bg-atlantic-950/45 px-7 text-lg font-semibold text-white no-underline hover:bg-atlantic-950/80 hover:text-white">Find today’s beach</a>
               </div>
             </div>
-            <TodayPanel rows={rows.map(({ f, dog }) => ({ f, dog }))} />
+            <TodayPanel rows={rows.filter((r) => !r.no).map(({ f, dog }) => ({ f, dog }))} />
           </div>
         </div>
         <Waves fill="#15385a" />

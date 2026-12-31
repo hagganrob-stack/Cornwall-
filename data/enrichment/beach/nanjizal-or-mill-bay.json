@@ -1,0 +1,98 @@
+{
+  "slug": "nanjizal-or-mill-bay",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Nanjizal is the bay round the corner from Land's End that you can only reach on foot. What you find changes: storms move the sand in and out, so one year there is pale sand and another the cove is all boulders.",
+    "Most people come for the tall slit in the rock on the left of the beach, Zawn Pyg, better known as the Song of the Sea."
+  ],
+  "expect": [
+    {
+      "title": "The Song of the Sea",
+      "text": "A gully down the left-hand edge of the cove runs into a narrow archway in the rock.",
+      "source": 0
+    },
+    {
+      "title": "Pools and caves",
+      "text": "There are rock pools among the boulders and caves in the cliffs behind.",
+      "source": 1
+    },
+    {
+      "title": "Why it is also Mill Bay",
+      "text": "A waterwheel here once drove a stamping mill, which crushed ore from the mines.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Getting there",
+      "text": "There is no road access. Walk the coast path from Land's End or Porthgwarra; expect rocky ground and plenty of up and down.",
+      "source": 1
+    },
+    {
+      "label": "Parking",
+      "text": "Land's End is the nearest mapped car park, about 1.7 km away in a straight line and further on the winding path.",
+      "source": 2
+    },
+    {
+      "label": "No facilities",
+      "text": "No toilets, café or lifeguards are mapped at the beach. If someone is hurt, help is a long way off.",
+      "source": 2
+    },
+    {
+      "label": "Don't bank on sand",
+      "text": "If you are walking out with small children who want to dig, have another beach in mind in case it is a boulder year.",
+      "source": 0
+    },
+    {
+      "label": "Dogs",
+      "text": "No council dog restriction is listed here. Privately owned beaches can set their own rules, so read any signs when you arrive.",
+      "source": 3
+    }
+  ],
+  "week": {
+    "slot": "A settled day with a whole morning free",
+    "text": "The walk is as much of the day as the beach. Aim to be there around low tide, when more of the cove is uncovered.",
+    "pairWith": [
+      {
+        "kind": "attraction",
+        "slug": "lands-end",
+        "why": "The usual starting point, with facilities to use before you set off."
+      },
+      {
+        "kind": "beach",
+        "slug": "porthgwarra",
+        "why": "A small cove at the other end of the walk."
+      },
+      {
+        "kind": "beach",
+        "slug": "sennen-cove",
+        "why": "Reliable sand if Nanjizal turns out to be all rock."
+      }
+    ]
+  },
+  "tips": [
+    "Wear proper walking shoes rather than flip-flops, for the path and for the boulders.",
+    "Carry water and snacks for the walk both ways."
+  ],
+  "sources": [
+    {
+      "label": "iWalk Cornwall – Nanjizal beach",
+      "url": "https://www.iwalkcornwall.co.uk/walks/beach/nanjizal"
+    },
+    {
+      "label": "Wikipedia – Nanjizal",
+      "url": "https://en.wikipedia.org/wiki/Nanjizal",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/111574522",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    }
+  ]
+}

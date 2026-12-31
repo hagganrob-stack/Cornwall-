@@ -1,0 +1,102 @@
+{
+  "slug": "the-gannel",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "The Gannel is the tidal river between Newquay and Crantock. At low tide it empties to leave a wide floor of sand you can walk on; at high tide the same place is a river, and the footbridges are under it.",
+    "That makes it a lovely flat walk and a poor place to lose track of time."
+  ],
+  "expect": [
+    {
+      "title": "Birds and fish",
+      "text": "Little egrets and other waders feed here, and salmon and sea trout pass through. It is part of a Marine Conservation Zone.",
+      "source": 0
+    },
+    {
+      "title": "Ships up the river",
+      "text": "Schooners and barges once came up on the tide to Trevemper Bridge with coal, timber and sand, until mine waste silted the channel.",
+      "source": 2
+    },
+    {
+      "title": "The Gannel Crake",
+      "text": "Local legend tells of a strange wailing cry heard along the river.",
+      "source": 1
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Tide times come first",
+      "text": "The foot crossings can be used for about two hours each side of low tide. After that the bridges go under.",
+      "source": 0
+    },
+    {
+      "label": "The path floods as well",
+      "text": "The riverside footpath is covered at high tide, so plan the whole walk, not just the crossing.",
+      "source": 2
+    },
+    {
+      "label": "Crossing in summer",
+      "text": "There is a seasonal bridge and ferry at the Fern Pit, near the mouth. Check it is running before you depend on it.",
+      "source": 0
+    },
+    {
+      "label": "Parking",
+      "text": "A public car park is mapped next to the sand, with toilets about 300 m away and three cafés or kiosks within 300 m.",
+      "source": 3
+    },
+    {
+      "label": "Dogs",
+      "text": "No council dog restriction is listed here. Privately owned beaches can set their own rules, so read any signs when you arrive.",
+      "source": 4
+    }
+  ],
+  "week": {
+    "slot": "A falling tide on a calm day",
+    "text": "Walk down the river towards Crantock Beach and be back on dry ground before it turns.",
+    "pairWith": [
+      {
+        "kind": "town",
+        "slug": "crantock",
+        "why": "The village on the far side."
+      },
+      {
+        "kind": "beach",
+        "slug": "fistral-beach",
+        "why": "Surf, over the hill in Newquay."
+      },
+      {
+        "kind": "attraction",
+        "slug": "trenance-gardens",
+        "why": "Near the top of the estuary."
+      }
+    ]
+  },
+  "tips": [
+    "Old shoes are a good idea. There are channels to cross even at low water.",
+    "Quiet water makes this popular with kayakers, but go out with someone who knows the tides."
+  ],
+  "sources": [
+    {
+      "label": "Visit Newquay – The Gannel",
+      "url": "https://www.visitnewquay.org/explore/the-gannel"
+    },
+    {
+      "label": "Wikipedia – River Gannel",
+      "url": "https://en.wikipedia.org/wiki/River_Gannel",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "iWalk Cornwall – Crantock and Gannel walk",
+      "url": "https://www.iwalkcornwall.co.uk/walk/crantock_and_gannel?Mode=map"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/65411461",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    }
+  ]
+}

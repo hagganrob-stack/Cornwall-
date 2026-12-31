@@ -1,0 +1,86 @@
+{
+  "slug": "perhaver-beach",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "This is the main stretch of sand at Gorran Haven, right in front of the village, with Little Perhaver just round the rocks. It is one of the easier beaches on this coast to use: you can walk straight on from the road by the slipway.",
+    "It looks out east over a sheltered bay, which helps when the wind is in the west."
+  ],
+  "expect": [
+    {
+      "title": "A proper village beach",
+      "text": "There is a good width of sand, with a café, a shop and toilets close by.",
+      "source": 1
+    },
+    {
+      "title": "More sand at low tide",
+      "text": "As the sea drops, the beach joins up with the quieter one to the north.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Getting onto the sand",
+      "text": "The large slipway makes this a realistic choice with a pushchair or a lot of kit.",
+      "source": 1
+    },
+    {
+      "label": "Parking",
+      "text": "The village car park is about 200 m away in a straight line.",
+      "source": 2
+    },
+    {
+      "label": "Lifeguards",
+      "text": "No lifeguards are listed here.",
+      "source": 2
+    },
+    {
+      "label": "Dogs",
+      "text": "No council dog restriction is listed here. Privately owned beaches can set their own rules, so read any signs when you arrive.",
+      "source": 3
+    }
+  ],
+  "week": {
+    "slot": "A first family beach day",
+    "text": "Everything is close together, so it suits a day when you don't want to plan much.",
+    "pairWith": [
+      {
+        "kind": "beach",
+        "slug": "little-perhaver-beach",
+        "why": "A few steps away when this one fills up."
+      },
+      {
+        "kind": "town",
+        "slug": "mevagissey",
+        "why": "For the harbour and more places to eat."
+      },
+      {
+        "kind": "beach",
+        "slug": "hemmick-beach",
+        "why": "A quieter cove on the far side of the Dodman."
+      }
+    ]
+  },
+  "tips": [
+    "Arrive early in the school holidays: this is the popular half of the village sands."
+  ],
+  "sources": [
+    {
+      "label": "iWalk Cornwall – Gorran Haven beaches",
+      "url": "https://www.iwalkcornwall.co.uk/walks/beach/gorran_haven"
+    },
+    {
+      "label": "Fal River – Gorran Haven beach",
+      "url": "https://www.falriver.co.uk/things-to-do/beaches/Gorran-Haven"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/56228133",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    }
+  ]
+}

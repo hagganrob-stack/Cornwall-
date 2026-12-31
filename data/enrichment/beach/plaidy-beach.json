@@ -1,0 +1,86 @@
+{
+  "slug": "plaidy-beach",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Plaidy is the sandy beach on the eastern edge of Looe, below the houses and one along from Millendreath. There is no long walk in and no great drama to it, just an ordinary local beach within reach of the town."
+  ],
+  "expect": [
+    {
+      "title": "The novelist's beach",
+      "text": "Eleanor Hibbert lived close by in the Second World War and borrowed the name for her books as Jean Plaidy.",
+      "source": 0
+    },
+    {
+      "title": "Between two others",
+      "text": "At low tide the shore links Millendreath to Plaidy and on to East Looe.",
+      "source": 1
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Watch the tide on the shore walk",
+      "text": "The sea can cut you off between beaches. If in doubt, go back by road.",
+      "source": 1
+    },
+    {
+      "label": "Parking and toilets",
+      "text": "The nearest public car park is about 320 m away and toilets about 200 m, both in a straight line. One café or kiosk is mapped within 300 m.",
+      "source": 2
+    },
+    {
+      "label": "Lifeguards",
+      "text": "No lifeguards are listed here.",
+      "source": 2
+    },
+    {
+      "label": "Dogs",
+      "text": "No council dog restriction is listed here. Privately owned beaches can set their own rules, so read any signs when you arrive.",
+      "source": 3
+    }
+  ],
+  "week": {
+    "slot": "A change from the town beach",
+    "text": "An easy one to try when East Looe is full.",
+    "pairWith": [
+      {
+        "kind": "beach",
+        "slug": "millendreath-beach",
+        "why": "More facilities, just next door."
+      },
+      {
+        "kind": "beach",
+        "slug": "east-looe-beach",
+        "why": "The busy town beach."
+      },
+      {
+        "kind": "town",
+        "slug": "looe",
+        "why": "For food and the harbour."
+      }
+    ]
+  },
+  "tips": [
+    "Take a Jean Plaidy paperback for the beach bag."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – Plaidy, Cornwall",
+      "url": "https://en.wikipedia.org/wiki/Plaidy,_Cornwall",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "iWalk Cornwall – Seaton to Millendreath walk",
+      "url": "https://www.iwalkcornwall.co.uk/walk/seaton_to_millendreath?Mode=map"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/59468451",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    }
+  ]
+}

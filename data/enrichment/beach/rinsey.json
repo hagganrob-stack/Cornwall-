@@ -1,0 +1,92 @@
+{
+  "slug": "rinsey",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Rinsey Cove, or Porthcew, sits below the old engine house of Wheal Prosper between Praa Sands and Porthleven. In a calm summer it has fine pale sand. After winter storms it can be nothing but smooth granite boulders.",
+    "The mine and the headland are as good a reason to come as the beach, which is just as well, because swimming here isn't recommended."
+  ],
+  "expect": [
+    {
+      "title": "Wheal Prosper",
+      "text": "The mine opened in 1860 and had closed by 1866. The engine house was later used to film a sequel to Poldark.",
+      "source": 1
+    },
+    {
+      "title": "Wildlife on the head",
+      "text": "The headland is known for butterflies, with 23 species recorded, and for its breeding kittiwakes.",
+      "source": 1
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Don't plan to swim",
+      "text": "Currents around Rinsey Head are very strong, above all at low water.",
+      "source": 0
+    },
+    {
+      "label": "Getting down",
+      "text": "A steep path drops from near the engine house. Loose rock makes it hazardous, so wear proper shoes.",
+      "source": 1
+    },
+    {
+      "label": "Tide",
+      "text": "High tide covers nearly all of it, and you can be cut off. Go down as the sea is falling.",
+      "source": 1
+    },
+    {
+      "label": "Parking",
+      "text": "The nearest public car park on the map is about 190 m away in a straight line.",
+      "source": 2
+    },
+    {
+      "label": "Dogs",
+      "text": "No council dog restriction is listed here. Privately owned beaches can set their own rules, so read any signs when you arrive.",
+      "source": 3
+    }
+  ],
+  "week": {
+    "slot": "Late afternoon on the cliffs",
+    "text": "Walk out to the engine house, look at the cove, and only go down if the tide and the path both suit.",
+    "pairWith": [
+      {
+        "kind": "beach",
+        "slug": "praa-sands",
+        "why": "For the swim you didn't have here."
+      },
+      {
+        "kind": "town",
+        "slug": "porthleven",
+        "why": "Along the coast path to the east."
+      },
+      {
+        "kind": "attraction",
+        "slug": "national-trust-godolphin",
+        "why": "An old house and estate inland."
+      }
+    ]
+  },
+  "tips": [
+    "There is an old mine tunnel in a cave at the foot of the cliff. Leave it alone.",
+    "Come in calm summer weather if you hope to find sand rather than boulders."
+  ],
+  "sources": [
+    {
+      "label": "iWalk Cornwall – Porthcew (Rinsey Cove)",
+      "url": "https://www.iwalkcornwall.co.uk/walks/beach/porthcew"
+    },
+    {
+      "label": "South West Coast Path – Rinsey Head walk",
+      "url": "https://www.southwestcoastpath.org.uk/walksdb/272/printable/"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/232389004",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    }
+  ]
+}

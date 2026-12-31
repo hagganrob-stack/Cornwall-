@@ -1,0 +1,85 @@
+{
+  "slug": "compass-cove",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Compass Cove is a pebble beach under the cliffs just south of Bude, below the old lookout tower on Compass Point. It is close to town and much rougher than the sands at Summerleaze, and climbers are among the people who use it."
+  ],
+  "expect": [
+    {
+      "title": "The tower above",
+      "text": "Locally it is the Pepper Pot. The Acland family had it built in 1840, and it has since been moved back from the crumbling edge, most recently in 2024.",
+      "source": 1
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Getting down",
+      "text": "From the tower, walk south on the coast path and look for a path down to the pebbles at the southern end of the bay. Don't try the ridge below the tower, where part of the rock has collapsed.",
+      "source": 0
+    },
+    {
+      "label": "Round from Bude",
+      "text": "You can also walk round the point from the beach to the north, but only at low tide. Use the path to come back if there is any doubt.",
+      "source": 0
+    },
+    {
+      "label": "Parking",
+      "text": "The nearest public car park on the map is about 650 m away in a straight line.",
+      "source": 2
+    },
+    {
+      "label": "Facilities",
+      "text": "No toilets, café or lifeguards are mapped here. For a swim, use Summerleaze.",
+      "source": 2
+    },
+    {
+      "label": "Dogs",
+      "text": "No council dog restriction is listed here. Privately owned beaches can set their own rules, so read any signs when you arrive.",
+      "source": 3
+    }
+  ],
+  "week": {
+    "slot": "A cliff walk from the canal",
+    "text": "Go up to the tower for the view and drop to the beach only if the tide is well out.",
+    "pairWith": [
+      {
+        "kind": "attraction",
+        "slug": "compass-point",
+        "why": "The tower and the view."
+      },
+      {
+        "kind": "beach",
+        "slug": "summerleaze-beach",
+        "why": "Sand, lifeguards in season and the sea pool."
+      },
+      {
+        "kind": "town",
+        "slug": "bude",
+        "why": "For the canal and something to eat."
+      }
+    ]
+  },
+  "tips": [
+    "Keep away from the foot of the cliffs. This coast is still crumbling."
+  ],
+  "sources": [
+    {
+      "label": "UKClimbing – Compass Point",
+      "url": "https://www.ukclimbing.com/logbook/crag.php?id=317"
+    },
+    {
+      "label": "iWalk Cornwall – Widemouth to Bude walk",
+      "url": "https://www.iwalkcornwall.co.uk/walk/widemouth_to_bude?Mode=map"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/9660778332",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    }
+  ]
+}

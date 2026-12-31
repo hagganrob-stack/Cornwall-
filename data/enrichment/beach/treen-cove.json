@@ -1,0 +1,73 @@
+{
+  "slug": "treen-cove",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Treen Cove lies under the cliffs beside Gurnard's Head, and there is no path to the sand. Getting onto it means climbing down bare rock from Lean Point with one eye on the tide, so for most people this is a place to admire from the coast path.",
+    "It is also called Gurnard's Head Beach. Don't mix it up with the other Treen, near Porthcurno on the south coast."
+  ],
+  "expect": [
+    {
+      "title": "What the tide does",
+      "text": "There is sand for much of the tide. At high water it has gone and you are looking at rocks below tall cliffs.",
+      "source": 0
+    },
+    {
+      "title": "Two coves, one headland",
+      "text": "Lean Point splits Treen Cove from its neighbour, Rose-an-Hale Cove.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Access is a climb",
+      "text": "The only way down is over the rocks from the point, and it only works once the tide is part of the way out. Don't try it with children, dogs or anything to carry.",
+      "source": 0
+    },
+    {
+      "label": "Cut-off danger",
+      "text": "The rising sea closes the route behind you.",
+      "source": 0
+    },
+    {
+      "label": "No help at hand",
+      "text": "No lifeguards are mapped here, and the nearest public car park is about 670 m away in a straight line.",
+      "source": 1
+    }
+  ],
+  "week": {
+    "slot": "A walk to Gurnard's Head",
+    "text": "Go for the headland and look down on the cove as you pass.",
+    "pairWith": [
+      {
+        "kind": "town",
+        "slug": "zennor",
+        "why": "The village to walk from or finish at."
+      },
+      {
+        "kind": "attraction",
+        "slug": "men-an-tol",
+        "why": "The holed stone, inland on the moor."
+      },
+      {
+        "kind": "town",
+        "slug": "st-ives",
+        "why": "For beaches you can simply walk onto."
+      }
+    ]
+  },
+  "tips": [
+    "If you are after a swim on this coast, choose a beach with lifeguards and steps instead."
+  ],
+  "sources": [
+    {
+      "label": "iWalk Cornwall – Treen Cove",
+      "url": "https://www.iwalkcornwall.co.uk/walks/beach/treen_cove"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/804873045",
+      "licence": "ODbL"
+    }
+  ]
+}

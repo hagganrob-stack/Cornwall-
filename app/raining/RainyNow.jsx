@@ -28,6 +28,8 @@ export default function RainyNow({ towns }) {
   const [kids, setKids] = useState(false);
   const [geo, setGeo] = useState('');
   useEffect(() => { const f = () => setClock({ iso: todayISO(), min: minuteNow() }); f(); const id = setInterval(f, 60000); return () => clearInterval(id); }, []);
+  // Town pages link here as /raining/#bude
+  useEffect(() => { const h = window.location.hash.slice(1); if (towns.some((x) => x.slug === h)) setPick(h); }, [towns]);
   const base = pick || week.base || 'truro';
   const home = places?.find((p) => p.k === 'w' && p.s === base);
   const size = useMemo(() => (places || []).filter((p) => p.i != null).length, [places]);

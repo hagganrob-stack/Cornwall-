@@ -1,0 +1,87 @@
+{
+  "slug": "shorthorn-beach",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Shorthorn is the middle part of the long beach at Carlyon Bay, with Crinnis on one side and Polgaver on the other. The three used to be separate and now run together.",
+    "There was no beach here at high tide before the nineteenth century. What you walk on is mineral waste that came down the Sandy River, which is why it feels coarse and gritty."
+  ],
+  "expect": [
+    {
+      "title": "Sharp sand",
+      "text": "The quartz grains are large and hard on bare feet. Wear something on yours.",
+      "source": 0
+    },
+    {
+      "title": "Plenty of length",
+      "text": "The mapped beach is more than 600 m long, before you count its neighbours.",
+      "source": 1
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Hidden drops in the water",
+      "text": "The sea piles this coarse sand up into steep steps that you can't see from the surface. They catch paddlers out, so stay close to children and feel your way in.",
+      "source": 0
+    },
+    {
+      "label": "Getting there",
+      "text": "The path down from the road is at the Crinnis end; walk along the beach from there.",
+      "source": 0
+    },
+    {
+      "label": "Parking",
+      "text": "The nearest public car park on the map is a little over 600 m away in a straight line.",
+      "source": 1
+    },
+    {
+      "label": "Facilities",
+      "text": "No toilets, café or lifeguards are mapped on this stretch.",
+      "source": 1
+    },
+    {
+      "label": "Dogs",
+      "text": "No council dog restriction is listed here. Privately owned beaches can set their own rules, so read any signs when you arrive.",
+      "source": 2
+    }
+  ],
+  "week": {
+    "slot": "A long walk on the flat",
+    "text": "Better for stretching your legs than for a first paddle with toddlers.",
+    "pairWith": [
+      {
+        "kind": "beach",
+        "slug": "crinnis-beach",
+        "why": "Where you come down to the sand."
+      },
+      {
+        "kind": "attraction",
+        "slug": "eden-project",
+        "why": "A short drive inland."
+      },
+      {
+        "kind": "attraction",
+        "slug": "pinetum-gardens",
+        "why": "A quieter garden visit nearby."
+      }
+    ]
+  },
+  "tips": [
+    "If you have little ones who want to splash about, choose a beach with a gentler slope instead."
+  ],
+  "sources": [
+    {
+      "label": "iWalk Cornwall – Carlyon Bay",
+      "url": "https://www.iwalkcornwall.co.uk/walks/beach/carlyon_bay"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/99855075",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    }
+  ]
+}

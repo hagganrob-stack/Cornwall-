@@ -1,0 +1,93 @@
+{
+  "slug": "pedn-vounder",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Pedn Vounder is the pale tidal beach under Treen Cliff that turns up in so many photographs, with the Logan Rock headland beside it. In August 2025 the National Trust closed the path down to it, so plan to see it from the cliff path rather than from the sand.",
+    "The view is the good part anyway. As the tide drops, the sandbar shows up clearly from above, and Porthcurno just along the coast gives you a beach you can get onto."
+  ],
+  "expect": [
+    {
+      "title": "A view, not a beach day",
+      "text": "The cliff path between Porthcurno and Treen looks right down on the sand. The view changes a lot between high and low tide.",
+      "source": 2
+    },
+    {
+      "title": "Poldark country",
+      "text": "The BBC series was filmed here. Visitor numbers have shot up in recent years, helped along by social media.",
+      "source": 1
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Access is closed",
+      "text": "The cliff path has worn away and become unstable. It has steep drops and finishes in a near-vertical climb of about six metres. The closure was called temporary, but no reopening date was found, so check the local signs and do as they say.",
+      "source": 0
+    },
+    {
+      "label": "Dangerous water",
+      "text": "Warning signs mention rip currents, and the emergency services have been called to serious incidents here again and again.",
+      "source": 0
+    },
+    {
+      "label": "Don't try the shoreline from Porthcurno",
+      "text": "It has been possible to walk round at the very lowest tides, but the gap is short, and with the cliff path shut there is no dependable way off if the sea comes in behind you.",
+      "source": 2
+    },
+    {
+      "label": "Naturists",
+      "text": "It has long been an unofficial naturist beach.",
+      "source": 2
+    },
+    {
+      "label": "Parking",
+      "text": "The nearest car park on the map is about 600 m away in a straight line. Porthcurno has its own.",
+      "source": 3
+    }
+  ],
+  "week": {
+    "slot": "An hour on the cliffs near low tide",
+    "text": "Walk over from Porthcurno for the view, carry on to the Logan Rock headland, then go back to Porthcurno for time on the sand.",
+    "pairWith": [
+      {
+        "kind": "beach",
+        "slug": "porthcurno",
+        "why": "The beach visitors are being asked to use instead."
+      },
+      {
+        "kind": "attraction",
+        "slug": "logan-rock",
+        "why": "On the headland next door."
+      },
+      {
+        "kind": "attraction",
+        "slug": "the-minack-theatre",
+        "why": "On the cliffs the other side of Porthcurno."
+      }
+    ]
+  },
+  "tips": [
+    "Keep well back from the edge when you take a photo. This is the same cliff that is falling away.",
+    "If you are set on sand that day, start at Porthcurno and treat this as the walk afterwards."
+  ],
+  "sources": [
+    {
+      "label": "Time Out – access to Pedn Vounder closed",
+      "url": "https://www.timeout.com/uk/news/access-to-one-of-the-most-beautiful-beaches-in-britain-has-been-restricted-081825"
+    },
+    {
+      "label": "Countryfile – Pedn Vounder beach access closed (August 2025)",
+      "url": "https://www.countryfile.com/news/national-trust-closes-pedn-vounder-beach-access"
+    },
+    {
+      "label": "Wikipedia – Pedn Vounder",
+      "url": "https://en.wikipedia.org/wiki/Pedn_Vounder",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/180210918",
+      "licence": "ODbL"
+    }
+  ]
+}

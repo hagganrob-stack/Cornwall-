@@ -1,0 +1,68 @@
+{
+  "slug": "pepper-cove",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Pepper Cove is a narrow slot in the cliffs just south of Treyarnon. It got its name when pepper was heavily taxed: boats could slip in here, out of sight from the sea, and unload on the sand.",
+    "Today it is somewhere to look into from the coast path, not a beach to visit."
+  ],
+  "expect": [
+    {
+      "title": "A smugglers' inlet",
+      "text": "Once a boat was inside, the walls hid it, and the gently sloping sand made it easy to run ashore. Wine Cove, next door, probably got its name the same way.",
+      "source": 1
+    },
+    {
+      "title": "Three forts in a row",
+      "text": "The headlands around Pepper and Wine coves were ringed with ramparts in the Iron Age, possibly as three separate forts.",
+      "source": 1
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "No access from the path",
+      "text": "These coves can't be reached from the coast path, and the cliffs around them are unstable.",
+      "source": 0
+    },
+    {
+      "label": "On the path",
+      "text": "Wooden fences line the route at the cove. Stay between them, and keep children and dogs close.",
+      "source": 1
+    }
+  ],
+  "week": {
+    "slot": "A short stroll from Treyarnon",
+    "text": "Walk down the coast path, look for the banks of the old forts, then go back for a swim.",
+    "pairWith": [
+      {
+        "kind": "beach",
+        "slug": "treyarnon-beach",
+        "why": "Where to go for sand and sea."
+      },
+      {
+        "kind": "beach",
+        "slug": "fox-cove",
+        "why": "Further along the path, with a 1969 shipwreck to its name."
+      },
+      {
+        "kind": "beach",
+        "slug": "constantine-bay",
+        "why": "The bigger beach beyond Treyarnon."
+      }
+    ]
+  },
+  "tips": [
+    "The ramparts are easier to pick out when the sun is low and the shadows are long."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – Treyarnon",
+      "url": "https://en.wikipedia.org/wiki/Treyarnon",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "iWalk Cornwall – Porthcothan to Harlyn walk",
+      "url": "https://www.iwalkcornwall.co.uk/walk/porthcothan_to_harlyn_bus?Mode=map"
+    }
+  ]
+}

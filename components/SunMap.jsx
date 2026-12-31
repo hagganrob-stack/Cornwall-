@@ -33,7 +33,7 @@ export default function SunMap({ rows, labels }) {
   const [active, setActive] = useState(null);
   const [playing, setPlaying] = useState(false);
   const wrap = useRef(null);
-  // Live wind: the average of the ten forecast points for this hour, used until someone picks a direction.
+  // Live wind: the average of the forecast points for this hour, used until someone picks a direction.
   const weather = useWeather();
   const live = useMemo(() => {
     if (!weather) return null;
@@ -72,9 +72,9 @@ export default function SunMap({ rows, labels }) {
     return () => cancelAnimationFrame(id);
   }, [playing]); // eslint-disable-line react-hooks/exhaustive-deps
 
-  const lit = useMemo(() => rows.map((r) => (lens === 'sun' ? facesSun(r.f, sun) : lens === 'wind' ? sheltered(r.f, wind) : !inMonth(r.dog, month))), [rows, lens, sun, wind, month]);
+  const lit = useMemo(() => rows.map((r) => (r.no && lens !== 'dogs' && lens !== 'dog' ? false : lens === 'sun' ? facesSun(r.f, sun) : lens === 'wind' ? sheltered(r.f, wind) : !inMonth(r.dog, month))), [rows, lens, sun, wind, month]);
   const on = rows.filter((_, i) => lit[i]);
-  const picks = on.filter((r) => r.img).slice(0, 4);
+  const picks = on.filter((r) => r.img && !r.no && !r.care).slice(0, 4);
   const t = lens === 'sun' ? Math.max(0, Math.min(1, (sun.alt - 1) / 11)) : 1;
   const rad = (sun.az * Math.PI) / 180;
   const sx = W / 2 + 560 * Math.sin(rad), sy = 570 - 460 * Math.cos(rad);
@@ -133,7 +133,7 @@ export default function SunMap({ rows, labels }) {
                     <button key={c} type="button" role="radio" aria-checked={wind === i * 45} onClick={() => setWind(i * 45)} className={`h-11 rounded-xl text-[15px] font-semibold ${wind === i * 45 ? 'bg-seaglass-300 text-atlantic-950' : 'bg-white/12 hover:bg-white/22'}`}>{c.split('-').map((x) => x[0].toUpperCase() + (c.includes('-') ? '' : x.slice(1))).join('')}</button>
                   ))}
                 </div>
-                {live ? <p className="mt-3 text-[14px] text-white/80"><MetCredit className="text-inherit hover:text-white" />, <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener" target="_blank" className="text-inherit hover:text-white">CC BY 4.0</a>. Averaged across ten places.</p> : <p className="mt-3 text-[14px] text-white/80">Check today’s on the <a href="https://www.metoffice.gov.uk/weather/forecast/gbumumz5g" rel="noopener" target="_blank" className="text-inherit hover:text-white">Met Office forecast</a>.</p>}
+                {live ? <p className="mt-3 text-[14px] text-white/80"><MetCredit className="text-inherit hover:text-white" />, <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener" target="_blank" className="text-inherit hover:text-white">CC BY 4.0</a>. Averaged across Cornwall.</p> : <p className="mt-3 text-[14px] text-white/80">Check today’s on the <a href="https://www.metoffice.gov.uk/weather/forecast/gbumumz5g" rel="noopener" target="_blank" className="text-inherit hover:text-white">Met Office forecast</a>.</p>}
               </div>
             ) : (
               <div className="mt-4">

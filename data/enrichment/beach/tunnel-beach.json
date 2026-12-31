@@ -1,0 +1,81 @@
+{
+  "slug": "tunnel-beach",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Tunnel Beach is the rocky bit of Falmouth seafront between Castle Beach and Gyllyngvase, reached by a spiral staircase opposite the Princess Pavilion. In the 1800s it was one family's private beach. Now anyone can use it."
+  ],
+  "expect": [
+    {
+      "title": "Rock pools",
+      "text": "This is what it is for. Low tide leaves pools among scattered rocks, in a part of the seafront that many visitors miss.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Low tide only",
+      "text": "There is no beach to get onto when the sea is in. Check the times, and be back at the stairs before it returns.",
+      "source": 0
+    },
+    {
+      "label": "Getting down",
+      "text": "The way down is by spiral stairs, so leave the pushchair behind.",
+      "source": 0
+    },
+    {
+      "label": "Parking and toilets",
+      "text": "A public car park is mapped about 200 m away in a straight line and toilets are at the beach.",
+      "source": 1
+    },
+    {
+      "label": "Lifeguards",
+      "text": "None are listed here.",
+      "source": 1
+    },
+    {
+      "label": "Dogs",
+      "text": "Dogs aren't allowed during the daytime in the height of summer. Check the sign for the current dates and hours.",
+      "source": 2
+    }
+  ],
+  "week": {
+    "slot": "An hour of rock pooling",
+    "text": "Pair it with a sandier beach, because nobody will want to sunbathe on these rocks.",
+    "pairWith": [
+      {
+        "kind": "beach",
+        "slug": "gyllyngvase-beach",
+        "why": "Sand, a café and more space."
+      },
+      {
+        "kind": "attraction",
+        "slug": "pendennis-castle",
+        "why": "On the headland at the other end of the seafront."
+      },
+      {
+        "kind": "attraction",
+        "slug": "national-maritime-museum-cornwall",
+        "why": "A good second half to the day."
+      }
+    ]
+  },
+  "tips": [
+    "At high tide, use the benches above and watch the ships instead."
+  ],
+  "sources": [
+    {
+      "label": "Falmouth Hotel – beaches within a 30-minute walk",
+      "url": "https://falmouthhotel.co.uk/blog/five-beaches-to-visit-within-a-30-minute-walk/"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/471365539",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    }
+  ]
+}

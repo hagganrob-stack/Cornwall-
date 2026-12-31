@@ -1,0 +1,86 @@
+{
+  "slug": "spit-beach",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Spit Beach is a short strip of sand just west of Par, reached from the coast path. Unlike several of its neighbours it still has some beach at high tide, which makes it an easy one to drop into on a walk between Par and Carlyon Bay."
+  ],
+  "expect": [
+    {
+      "title": "Sand at the top, rock lower down",
+      "text": "The upper beach is sandy. As the tide falls it uncovers a rock shelf with pools in it.",
+      "source": 0
+    },
+    {
+      "title": "A wartime lookout",
+      "text": "A Second World War pillbox still stands on the headland at the left end.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Getting there",
+      "text": "On foot along the coast path, which passes right behind the beach.",
+      "source": 1
+    },
+    {
+      "label": "Parking",
+      "text": "The nearest public car park on the map is about 400 m away in a straight line.",
+      "source": 1
+    },
+    {
+      "label": "After storms",
+      "text": "Expect a thick line of seaweed torn off the rocks. It smells, and it can be slippery.",
+      "source": 0
+    },
+    {
+      "label": "Facilities",
+      "text": "No toilets, café or lifeguards are mapped here.",
+      "source": 1
+    },
+    {
+      "label": "Dogs",
+      "text": "No council dog restriction is listed here. Privately owned beaches can set their own rules, so read any signs when you arrive.",
+      "source": 2
+    }
+  ],
+  "week": {
+    "slot": "An hour on a coast path walk",
+    "text": "It faces south and gets sun in any season, so it works as a winter leg-stretch as well as a summer stop.",
+    "pairWith": [
+      {
+        "kind": "beach",
+        "slug": "par-sands",
+        "why": "Much bigger, for ball games and space."
+      },
+      {
+        "kind": "attraction",
+        "slug": "eden-project",
+        "why": "Close enough to do on the same day."
+      },
+      {
+        "kind": "town",
+        "slug": "charlestown",
+        "why": "Follow the coast west to the old port."
+      }
+    ]
+  },
+  "tips": [
+    "Come at low tide if you want the pools, or at high tide if you only want to sit on sand."
+  ],
+  "sources": [
+    {
+      "label": "iWalk Cornwall – Spit beach",
+      "url": "https://www.iwalkcornwall.co.uk/walks/beach/spit"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/291111300",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    }
+  ]
+}

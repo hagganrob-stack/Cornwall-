@@ -1,0 +1,86 @@
+{
+  "slug": "wherry-town-beach",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Wherry Town is the shingle beach at the western end of Penzance's promenade, on the way to Newlyn. It is a town beach for a paddle, a dog walk out of season or a sit-down between the two harbours.",
+    "Its name comes from the wherries, flat-bottomed boats that brought tin ore ashore here from a mine out in the bay."
+  ],
+  "expect": [
+    {
+      "title": "A mine in the sea",
+      "text": "The mine was reached through a wooden tower offshore. In 1798 a ship broke loose in a storm and flattened it.",
+      "source": 0
+    },
+    {
+      "title": "Skate plaza",
+      "text": "Behind the beach is a skate park for bikes, boards and scooters, open all year to all abilities.",
+      "source": 1
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Stay away in a storm",
+      "text": "Waves pick up stones and throw them over the sea wall, and the seafront may be closed. Take the warnings seriously.",
+      "source": 0
+    },
+    {
+      "label": "Parking and toilets",
+      "text": "A public car park is mapped beside the beach, toilets are close by, and there are five cafés or kiosks within 300 m.",
+      "source": 2
+    },
+    {
+      "label": "Lifeguards",
+      "text": "None are listed here.",
+      "source": 2
+    },
+    {
+      "label": "Dogs",
+      "text": "Dogs aren't allowed during the daytime in the height of summer. Check the sign for the current dates and hours.",
+      "source": 3
+    }
+  ],
+  "week": {
+    "slot": "A stroll between Penzance and Newlyn",
+    "text": "Walk the promenade, stop for a paddle and carry on to the fishing port.",
+    "pairWith": [
+      {
+        "kind": "attraction",
+        "slug": "penzance-promenade",
+        "why": "The walk this beach belongs to."
+      },
+      {
+        "kind": "town",
+        "slug": "newlyn",
+        "why": "The fishing harbour to the west."
+      },
+      {
+        "kind": "attraction",
+        "slug": "penlee-house-gallery-and-museum",
+        "why": "For local painters, a short way inland."
+      }
+    ]
+  },
+  "tips": [
+    "If the children want sand, go round the bay to Marazion or Long Rock instead."
+  ],
+  "sources": [
+    {
+      "label": "iWalk Cornwall – Penzance to Newlyn walk",
+      "url": "https://www.iwalkcornwall.co.uk/walk/penzance_to_newlyn?Mode=map"
+    },
+    {
+      "label": "Penzance Town Council – Wherrytown Skateboard Plaza",
+      "url": "https://www.penzance-tc.gov.uk/wherrytown-skateboard-plaza/"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/1009579600",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    }
+  ]
+}

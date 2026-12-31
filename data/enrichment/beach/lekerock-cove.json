@@ -1,0 +1,72 @@
+{
+  "slug": "lekerock-cove",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Lekerock is a small sandy cove under steep cliffs between Talland Bay and Polperro. Walkers on the coast path are the main people who see it, and most of them look down and keep going."
+  ],
+  "expect": [
+    {
+      "title": "Clear, quiet water",
+      "text": "It is known for its clear water, and the hard approach keeps numbers low.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Getting down",
+      "text": "The way down from the coast path is steep. It isn't suitable for small children or anyone who finds walking difficult.",
+      "source": 0
+    },
+    {
+      "label": "Nothing there",
+      "text": "No toilets, no café and no lifeguards. Bring your own food and water.",
+      "source": 0
+    },
+    {
+      "label": "Parking",
+      "text": "The nearest car park is at Talland Bay.",
+      "source": 0
+    },
+    {
+      "label": "Dogs",
+      "text": "No council dog restriction is listed here. Privately owned beaches can set their own rules, so read any signs when you arrive.",
+      "source": 1
+    }
+  ],
+  "week": {
+    "slot": "On the walk from Talland to Polperro",
+    "text": "Stop if the ground is dry and you feel sure-footed. Otherwise swim at Talland.",
+    "pairWith": [
+      {
+        "kind": "beach",
+        "slug": "talland-sand",
+        "why": "The easier beach, back towards the car park."
+      },
+      {
+        "kind": "town",
+        "slug": "polperro",
+        "why": "The harbour at the end of the walk."
+      },
+      {
+        "kind": "attraction",
+        "slug": "polperro-harbour-heritage-museum",
+        "why": "Smuggling stories from this same stretch of coast."
+      }
+    ]
+  },
+  "tips": [
+    "Look for a second opinion from the top: if you can't see how you would climb back up, don't go down."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – Lekerock Cove",
+      "url": "https://en.wikipedia.org/wiki/Lekerock_Cove",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    }
+  ]
+}

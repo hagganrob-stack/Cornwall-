@@ -1,0 +1,82 @@
+{
+  "slug": "little-perhaver-beach",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Little Perhaver is the northern, quieter half of the sands at Gorran Haven, tucked behind a rocky outcrop that divides it from the main beach.",
+    "Most people settle on the first bit of sand they reach, so the short extra effort of getting here usually pays off."
+  ],
+  "expect": [
+    {
+      "title": "Two beaches or one",
+      "text": "At low tide you can stroll round from the main beach. When the tide is up the rocks separate them again.",
+      "source": 0
+    },
+    {
+      "title": "Out of the wind",
+      "text": "It faces east into a sheltered bay, away from the usual westerlies.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Getting down at high tide",
+      "text": "A steep flight of steps comes down from a footpath, which leaves the road just uphill of the chapel. It isn't one for pushchairs.",
+      "source": 0
+    },
+    {
+      "label": "Parking and toilets",
+      "text": "The village car park is about 250 m away and public toilets about 150 m, both in a straight line. Three cafés or kiosks are mapped within 300 m.",
+      "source": 1
+    },
+    {
+      "label": "Lifeguards",
+      "text": "No lifeguards are listed here.",
+      "source": 1
+    },
+    {
+      "label": "Dogs",
+      "text": "No council dog restriction is listed here. Privately owned beaches can set their own rules, so read any signs when you arrive.",
+      "source": 2
+    }
+  ],
+  "week": {
+    "slot": "A morning when the village is busy",
+    "text": "East-facing sand gets the early sun. Walk across at low tide and leave by the steps if the sea comes back.",
+    "pairWith": [
+      {
+        "kind": "town",
+        "slug": "gorran-haven",
+        "why": "Everything you need is a few minutes away."
+      },
+      {
+        "kind": "beach",
+        "slug": "vault-beach",
+        "why": "A longer, wilder beach over the hill."
+      },
+      {
+        "kind": "town",
+        "slug": "mevagissey",
+        "why": "A bigger harbour for the afternoon."
+      }
+    ]
+  },
+  "tips": [
+    "Find the steps before you settle down, so you know your way out when the tide turns."
+  ],
+  "sources": [
+    {
+      "label": "iWalk Cornwall – Gorran Haven beaches",
+      "url": "https://www.iwalkcornwall.co.uk/walks/beach/gorran_haven"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/59603254",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    }
+  ]
+}

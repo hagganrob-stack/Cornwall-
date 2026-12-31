@@ -1,0 +1,82 @@
+{
+  "slug": "trebah",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "The beach at Trebah is the foot of the garden. It is called Polgwidden Cove, it belongs to the garden trust, and the only way onto it is to pay to go into Trebah and walk down through the valley.",
+    "That makes it a different kind of beach trip: pebbles on the Helford River, a small beach café in season, and a slow climb back through the trees."
+  ],
+  "expect": [
+    {
+      "title": "A D-Day beach",
+      "text": "On 1 June 1944 thousands of American soldiers of the 29th Infantry Division left from this cove for Normandy. It had been covered in concrete and given a jetty for the landing craft.",
+      "source": 0
+    },
+    {
+      "title": "Swimming",
+      "text": "You can go in, at your own risk and only when the water is safe. There is no lifeguard.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Only through the garden",
+      "text": "There is no way on or off from the coast path, and nobody may land or launch a boat.",
+      "source": 0
+    },
+    {
+      "label": "What to leave at home",
+      "text": "No paddleboards or other inflatables, no barbecues or fires, and no fishing.",
+      "source": 1
+    },
+    {
+      "label": "Getting down and back",
+      "text": "Allow 20 to 30 minutes to stroll down. There is a step-free route, so pushchairs can do it, but the slopes on the way back are steep.",
+      "source": 0
+    },
+    {
+      "label": "Parking",
+      "text": "The garden has its own free car park, close to the entrance.",
+      "source": 1
+    },
+    {
+      "label": "Dogs",
+      "text": "Welcome in the garden and on the beach, but they have to stay on a lead the whole time.",
+      "source": 0
+    }
+  ],
+  "week": {
+    "slot": "Half a day in the garden",
+    "text": "Take lunch down with you and use the beach as the turning point, not the whole outing.",
+    "pairWith": [
+      {
+        "kind": "attraction",
+        "slug": "glendurgan",
+        "why": "The valley garden next door, if you like to compare."
+      },
+      {
+        "kind": "beach",
+        "slug": "grebe-beach",
+        "why": "A free beach on the same river."
+      },
+      {
+        "kind": "town",
+        "slug": "mawnan-smith",
+        "why": "The nearest village."
+      }
+    ]
+  },
+  "tips": [
+    "Save some energy for the walk up. Ask at the entrance for the step-free route if anyone will find it hard."
+  ],
+  "sources": [
+    {
+      "label": "Trebah Garden – the beach",
+      "url": "https://www.trebahgarden.co.uk/beach"
+    },
+    {
+      "label": "Trebah Garden – frequently asked questions",
+      "url": "https://www.trebahgarden.co.uk/frequently-asked-questions/"
+    }
+  ]
+}

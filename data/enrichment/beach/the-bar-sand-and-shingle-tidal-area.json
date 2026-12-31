@@ -1,0 +1,76 @@
+{
+  "slug": "the-bar-sand-and-shingle-tidal-area",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "The Bar is the furthest upstream of the beaches at Helford Passage: past the pub, past long, thin Gate Beach, to where the footpath comes out by a slipway. It is a tidal strip of sand and shingle on the river, not a seaside beach."
+  ],
+  "expect": [
+    {
+      "title": "Three beaches in a row",
+      "text": "Passage Cove is by the Ferryboat Inn, Gate Beach is next, and The Bar is beyond. You can go between the first two over the rocks at low tide.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Strong river current",
+      "text": "The Helford runs hard, especially at half tide. This is a place to paddle at the edge, not to swim out.",
+      "source": 0
+    },
+    {
+      "label": "Parking",
+      "text": "The closest car park on the map is for residents only, so don't count on it. Look for public parking before you get down to the water.",
+      "source": 1
+    },
+    {
+      "label": "Facilities",
+      "text": "None are mapped at The Bar itself. The pub is back at Passage Cove.",
+      "source": 1
+    },
+    {
+      "label": "Dogs",
+      "text": "No council dog restriction is listed here. Privately owned beaches can set their own rules, so read any signs when you arrive.",
+      "source": 2
+    }
+  ],
+  "week": {
+    "slot": "While you wait for the ferry",
+    "text": "A short wander at low tide before crossing the river to Helford.",
+    "pairWith": [
+      {
+        "kind": "beach",
+        "slug": "passage-cove-sand-and-shingle-tidal-area",
+        "why": "Where the pub and the ferry are."
+      },
+      {
+        "kind": "town",
+        "slug": "helford",
+        "why": "Across the water by ferry."
+      },
+      {
+        "kind": "attraction",
+        "slug": "glendurgan",
+        "why": "A valley garden a little downriver."
+      }
+    ]
+  },
+  "tips": [
+    "Boots or old trainers are better than sandals. River shingle can be muddy."
+  ],
+  "sources": [
+    {
+      "label": "iWalk Cornwall – Helford Passage beaches",
+      "url": "https://www.iwalkcornwall.co.uk/walks/beach/helford_passage"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/52999053",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    }
+  ]
+}

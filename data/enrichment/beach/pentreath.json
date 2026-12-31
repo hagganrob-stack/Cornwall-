@@ -1,0 +1,91 @@
+{
+  "slug": "pentreath",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Pentreath is the beach most people walk straight past on the way from the Lizard to Kynance Cove. Experienced surfers know it; for everyone else it is a view from the cliffs, with a steep path down."
+  ],
+  "expect": [
+    {
+      "title": "A trawler's bones",
+      "text": "At low tide you may see what is left of the steam trawler Maud, lost here in 1912 while she was under tow.",
+      "source": 1
+    },
+    {
+      "title": "Gold on the cliff",
+      "text": "In the 1970s two boys found 16 small gold bars on the cliffs, thought to have been melted down from Iron Age coins.",
+      "source": 1
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Getting down",
+      "text": "The path is steep and cut into the cliff. Look at it from the top before you commit.",
+      "source": 0
+    },
+    {
+      "label": "Not for beginners",
+      "text": "Rocks lie just under the surface and the undercurrents are strong. It is a poor choice for a casual swim or a first surf.",
+      "source": 0
+    },
+    {
+      "label": "Parking",
+      "text": "The nearest public car park on the map is about 250 m away in a straight line.",
+      "source": 2
+    },
+    {
+      "label": "Facilities",
+      "text": "No toilets, café or lifeguards are mapped at the beach.",
+      "source": 2
+    },
+    {
+      "label": "Dogs",
+      "text": "No council dog restriction is listed here. Privately owned beaches can set their own rules, so read any signs when you arrive.",
+      "source": 3
+    }
+  ],
+  "week": {
+    "slot": "Part of the Lizard to Kynance walk",
+    "text": "Look in from the coast path, ideally near low tide when the wreck might show.",
+    "pairWith": [
+      {
+        "kind": "beach",
+        "slug": "kynance-cove",
+        "why": "The famous one, further along the same path."
+      },
+      {
+        "kind": "attraction",
+        "slug": "national-trust-lizard-point",
+        "why": "The other end of the walk."
+      },
+      {
+        "kind": "town",
+        "slug": "the-lizard",
+        "why": "For toilets and something to eat."
+      }
+    ]
+  },
+  "tips": [
+    "If you go down, go at low tide and leave plenty of time to climb back."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – Pentreath",
+      "url": "https://en.wikipedia.org/wiki/Pentreath",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "iWalk Cornwall – Lizard to Kynance Cove walk",
+      "url": "https://www.iwalkcornwall.co.uk/walk/lizard_to_kynance_cove?Mode=map"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/relation/11187157",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    }
+  ]
+}

@@ -51,7 +51,7 @@ export default function Compare({ towns }) {
     read(); window.addEventListener('hashchange', read); return () => window.removeEventListener('hashchange', read);
   }, []);
   const beaches = useMemo(() => (list || []).filter((p) => p.k === 'b').sort((a, b) => a.n.localeCompare(b.n)), [list]);
-  const options = kind === 'w' ? towns : beaches;
+  const options = kind === 'w' ? towns : beaches.filter((b) => !b.no);
   const chosen = picks[kind].map((s) => options.find((o) => o.s === s)).filter(Boolean);
   const set = (next, k = kind) => { setPicks((p) => ({ ...p, [k]: next })); window.history.replaceState(null, '', `#${k}=${next.join(',')}`); };
   const base = list?.find((p) => p.k === 'w' && p.s === week.base);

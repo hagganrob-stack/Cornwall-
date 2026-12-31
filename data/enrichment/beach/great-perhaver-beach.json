@@ -1,0 +1,85 @@
+{
+  "slug": "great-perhaver-beach",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Great Perhaver is the beach you can see but can't easily reach, a little north of Gorran Haven. It suits boats. On foot there is only a steep, muddy path off the coast path."
+  ],
+  "expect": [
+    {
+      "title": "Rocks and space",
+      "text": "It has sand and a lot of rocks, and the difficult approach keeps it quiet.",
+      "source": 1
+    },
+    {
+      "title": "Naturists",
+      "text": "Because it is hard to get to, it is used by naturists.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Getting down",
+      "text": "One local guide says you can only get here by boat. Treat the land path as a scramble: steep, slippery after rain and not suitable for children or anyone unsure of their footing.",
+      "source": 0
+    },
+    {
+      "label": "Parking",
+      "text": "The nearest public car park on the map is in Gorran Haven, about 600 m away in a straight line.",
+      "source": 2
+    },
+    {
+      "label": "Facilities",
+      "text": "No toilets, café or lifeguards are mapped at the beach. Use the ones in the village.",
+      "source": 2
+    },
+    {
+      "label": "Dogs",
+      "text": "No council dog restriction is listed here. Privately owned beaches can set their own rules, so read any signs when you arrive.",
+      "source": 3
+    }
+  ],
+  "week": {
+    "slot": "Only if you have a boat",
+    "text": "If you don't, stay at Gorran Haven, where the sand is just as handy for a swim.",
+    "pairWith": [
+      {
+        "kind": "beach",
+        "slug": "little-perhaver-beach",
+        "why": "Quiet too, and it has proper steps."
+      },
+      {
+        "kind": "town",
+        "slug": "gorran-haven",
+        "why": "Toilets, food and the main beach."
+      },
+      {
+        "kind": "beach",
+        "slug": "vault-beach",
+        "why": "A walk-in beach the other side of the village."
+      }
+    ]
+  },
+  "tips": [
+    "Look down on it from the coast path first. If the path to the beach looks wet, leave it."
+  ],
+  "sources": [
+    {
+      "label": "iWalk Cornwall – Great Perhaver",
+      "url": "https://www.iwalkcornwall.co.uk/walks/beach/great_perhaver"
+    },
+    {
+      "label": "Mevagissey.net – local beaches",
+      "url": "https://mevagissey.net/beaches.htm"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/57725308",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    }
+  ]
+}

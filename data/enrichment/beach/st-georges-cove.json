@@ -1,0 +1,94 @@
+{
+  "slug": "st-georges-cove",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "St George's is the first sandy cove you come to on the coast path from Padstow towards Stepper Point, at the foot of a small wooded valley. It is on the Camel Estuary, looking across to the Rock side."
+  ],
+  "expect": [
+    {
+      "title": "Open sand at low tide",
+      "text": "When the water is out you can walk round Gun Point on the sand to Harbour Cove, where the beach is far bigger.",
+      "source": 0
+    },
+    {
+      "title": "Guns on the point",
+      "text": "Gun Point was fortified by 1801, perhaps much earlier, and used again in the Second World War. The remains are from that last spell.",
+      "source": 1
+    },
+    {
+      "title": "A shrinking cove",
+      "text": "The river channel has moved over in recent years and carried away some of the sand on this side.",
+      "source": 2
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Getting there",
+      "text": "It is a walk along the coast path from Padstow, past the war memorial. The nearest public car park on the map is about 1 km away in a straight line.",
+      "source": 1
+    },
+    {
+      "label": "Tide",
+      "text": "Go out and back while the tide is low, and use the coast path if it has turned. Don't wade out towards the channel.",
+      "source": 0
+    },
+    {
+      "label": "Facilities",
+      "text": "No toilets, café or lifeguards are mapped here.",
+      "source": 3
+    },
+    {
+      "label": "Dogs",
+      "text": "Dogs aren't allowed during the daytime in the height of summer. Check the sign for the current dates and hours.",
+      "source": 4
+    }
+  ],
+  "week": {
+    "slot": "A low-tide walk from Padstow",
+    "text": "Out on the sand, back on the path, and lunch in town.",
+    "pairWith": [
+      {
+        "kind": "town",
+        "slug": "padstow",
+        "why": "The start and finish."
+      },
+      {
+        "kind": "attraction",
+        "slug": "national-lobster-hatchery",
+        "why": "Good for children after the walk."
+      },
+      {
+        "kind": "beach",
+        "slug": "trevone-beach",
+        "why": "On the open coast, for waves."
+      }
+    ]
+  },
+  "tips": [
+    "Save the sandy route for dry spells. The link from Harbour Cove can be waterlogged outside summer."
+  ],
+  "sources": [
+    {
+      "label": "iWalk Cornwall – St George's Cove",
+      "url": "https://www.iwalkcornwall.co.uk/walks/beach/st_georges_cove"
+    },
+    {
+      "label": "iWalk Cornwall – Padstow to Harbour Cove walk",
+      "url": "https://www.iwalkcornwall.co.uk/walk/padstow_to_harbour_cove?Mode=map"
+    },
+    {
+      "label": "iWalk Cornwall – Rock beach",
+      "url": "https://www.iwalkcornwall.co.uk/walks/beach/rock"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/866442991",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    }
+  ]
+}

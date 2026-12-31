@@ -1,0 +1,76 @@
+{
+  "slug": "porthbeor-beach",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Porthbeor is a beach to look at rather than visit. The cliff slipped in 2014 and has kept moving, and the steps that used to lead down from the coast path are no longer open.",
+    "The view is still worth the walk: a sweep of coarse golden sand with caves and rock pools behind it, below the path between Towan and St Anthony Head."
+  ],
+  "expect": [
+    {
+      "title": "What you can see",
+      "text": "From the path you look down on the sand and the caves. The only people on it will have come by boat.",
+      "source": 0
+    },
+    {
+      "title": "The name",
+      "text": "It is Cornish for large cove, the same words that give St Ives its Porthmeor.",
+      "source": 1
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "No way down on foot",
+      "text": "The steps are shut for safety and the cliff is unstable. Some older guides still tell you to walk down, so ignore them.",
+      "source": 0
+    },
+    {
+      "label": "Keep back from the edge",
+      "text": "The ground that collapsed has carried on slipping. Stay on the marked path and keep dogs and children close.",
+      "source": 1
+    },
+    {
+      "label": "A better beach nearby",
+      "text": "Towan is on the same path, and a footpath runs down to it from the car park at Porth.",
+      "source": 2
+    }
+  ],
+  "week": {
+    "slot": "A Roseland cliff walk",
+    "text": "Walk between Towan and St Anthony Head and stop here for the view.",
+    "pairWith": [
+      {
+        "kind": "beach",
+        "slug": "towan",
+        "why": "Where to go for sand under your feet."
+      },
+      {
+        "kind": "attraction",
+        "slug": "national-trust-st-anthony-head",
+        "why": "The headland at the other end of the walk."
+      },
+      {
+        "kind": "town",
+        "slug": "portscatho",
+        "why": "For food once you are done."
+      }
+    ]
+  },
+  "tips": [
+    "Bring binoculars. Seals are sometimes seen from this stretch of coast, between Zone Point and St Anthony Head."
+  ],
+  "sources": [
+    {
+      "label": "Fal River – Creeks and cliffs walk",
+      "url": "https://www.falriver.co.uk/see-and-do/walks/creeks-and-cliffs"
+    },
+    {
+      "label": "iWalk Cornwall – St Anthony Head walk",
+      "url": "https://www.iwalkcornwall.co.uk/walk/st_anthonys_head?Mode=map"
+    },
+    {
+      "label": "South West Coast Path – St Anthony Head walk",
+      "url": "https://www.southwestcoastpath.org.uk/walksdb/654/printable/"
+    }
+  ]
+}

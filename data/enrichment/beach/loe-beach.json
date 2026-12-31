@@ -1,0 +1,86 @@
+{
+  "slug": "loe-beach",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Loe Beach is a small shingle beach at Feock, on the Carrick Roads. People come here to get onto the water more than to lie beside it: it is a well-used launching spot and has its own watersports centre.",
+    "Don't confuse it with Loe Bar near Helston, which is a very different and dangerous place."
+  ],
+  "expect": [
+    {
+      "title": "Learning to sail or paddle",
+      "text": "The centre on the beach teaches sailing, kayaking, paddleboarding and powerboating, and runs multi-activity sessions.",
+      "source": 1
+    },
+    {
+      "title": "Shingle and rocks",
+      "text": "There are rocky patches at either end, so bring shoes you can wear in the water.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Parking",
+      "text": "A car park is mapped right beside the beach, which makes life easy if you are bringing your own boat or board.",
+      "source": 2
+    },
+    {
+      "label": "Boats",
+      "text": "Craft come and go from the beach. If you swim, stay close in and well clear of the launching area.",
+      "source": 0
+    },
+    {
+      "label": "Lifeguards",
+      "text": "No lifeguards are listed here.",
+      "source": 2
+    },
+    {
+      "label": "Dogs",
+      "text": "No council dog restriction is listed here. Privately owned beaches can set their own rules, so read any signs when you arrive.",
+      "source": 3
+    }
+  ],
+  "week": {
+    "slot": "A half-day on the water",
+    "text": "Book a session first, then fit the rest of the day round it.",
+    "pairWith": [
+      {
+        "kind": "attraction",
+        "slug": "national-trust-trelissick-garden",
+        "why": "A garden above the same stretch of river."
+      },
+      {
+        "kind": "attraction",
+        "slug": "king-harry-ferry",
+        "why": "The chain ferry over to the Roseland."
+      },
+      {
+        "kind": "town",
+        "slug": "mylor-bridge",
+        "why": "A creekside village nearby."
+      }
+    ]
+  },
+  "tips": [
+    "If you want sand and a sandcastle, this isn't it. Try the Falmouth beaches."
+  ],
+  "sources": [
+    {
+      "label": "iWalk Cornwall – Loe beach, Feock",
+      "url": "https://www.iwalkcornwall.co.uk/walks/beach/loe_beach"
+    },
+    {
+      "label": "Loe Beach Watersports",
+      "url": "https://www.loebeach.co.uk/"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/369096312",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    }
+  ]
+}

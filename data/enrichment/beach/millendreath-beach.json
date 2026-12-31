@@ -1,0 +1,85 @@
+{
+  "slug": "millendreath-beach",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Millendreath is a small south-facing beach in its own valley just east of Looe, with holiday villas stepped up the hillside behind. High cliffs on both sides keep the wind off and it warms up quickly."
+  ],
+  "expect": [
+    {
+      "title": "A sea-water pool",
+      "text": "A pier on the left was built to hold back the sea and make a bathing pool.",
+      "source": 0
+    },
+    {
+      "title": "A bomber offshore",
+      "text": "In March 1944 a damaged B17 came down in the sea just off here. A local man rowed out in a leaking boat to rescue the pilot.",
+      "source": 1
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Parking and toilets",
+      "text": "The car park is about 100 m away in a straight line, toilets are mapped at the beach and there is one café or kiosk nearby.",
+      "source": 2
+    },
+    {
+      "label": "Walking to the next beach",
+      "text": "At low tide you can follow the shore to Plaidy and East Looe, or the other way towards Seaton. Turn back early, because the rising tide can cut you off.",
+      "source": 0
+    },
+    {
+      "label": "Lifeguards",
+      "text": "No lifeguards are listed here.",
+      "source": 2
+    },
+    {
+      "label": "Dogs",
+      "text": "It isn't on the council's list of restricted beaches, but there may be local rules. Read the signs before you take a dog on.",
+      "source": 3
+    }
+  ],
+  "week": {
+    "slot": "A sunny day with small children",
+    "text": "The sand, the pool and the facilities are all close together. Go at low tide for the most room.",
+    "pairWith": [
+      {
+        "kind": "town",
+        "slug": "looe",
+        "why": "The harbour town, a short drive away."
+      },
+      {
+        "kind": "beach",
+        "slug": "plaidy-beach",
+        "why": "Next along the shore at low tide."
+      },
+      {
+        "kind": "beach",
+        "slug": "east-looe-beach",
+        "why": "The town beach, if you want more going on."
+      }
+    ]
+  },
+  "tips": [
+    "Check the pool yourself before anyone jumps in: depth and condition change."
+  ],
+  "sources": [
+    {
+      "label": "iWalk Cornwall – Millendreath beach",
+      "url": "https://www.iwalkcornwall.co.uk/walks/beach/millendreath"
+    },
+    {
+      "label": "iWalk Cornwall – Seaton to Millendreath walk",
+      "url": "https://www.iwalkcornwall.co.uk/walk/seaton_to_millendreath?Mode=map"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/996311011",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    }
+  ]
+}

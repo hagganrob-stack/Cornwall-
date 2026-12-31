@@ -1,0 +1,81 @@
+{
+  "slug": "pentireglaze-haven",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Pentireglaze Haven, just north of Polzeath, is a slot of sand between Pentire headland and the rock shelf at New Polzeath. At high tide it is a small beach in its own right. At low tide it simply becomes the far end of Polzeath."
+  ],
+  "expect": [
+    {
+      "title": "A little more shelter",
+      "text": "The headland and the rocks either side take some of the wind off. It still faces the surf, so expect waves.",
+      "source": 0
+    },
+    {
+      "title": "Room at low tide",
+      "text": "Once the sea is out you can walk straight across to Polzeath.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Parking and toilets",
+      "text": "Both are mapped within about 170 m in a straight line.",
+      "source": 1
+    },
+    {
+      "label": "Lifeguards",
+      "text": "None are listed for this beach. For a swim or a surf in summer, go to the lifeguarded area at Polzeath.",
+      "source": 1
+    },
+    {
+      "label": "Tide",
+      "text": "If you walk over from Polzeath, keep an eye on the water, because the sand between the two is covered again as it rises.",
+      "source": 0
+    },
+    {
+      "label": "Dogs",
+      "text": "No council dog restriction is listed here. Privately owned beaches can set their own rules, so read any signs when you arrive.",
+      "source": 2
+    }
+  ],
+  "week": {
+    "slot": "When Polzeath is packed",
+    "text": "Come at mid to low tide and use this end while the crowds stay near the shops.",
+    "pairWith": [
+      {
+        "kind": "beach",
+        "slug": "hayle-bay",
+        "why": "The main Polzeath beach."
+      },
+      {
+        "kind": "town",
+        "slug": "polzeath",
+        "why": "For food and surf hire."
+      },
+      {
+        "kind": "beach",
+        "slug": "greenaway-beach",
+        "why": "Rock pools on the other side of the bay."
+      }
+    ]
+  },
+  "tips": [
+    "Carry on up onto the headland for the coast path if the tide pushes you off the sand."
+  ],
+  "sources": [
+    {
+      "label": "iWalk Cornwall – Pentireglaze Haven",
+      "url": "https://www.iwalkcornwall.co.uk/walks/beach/pentireglaze_haven"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/761405676",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    }
+  ]
+}

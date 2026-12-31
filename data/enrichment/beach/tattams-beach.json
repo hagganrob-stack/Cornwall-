@@ -1,0 +1,86 @@
+{
+  "slug": "tattams-beach",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Tattams is the village beach at Portscatho: small, east-facing and more rock than sand. The harbour is alongside, still used by a few local fishing boats.",
+    "It is handy rather than grand. For a full beach day most people walk on to Porthcurnick."
+  ],
+  "expect": [
+    {
+      "title": "Rock pools all the way",
+      "text": "At low tide a rock shelf full of pools stretches as far as the sand at Porthcurnick.",
+      "source": 1
+    },
+    {
+      "title": "A sheltered corner",
+      "text": "It sits inside Gerrans Bay, facing away from the usual westerly wind.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Mind the moorings",
+      "text": "The sandy patch at the harbour end is crossed by chains and ropes. Watch your feet, and keep children off them.",
+      "source": 1
+    },
+    {
+      "label": "Parking and toilets",
+      "text": "Portscatho Square car park is under 100 m away in a straight line and public toilets are mapped at the beach.",
+      "source": 2
+    },
+    {
+      "label": "Lifeguards",
+      "text": "No lifeguards are listed here.",
+      "source": 2
+    },
+    {
+      "label": "Dogs",
+      "text": "Dogs aren't allowed during the daytime in the height of summer. Check the sign for the current dates and hours.",
+      "source": 3
+    }
+  ],
+  "week": {
+    "slot": "An easy hour in the village",
+    "text": "Potter about in the pools at low tide, then get something to eat.",
+    "pairWith": [
+      {
+        "kind": "town",
+        "slug": "portscatho",
+        "why": "Right behind you."
+      },
+      {
+        "kind": "beach",
+        "slug": "porthcurnick",
+        "why": "The bigger sandy beach to the north."
+      },
+      {
+        "kind": "beach",
+        "slug": "towan",
+        "why": "A walk south along the coast path."
+      }
+    ]
+  },
+  "tips": [
+    "At low tide, take the rocks slowly on the way to Porthcurnick. They are uneven, and the coast path is quicker."
+  ],
+  "sources": [
+    {
+      "label": "Visit Cornwall – Portscatho beach",
+      "url": "https://www.visitcornwall.com/things-to-do/beaches/portscatho-beach"
+    },
+    {
+      "label": "iWalk Cornwall – Portscatho beach",
+      "url": "https://www.iwalkcornwall.co.uk/walks/beach/portscatho"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/169472721",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    }
+  ]
+}

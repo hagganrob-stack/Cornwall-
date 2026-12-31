@@ -1,0 +1,76 @@
+{
+  "slug": "porthbeer-cove",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Porthbeer is a small sandy cove south of Coverack, near Chynhalls Point, scattered with dark serpentine boulders. At high tide the sand goes and only the boulders are left."
+  ],
+  "expect": [
+    {
+      "title": "Sand between the rocks",
+      "text": "As the sea goes out you get patches of sand with big single boulders standing in them.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Hidden boulders",
+      "text": "Rocks that stand clear at low tide sit just under the surface when it rises. Don't dive, and swim slowly.",
+      "source": 0
+    },
+    {
+      "label": "Getting there",
+      "text": "The nearest public car park on the map is about 165 m away in a straight line, and steps are mapped on the way down.",
+      "source": 1
+    },
+    {
+      "label": "Facilities",
+      "text": "No toilets, café or lifeguards are mapped here.",
+      "source": 1
+    },
+    {
+      "label": "Dogs",
+      "text": "No council dog restriction is listed here. Privately owned beaches can set their own rules, so read any signs when you arrive.",
+      "source": 2
+    }
+  ],
+  "week": {
+    "slot": "Low tide on a day at Coverack",
+    "text": "A quick change of scene from the village beach.",
+    "pairWith": [
+      {
+        "kind": "town",
+        "slug": "coverack",
+        "why": "For food and the harbour."
+      },
+      {
+        "kind": "attraction",
+        "slug": "terence-coventry-sculpture-park",
+        "why": "Very close, and good for a stroll."
+      },
+      {
+        "kind": "beach",
+        "slug": "downas-cove",
+        "why": "A long walk further on, for keen walkers."
+      }
+    ]
+  },
+  "tips": [
+    "Look at the cove from above at low tide first and note where the boulders are."
+  ],
+  "sources": [
+    {
+      "label": "iWalk Cornwall – Porthbeer Cove",
+      "url": "https://www.iwalkcornwall.co.uk/walks/beach/porthbeer_cove"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/221914442",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    }
+  ]
+}

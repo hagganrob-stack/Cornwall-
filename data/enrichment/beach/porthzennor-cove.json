@@ -1,0 +1,80 @@
+{
+  "slug": "porthzennor-cove",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Porthzennor is the cove of rock and sand on the east side of Zennor Head. The coast path runs round the top, and a zig-zag path drops to the beach for anyone who wants a closer look."
+  ],
+  "expect": [
+    {
+      "title": "Rock that changes underfoot",
+      "text": "Walk east from the cove and the path turns gritty as you cross onto granite, the edge of the great block that makes up most of West Penwith.",
+      "source": 1
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Getting down",
+      "text": "The zig-zag path leaves the coast path behind the beach. It is a cliff, so go carefully and don't start down in the wet.",
+      "source": 0
+    },
+    {
+      "label": "Parking",
+      "text": "The nearest public car park on the map is about 780 m away in a straight line.",
+      "source": 2
+    },
+    {
+      "label": "Facilities",
+      "text": "No toilets, café or lifeguards are mapped here. The sea here is open Atlantic, so think twice before you swim.",
+      "source": 2
+    },
+    {
+      "label": "Dogs",
+      "text": "No council dog restriction is listed here. Privately owned beaches can set their own rules, so read any signs when you arrive.",
+      "source": 3
+    }
+  ],
+  "week": {
+    "slot": "A short walk from Zennor",
+    "text": "Go out to Zennor Head, follow the path round above the cove and return the same way.",
+    "pairWith": [
+      {
+        "kind": "town",
+        "slug": "zennor",
+        "why": "The village behind the headland."
+      },
+      {
+        "kind": "town",
+        "slug": "st-ives",
+        "why": "For an easier beach afterwards."
+      },
+      {
+        "kind": "attraction",
+        "slug": "chysauster-ancient-village",
+        "why": "Stone houses inland, for the same day."
+      }
+    ]
+  },
+  "tips": [
+    "Stop at the back of the cove rather than going down if time is short. The view is from the path."
+  ],
+  "sources": [
+    {
+      "label": "Explore the South West Coast Path – Zennor to Lelant",
+      "url": "https://explorethesouthwestcoastpath.co.uk/zennor2lelant.html"
+    },
+    {
+      "label": "iWalk Cornwall – St Ives to Zennor walk",
+      "url": "https://www.iwalkcornwall.co.uk/walk/st_ives_to_zennor?Mode=map"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/relation/11478129",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "slug": "tregardock",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "At high tide there is no beach at Tregardock at all. As the sea drops, a handful of small coves appear and then join up into one long run of sand under the cliffs, roughly a mile from Trebarwith Strand.",
+    "It is a walk to reach and there is nothing here when you arrive, so it suits people who are happy to plan a day around a tide table."
+  ],
+  "expect": [
+    {
+      "title": "A waterfall on the sand",
+      "text": "Water falls straight down the cliff behind the sand, and there are caves in the same rock face.",
+      "source": 0
+    },
+    {
+      "title": "Old mine workings",
+      "text": "Tregardock Cliff was mined for silver and antimony in 1580, and later for lead. The nineteenth-century mine recorded 690 ounces of silver.",
+      "source": 1
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "The tide can trap you",
+      "text": "The biggest part of the beach, to the left as you arrive, is cut off as the water comes in. Check the tide times, go down on a falling tide and leave in good time.",
+      "source": 0
+    },
+    {
+      "label": "Getting there",
+      "text": "A public footpath runs from the farm at Tregardock, crosses the coast path and carries on to the beach. There is no road to the sand.",
+      "source": 0
+    },
+    {
+      "label": "Parking",
+      "text": "The nearest public car park on the map is more than 1 km away in a straight line. Don't count on parking at the farm.",
+      "source": 2
+    },
+    {
+      "label": "Facilities",
+      "text": "No toilets, café or lifeguards are mapped here. Bring what you need and take it all home.",
+      "source": 2
+    },
+    {
+      "label": "Dogs",
+      "text": "No council dog restriction is listed here. Privately owned beaches can set their own rules, so read any signs when you arrive.",
+      "source": 3
+    }
+  ],
+  "week": {
+    "slot": "A day when low tide falls around midday",
+    "text": "That gives you the longest safe window on the sand. If the tides are wrong that week, walk the cliff path and look down on it instead.",
+    "pairWith": [
+      {
+        "kind": "beach",
+        "slug": "trebarwith-strand",
+        "why": "The easier neighbour, with a village behind it and the start of the cliff walk."
+      },
+      {
+        "kind": "town",
+        "slug": "port-isaac",
+        "why": "A harbour village to head for afterwards."
+      },
+      {
+        "kind": "attraction",
+        "slug": "tintagel-castle",
+        "why": "If the tide only suits you for half the day."
+      }
+    ]
+  },
+  "tips": [
+    "From Trebarwith Strand the coast path climbs and drops steeply at Dennis Point and Backways Cove before it eases, so allow more time than the mile suggests.",
+    "Tell someone where you are going and when you expect to be back up."
+  ],
+  "sources": [
+    {
+      "label": "iWalk Cornwall – Tregardock beach",
+      "url": "https://www.iwalkcornwall.co.uk/walks/beach/tregardock"
+    },
+    {
+      "label": "South West Coast Path – Trebarwith Strand and Tregardock walk",
+      "url": "https://www.southwestcoastpath.org.uk/walksdb/681/"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/281392493",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    }
+  ]
+}

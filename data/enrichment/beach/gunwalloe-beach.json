@@ -1,0 +1,91 @@
+{
+  "slug": "gunwalloe-beach",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "This is Gunwalloe Fishing Cove, also called Halzephron Beach, and not the better-known Church Cove a couple of miles south. It is a fine place for a walk and a dangerous place to swim.",
+    "At low tide the sand runs all the way north to Loe Bar. At high tide there is not much left."
+  ],
+  "expect": [
+    {
+      "title": "Traces of the fishery",
+      "text": "Winches along the cliff edge hauled boats clear of the sea, and the old pilchard cellars are still beside the path.",
+      "source": 1
+    },
+    {
+      "title": "A treasure ship",
+      "text": "The San Antonio, carrying copper and silver, was wrecked on a reef near here in January 1527.",
+      "source": 1
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Stay out of the water",
+      "text": "It looks harmless and it isn't. There are strong currents, and the shingle can give way under your feet as waves break. People and dogs have drowned along here.",
+      "source": 0
+    },
+    {
+      "label": "Paddling too",
+      "text": "The same warning runs along to Loe Bar, where sudden waves have pulled in people who were only paddling. Keep children well up the beach.",
+      "source": 1
+    },
+    {
+      "label": "Dogs",
+      "text": "No council restriction is listed, but keep yours on a lead near the water, for the reason above.",
+      "source": 3
+    },
+    {
+      "label": "Parking and food",
+      "text": "A car park is mapped about 75 m from the beach, with one café or kiosk within 300 m.",
+      "source": 2
+    },
+    {
+      "label": "Tide",
+      "text": "Check the times if you walk towards Loe Bar, because most of the beach goes at high water.",
+      "source": 0
+    }
+  ],
+  "week": {
+    "slot": "A blustery walk, not a swim",
+    "text": "Go at low tide, walk north as far as you fancy and turn round in good time.",
+    "pairWith": [
+      {
+        "kind": "beach",
+        "slug": "church-cove",
+        "why": "The neighbour with the little church by the sand."
+      },
+      {
+        "kind": "town",
+        "slug": "porthleven",
+        "why": "A harbour town with places to eat."
+      },
+      {
+        "kind": "beach",
+        "slug": "loe-bar",
+        "why": "The great shingle bank to the north. The same warnings apply."
+      }
+    ]
+  },
+  "tips": [
+    "If the family wants to get in the sea, drive on to a beach with lifeguards."
+  ],
+  "sources": [
+    {
+      "label": "iWalk Cornwall – Gunwalloe Fishing Cove",
+      "url": "https://www.iwalkcornwall.co.uk/walks/beach/gunwalloe_fishing_cove"
+    },
+    {
+      "label": "iWalk Cornwall – Gunwalloe coves walk",
+      "url": "https://www.iwalkcornwall.co.uk/walk/gunwalloe_coves?Mode=map"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/80917044",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "slug": "stanbury-beach",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Stanbury Mouth is a remote beach on the far north coast, below the cliffs south of Morwenstow. There is a walk in, a valley to drop into and very little when you get there but pebbles, rock and sea."
+  ],
+  "expect": [
+    {
+      "title": "Pebbles, ridges, then sand",
+      "text": "High tide leaves only a pebble bank. As it falls you see bands of rock first, and finally a broad stretch of sand.",
+      "source": 0
+    },
+    {
+      "title": "Fossils and seals",
+      "text": "Some of the darkest pebbles have fossils showing on the surface. Seals visit too, so look before you walk up to that grey rock.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Getting there",
+      "text": "It is reached from the coast path or by path down the valley. The nearest public car park on the map is over 800 m away in a straight line.",
+      "source": 1
+    },
+    {
+      "label": "Surf",
+      "text": "Some local surfers walk in at low tide. There are no lifeguards listed, so it isn't a place to learn.",
+      "source": 0
+    },
+    {
+      "label": "Tide",
+      "text": "Come as it is going out. The sand is the first thing to disappear.",
+      "source": 0
+    },
+    {
+      "label": "Facilities",
+      "text": "No toilets or café are mapped here.",
+      "source": 2
+    },
+    {
+      "label": "Dogs",
+      "text": "No council dog restriction is listed here. Privately owned beaches can set their own rules, so read any signs when you arrive. Keep yours on a lead if there are seals about.",
+      "source": 3
+    }
+  ],
+  "week": {
+    "slot": "A walking day from Morwenstow",
+    "text": "The beach is the halfway stop. Allow time to turn over some pebbles.",
+    "pairWith": [
+      {
+        "kind": "town",
+        "slug": "bude",
+        "why": "The nearest town, for food and an easier beach."
+      },
+      {
+        "kind": "town",
+        "slug": "widemouth-bay",
+        "why": "Further south, with lots of sand."
+      }
+    ]
+  },
+  "tips": [
+    "Look for by-the-wind sailors along the tideline: small blue jelly-like creatures with a clear sail. Don't handle them, as some people get a rash."
+  ],
+  "sources": [
+    {
+      "label": "iWalk Cornwall – Stanbury Mouth",
+      "url": "https://www.iwalkcornwall.co.uk/walks/beach/stanbury_mouth"
+    },
+    {
+      "label": "iWalk Cornwall – Morwenstow to Stanbury Mouth walk",
+      "url": "https://www.iwalkcornwall.co.uk/walk/morwenstow_to_stanbury_mouth?Mode=map"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/9641492884",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    }
+  ]
+}

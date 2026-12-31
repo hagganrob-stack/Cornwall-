@@ -1,0 +1,88 @@
+{
+  "slug": "boobys-bay",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Booby's Bay is the rockier next-door neighbour of Constantine Bay, on the west side of Trevose Head. Come at high tide and you will see little more than rock shelves; come back a few hours later and there is a broad sandy beach.",
+    "At low tide the two bays run together, so you can walk round from one to the other on the sand."
+  ],
+  "expect": [
+    {
+      "title": "A wreck under the sand",
+      "text": "The ship Carl lies buried here. Winter storms sometimes strip enough sand away to show it, and then it goes again.",
+      "source": 0
+    },
+    {
+      "title": "An odd name",
+      "text": "It probably comes from gannets, mistaken for the related seabird called a booby.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Tide matters",
+      "text": "At high water there is barely any sand, so check the times before you carry everything down.",
+      "source": 0
+    },
+    {
+      "label": "Lifeguards",
+      "text": "RNLI lifeguards are listed here for part of the year only. Check which beach has the flags up, and swim there.",
+      "source": 1
+    },
+    {
+      "label": "Parking",
+      "text": "The nearest public car park on the map is about 430 m away in a straight line.",
+      "source": 1
+    },
+    {
+      "label": "Facilities",
+      "text": "No toilets or café are mapped at the bay itself.",
+      "source": 1
+    },
+    {
+      "label": "Dogs",
+      "text": "No council dog restriction is listed here. Privately owned beaches can set their own rules, so read any signs when you arrive.",
+      "source": 2
+    }
+  ],
+  "week": {
+    "slot": "Low tide, on a day around Trevose Head",
+    "text": "Walk in along the sand from Constantine as the tide goes out, then turn back before it comes in.",
+    "pairWith": [
+      {
+        "kind": "beach",
+        "slug": "constantine-bay",
+        "why": "Joined on at low tide, so you can see both in one go."
+      },
+      {
+        "kind": "attraction",
+        "slug": "trevose-head-lighthouse",
+        "why": "On the headland above, and an easy extra on the coast path."
+      },
+      {
+        "kind": "beach",
+        "slug": "mother-ivys-bay",
+        "why": "On the far side of the head, if you fancy walking right round."
+      }
+    ]
+  },
+  "tips": [
+    "After a big winter storm, bring binoculars and look for the bones of the Carl at low water.",
+    "The rock shelves are slippery when wet, so save them for slow exploring rather than a short cut."
+  ],
+  "sources": [
+    {
+      "label": "iWalk Cornwall – Booby's Bay",
+      "url": "https://www.iwalkcornwall.co.uk/walks/beach/boobys_bay"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/44535295",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    }
+  ]
+}

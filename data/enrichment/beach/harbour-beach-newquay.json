@@ -1,0 +1,90 @@
+{
+  "slug": "harbour-beach-newquay",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Harbour Beach is the patch of sand inside Newquay's working harbour. When the tide goes out the boats settle on the bottom around you, and when it comes back the beach is gone.",
+    "It is the calm alternative to the surf beaches: smaller, more sheltered and with something going on all the time."
+  ],
+  "expect": [
+    {
+      "title": "Seals",
+      "text": "Two seals are regulars. Look for them trailing the fishing boats home late in the day.",
+      "source": 0
+    },
+    {
+      "title": "From mines to fishing",
+      "text": "The harbour was rebuilt to ship minerals, with a tramway bringing ore through the town. A small fishing fleet still uses it.",
+      "source": 2
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Tide",
+      "text": "You can only get onto the sand around low tide.",
+      "source": 1
+    },
+    {
+      "label": "Lifeguards",
+      "text": "There are none, and boats move in and out. Keep swimmers away from the quays.",
+      "source": 1
+    },
+    {
+      "label": "Parking and toilets",
+      "text": "Both are mapped right by the beach, with seven cafés or kiosks within 300 m.",
+      "source": 3
+    },
+    {
+      "label": "Dogs",
+      "text": "No council dog restriction is listed here. Privately owned beaches can set their own rules, so read any signs when you arrive.",
+      "source": 4
+    }
+  ],
+  "week": {
+    "slot": "Late afternoon at low tide",
+    "text": "Let the children dig while the boats come in, then eat overlooking the harbour.",
+    "pairWith": [
+      {
+        "kind": "beach",
+        "slug": "towan-beach",
+        "why": "The town beach next door."
+      },
+      {
+        "kind": "attraction",
+        "slug": "blue-reef-aquarium-newquay",
+        "why": "A short walk, and handy if it rains."
+      },
+      {
+        "kind": "attraction",
+        "slug": "the-killacourt",
+        "why": "Open green space above the beaches."
+      }
+    ]
+  },
+  "tips": [
+    "Don't feed the seals or let a dog near them."
+  ],
+  "sources": [
+    {
+      "label": "Visit Newquay – Newquay Harbour",
+      "url": "https://www.visitnewquay.org/things-to-do/newquay-harbour-p472393"
+    },
+    {
+      "label": "Visit Cornwall TV – Harbour Beach",
+      "url": "https://www.visitcornwall.tv/cornwall-beaches/harbour-beach-newquay"
+    },
+    {
+      "label": "iWalk Cornwall – Newquay walk",
+      "url": "https://www.iwalkcornwall.co.uk/walk/newquay?Mode=map"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/594673122",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    }
+  ]
+}

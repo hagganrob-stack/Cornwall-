@@ -79,6 +79,7 @@ export default async function BeachPage({ params }) {
       <Container className="mt-8 grid grid-cols-1 gap-12 lg:grid-cols-[minmax(0,1fr)_340px]">
         <div>
           <WeVisited place={b} />
+          {b.noAccess ? <Callout tone="warn" title="You can’t get down to this beach">{b.noAccess.text} <a href={b.noAccess.url} rel="noopener" target="_blank">{b.noAccess.label}</a></Callout> : null}
           {e?.alert ? <Callout tone="warn" title="Before you go">{e.alert.text} <a href={e.alert.url} rel="noopener" target="_blank">{e.alert.label}</a></Callout> : null}
           {e ? <EnrichedOverview e={e} /> : <p className="max-w-[60ch] font-[family-name:var(--font-display)] text-[1.6rem] leading-[1.45] text-atlantic-950">{b.customDescription || b.description}</p>}
           <EnrichedNote e={e} />
@@ -91,19 +92,19 @@ export default async function BeachPage({ params }) {
           ) : null}
 
           <TidePanel name={name} spot={tideSpot(b.lat, b.lng)} lat={b.lat} lng={b.lng} />
-          <Forecast lat={b.lat} lng={b.lng} bearing={b.facing.bearing ?? null} name={name} />
+          <Forecast lat={b.lat} lng={b.lng} bearing={b.noAccess ? null : b.facing.bearing ?? null} name={name} />
           {has(b.facing) ? <SunDial name={name} bearing={b.facing.bearing} lat={b.lat} lng={b.lng} /> : null}
           <DogYear b={b}>{b.dogs.mapPdf ? <a href={b.dogs.mapPdf} rel="nofollow noopener" target="_blank">Council map of the restricted area (PDF)</a> : null}</DogYear>
 
-          <GettingDown slug={b.slug} />
+          {b.noAccess ? null : <GettingDown slug={b.slug} />}
           <EnrichedExpect e={e} title="What’s it like?" />
           <EnrichedWeek e={e} nearby={pairLookup(b, e, `b/${b.slug}`)} />
           <EnrichedGoodToKnow e={e} />
           <EnrichedTips e={e} />
 
-          {!e?.week ? <h2 className="mt-16 mb-6 text-3xl sm:text-4xl">Planning your visit</h2> : null}
-          {!e?.week ? <Planner guide={b.guide} /> : null}
-          {!e?.week && b.guide?.method ? <p className="mt-2 text-xs text-atlantic-950/60">{b.guide.method}</p> : null}
+          {!e?.week && !b.noAccess ? <h2 className="mt-16 mb-6 text-3xl sm:text-4xl">Planning your visit</h2> : null}
+          {!e?.week && !b.noAccess ? <Planner guide={b.guide} /> : null}
+          {!e?.week && !b.noAccess && b.guide?.method ? <p className="mt-2 text-xs text-atlantic-950/60">{b.guide.method}</p> : null}
 
           <h2 className="mt-16 mb-6 text-3xl sm:text-4xl">The facts</h2>
           <FactTable

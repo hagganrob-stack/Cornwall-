@@ -11,6 +11,7 @@ import PlaceCard, { CardGrid } from '../../../components/PlaceCard';
 import OsmMap from '../../../components/OsmMap';
 import FoodBadges from '../../../components/FoodBadges';
 import Rating from '../../../components/Rating';
+import Forecast from '../../../components/Forecast';
 import { away, drive } from '../../../lib/driveServer';
 import Nearby from '../../../components/Nearby';
 import { Container, SectionHeading, WeVisited, Sources, AuthorBio } from '../../../components/Blocks';
@@ -69,6 +70,7 @@ export default async function TownPage({ params }) {
               ))}
             </div>
           ) : null}
+          <Forecast lat={t.lat} lng={t.lng} name={t.name} town={t.slug} />
           <TownGuide e={e} name={t.name} />
           <EnrichedWeek e={e} nearby={pairLookup(t, e, `w/${t.slug}`)} />
           <EnrichedTips e={e} />

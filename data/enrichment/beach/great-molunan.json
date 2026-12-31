@@ -1,0 +1,83 @@
+{
+  "slug": "great-molunan",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Great Molunan is only great next to Little Molunan. It is a small sandy beach just inside the mouth of the Carrick Roads, under St Anthony Head and looking across the water towards Pendennis Point.",
+    "The last few metres are a scramble with a rope to hold, so it isn't a beach for everyone."
+  ],
+  "expect": [
+    {
+      "title": "Boats for company",
+      "text": "On calm summer days small boats anchor off the beach or run up onto the sand.",
+      "source": 0
+    },
+    {
+      "title": "Shelter, up to a point",
+      "text": "Pendennis Point takes the edge off a westerly wind. A south-westerly comes straight in.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Getting down",
+      "text": "The path ends in rocks with a knotted rope to help you climb. Don't try it with a baby carrier, a full load of kit or anyone unsteady on their feet.",
+      "source": 0
+    },
+    {
+      "label": "Parking",
+      "text": "St Anthony Head car park is the closest, just under 300 m away in a straight line.",
+      "source": 1
+    },
+    {
+      "label": "Lifeguards",
+      "text": "None are listed here, and this is the entrance to a busy harbour with boats coming and going.",
+      "source": 1
+    },
+    {
+      "label": "Dogs",
+      "text": "No council dog restriction is listed here. Privately owned beaches can set their own rules, so read any signs when you arrive. Remember the rope: your dog has to manage the rocks as well.",
+      "source": 2
+    }
+  ],
+  "week": {
+    "slot": "Part of a walk round St Anthony Head",
+    "text": "See the headland and the lighthouse, then decide about the beach once you have looked at the way down.",
+    "pairWith": [
+      {
+        "kind": "attraction",
+        "slug": "national-trust-st-anthony-head",
+        "why": "The headland above, with the car park for both."
+      },
+      {
+        "kind": "beach",
+        "slug": "little-molunan",
+        "why": "Next door, and joined on by sand at the lowest tides."
+      },
+      {
+        "kind": "beach",
+        "slug": "towan",
+        "why": "A simpler walk to the sand if the rope puts you off."
+      }
+    ]
+  },
+  "tips": [
+    "Put everything in a rucksack so that both hands are free for the rope.",
+    "If the rocks are wet, enjoy it from the path instead."
+  ],
+  "sources": [
+    {
+      "label": "iWalk Cornwall – Great Molunan",
+      "url": "https://www.iwalkcornwall.co.uk/walks/beach/great_molunan"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/146452075",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    }
+  ]
+}

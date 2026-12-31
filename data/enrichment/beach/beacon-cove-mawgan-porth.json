@@ -1,0 +1,80 @@
+{
+  "slug": "beacon-cove-mawgan-porth",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Beacon Cove is the secluded beach beyond the southern end of Mawgan Porth, walled in by steep cliffs. You can get to it across the sand, but only at certain states of the tide, so most people see it from the coast path above."
+  ],
+  "expect": [
+    {
+      "title": "Sand and cliffs",
+      "text": "It is a small sandy beach with high rock on either side and none of the bustle of Mawgan Porth.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Getting there",
+      "text": "At the right tide you can walk round from Mawgan Porth. The other way is a rough, steep track. Neither suits small children or a lot of luggage.",
+      "source": 0
+    },
+    {
+      "label": "Don't get caught",
+      "text": "If you walked round on the sand, that way closes as the sea comes in. Know the tide times and leave early.",
+      "source": 0
+    },
+    {
+      "label": "Facilities",
+      "text": "No toilets, café or lifeguards are mapped here. Swim at Mawgan Porth instead.",
+      "source": 2
+    },
+    {
+      "label": "Dogs",
+      "text": "No council dog restriction is listed here. Privately owned beaches can set their own rules, so read any signs when you arrive.",
+      "source": 3
+    }
+  ],
+  "week": {
+    "slot": "A cliff walk south from Mawgan Porth",
+    "text": "See the cove from above and decide about the beach another day, once you know the tides.",
+    "pairWith": [
+      {
+        "kind": "beach",
+        "slug": "mawgan-porth",
+        "why": "The big beach, with parking right beside it."
+      },
+      {
+        "kind": "beach",
+        "slug": "watergate-beach",
+        "why": "The far end of the cliff walk."
+      },
+      {
+        "kind": "attraction",
+        "slug": "the-japanese-garden",
+        "why": "A quiet garden a short drive inland."
+      }
+    ]
+  },
+  "tips": [
+    "Ask the lifeguards at Mawgan Porth, when they are on duty, whether the walk round is sensible that day."
+  ],
+  "sources": [
+    {
+      "label": "Visit Newquay – Mawgan Porth Beach",
+      "url": "https://www.visitnewquay.org/things-to-do/mawgan-porth-beach-p473773"
+    },
+    {
+      "label": "South West Coast Path – walk above Beacon Cove",
+      "url": "https://www.southwestcoastpath.org.uk/walksdb/553/"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/65089018",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    }
+  ]
+}

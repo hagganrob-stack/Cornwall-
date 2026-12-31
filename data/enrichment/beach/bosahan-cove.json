@@ -1,0 +1,90 @@
+{
+  "slug": "bosahan-cove",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Bosahan Cove is a sandy pause on the coast path along the south side of the Helford, east of Helford village. You reach it on foot, and it makes a natural place to stop."
+  ],
+  "expect": [
+    {
+      "title": "Sand, not mud",
+      "text": "The cove is near the mouth of the river, which is why it is sandy. The shore gets muddier further up.",
+      "source": 1
+    },
+    {
+      "title": "A view of two gardens",
+      "text": "Trebah and Glendurgan are on the opposite bank, and you can pick them out from this side.",
+      "source": 0
+    },
+    {
+      "title": "Smuggling country",
+      "text": "Past the cove the path comes to Kennel Cottages, built for customs men in the early 1800s.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Getting there",
+      "text": "Walk the coast path from Helford. The nearest public car park on the map is just over 1 km away in a straight line.",
+      "source": 0
+    },
+    {
+      "label": "The garden is separate",
+      "text": "Bosahan's own gardens open in summer, but you can't get into them from the coast path.",
+      "source": 0
+    },
+    {
+      "label": "Facilities",
+      "text": "No toilets, café or lifeguards are mapped here.",
+      "source": 2
+    },
+    {
+      "label": "Dogs",
+      "text": "No council dog restriction is listed here. Privately owned beaches can set their own rules, so read any signs when you arrive.",
+      "source": 3
+    }
+  ],
+  "week": {
+    "slot": "Halfway through a Helford walk",
+    "text": "Bring something to eat, sit on the sand for a while and carry on towards Dennis Head.",
+    "pairWith": [
+      {
+        "kind": "town",
+        "slug": "helford",
+        "why": "The start of the walk."
+      },
+      {
+        "kind": "beach",
+        "slug": "penarvon-cove",
+        "why": "A small cove on the other side of the village."
+      },
+      {
+        "kind": "attraction",
+        "slug": "glendurgan",
+        "why": "For another day, across the river."
+      }
+    ]
+  },
+  "tips": [
+    "Don't swim out into the river. The current along the Helford is strong, even when the surface looks still."
+  ],
+  "sources": [
+    {
+      "label": "Visit Cornwall – south of the Helford walk",
+      "url": "https://www.visitcornwall.com/things-to-do/walking/south-of-the-helford-walk"
+    },
+    {
+      "label": "iWalk Cornwall – Helford to Dennis Head walk",
+      "url": "https://www.iwalkcornwall.co.uk/walk/helford_to_dennis_head?Mode=map"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/115969966",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    }
+  ]
+}

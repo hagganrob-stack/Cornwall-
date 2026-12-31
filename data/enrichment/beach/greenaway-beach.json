@@ -1,0 +1,85 @@
+{
+  "slug": "greenaway-beach",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Greenaway is the largest of the small beaches on the walk round Trebetherick Point, between Daymer Bay and Polzeath. It takes its name from the grassy cliff path itself, which people here call the Greenaway."
+  ],
+  "expect": [
+    {
+      "title": "Rock pools at low tide",
+      "text": "A rock shelf is uncovered as the sea goes out, with pools to search. At high tide you are left with shingly sand.",
+      "source": 0
+    },
+    {
+      "title": "Small coves on the way",
+      "text": "You pass a couple of smaller sandy beaches if you walk round from Polzeath.",
+      "source": 1
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Getting down",
+      "text": "Look for the place where two paths cross on the cliff. The one towards the sea takes you to the beach.",
+      "source": 1
+    },
+    {
+      "label": "Parking",
+      "text": "The nearest public car park on the map is about 480 m away in a straight line.",
+      "source": 2
+    },
+    {
+      "label": "Facilities",
+      "text": "No toilets, café or lifeguards are mapped here.",
+      "source": 2
+    },
+    {
+      "label": "Dogs",
+      "text": "No council dog restriction is listed here. Privately owned beaches can set their own rules, so read any signs when you arrive.",
+      "source": 3
+    }
+  ],
+  "week": {
+    "slot": "Low tide, on foot from Polzeath or Daymer",
+    "text": "Walk round the point, stop here for the pools, and finish on one of the big beaches at either end.",
+    "pairWith": [
+      {
+        "kind": "beach",
+        "slug": "daymer-bay",
+        "why": "Broad, calmer sand at one end of the walk."
+      },
+      {
+        "kind": "beach",
+        "slug": "hayle-bay",
+        "why": "The surf beach at the Polzeath end."
+      },
+      {
+        "kind": "town",
+        "slug": "rock",
+        "why": "For the ferry across to Padstow."
+      }
+    ]
+  },
+  "tips": [
+    "Bring a bucket and shoes with grip for the rocks, and leave the bodyboards for Polzeath."
+  ],
+  "sources": [
+    {
+      "label": "iWalk Cornwall – Greenaway beach",
+      "url": "https://www.iwalkcornwall.co.uk/walks/beach/greenaway"
+    },
+    {
+      "label": "iWalk Cornwall – Polzeath to St Enodoc walk",
+      "url": "https://www.iwalkcornwall.co.uk/walk/polzeath_to_st_enodoc_church?Mode=map"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/113859553",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    }
+  ]
+}

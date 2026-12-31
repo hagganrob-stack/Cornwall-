@@ -1,0 +1,92 @@
+{
+  "slug": "duporth-beach",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Duporth is the next beach along from Charlestown harbour, below a housing development that was once a Butlin's holiday village. The beach is private, but visitors are allowed on it as long as they stick to the rules on the information board.",
+    "You earn it on foot. There are a lot of steps on the coast path whichever side you come from."
+  ],
+  "expect": [
+    {
+      "title": "Sand with rocky edges",
+      "text": "Very little is left at high tide. As it drops you get a sandy beach, with rock pools along both sides.",
+      "source": 0
+    },
+    {
+      "title": "Before the houses",
+      "text": "The old estate here belonged to Charles Rashleigh, who built the port at Charlestown.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Private, with public access",
+      "text": "Read the board before you settle. Fires are one of the things that are not allowed.",
+      "source": 0
+    },
+    {
+      "label": "Getting down",
+      "text": "Come by the coast path from Charlestown or Porthpean, and expect many steps up and down. The gate from the houses is for residents. It is not one for a pushchair.",
+      "source": 1
+    },
+    {
+      "label": "Tide",
+      "text": "Check the times first: at high water you may find hardly any beach.",
+      "source": 0
+    },
+    {
+      "label": "Parking",
+      "text": "Charlestown Car Park is the closest on the map, about 375 m away in a straight line.",
+      "source": 2
+    },
+    {
+      "label": "Dogs",
+      "text": "It isn't on the council's list of restricted beaches, but this one is privately owned, so the board has the final say.",
+      "source": 3
+    }
+  ],
+  "week": {
+    "slot": "Low tide, after Charlestown",
+    "text": "Look round the harbour first, then take the coast path west and spend an hour or two on the sand.",
+    "pairWith": [
+      {
+        "kind": "town",
+        "slug": "charlestown",
+        "why": "The harbour, food and toilets are all back this way."
+      },
+      {
+        "kind": "beach",
+        "slug": "porthpean-beach",
+        "why": "Next along the coast path, and easier to reach by car."
+      },
+      {
+        "kind": "attraction",
+        "slug": "pinetum-gardens",
+        "why": "A calm garden if the steps have finished you off."
+      }
+    ]
+  },
+  "tips": [
+    "Travel light. Every bag comes back up those steps with you."
+  ],
+  "sources": [
+    {
+      "label": "iWalk Cornwall – Duporth beach",
+      "url": "https://www.iwalkcornwall.co.uk/walks/beach/duporth"
+    },
+    {
+      "label": "Wikipedia – Duporth",
+      "url": "https://en.wikipedia.org/wiki/Duporth",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/903026645",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    }
+  ]
+}

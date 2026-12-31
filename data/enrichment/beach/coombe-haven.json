@@ -1,0 +1,80 @@
+{
+  "slug": "coombe-haven",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Coombe Haven is a small cove on the coast path west of Fowey. The path drops to it from St Catherine's Point and climbs steeply out again the other side, so most people meet it as a breather on a longer walk."
+  ],
+  "expect": [
+    {
+      "title": "Once a golf course",
+      "text": "The fields with benches beside the valley were part of Fowey's clifftop golf course until the war. James Allday bought them and gave them to the town in 1951.",
+      "source": 1
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Getting there",
+      "text": "You can come round the coast from Readymoney or walk down the valley from Coombe car park, about 480 m away in a straight line.",
+      "source": 0
+    },
+    {
+      "label": "Steep both sides",
+      "text": "Whichever way you carry on along the coast, it starts with a climb.",
+      "source": 0
+    },
+    {
+      "label": "Facilities",
+      "text": "No toilets, café or lifeguards are mapped here. There are toilets at Readymoney Cove.",
+      "source": 1
+    },
+    {
+      "label": "Dogs",
+      "text": "No council dog restriction is listed here. Privately owned beaches can set their own rules, so read any signs when you arrive.",
+      "source": 3
+    }
+  ],
+  "week": {
+    "slot": "On the walk from Fowey to Polridmouth",
+    "text": "Stop for the view, then keep going to the next cove.",
+    "pairWith": [
+      {
+        "kind": "beach",
+        "slug": "readymoney-cove-beach",
+        "why": "A sandy beach at the Fowey end."
+      },
+      {
+        "kind": "attraction",
+        "slug": "st-catherines-castle",
+        "why": "The small fort you pass on the way."
+      },
+      {
+        "kind": "town",
+        "slug": "fowey",
+        "why": "For lunch when you get back."
+      }
+    ]
+  },
+  "tips": [
+    "Do the walk from Readymoney if you want to finish near toilets and food."
+  ],
+  "sources": [
+    {
+      "label": "South West Coast Path – Fowey and Polridmouth walk",
+      "url": "https://www.southwestcoastpath.org.uk/walksdb/647/printable/"
+    },
+    {
+      "label": "iWalk Cornwall – Fowey to Polridmouth walk",
+      "url": "https://www.iwalkcornwall.co.uk/walk/fowey_to_polridmouth?Mode=map"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/286650785",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "slug": "benoath-cove",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Benoath Cove is the other half of Bossiney Haven, round the headland from the main inlet near Tintagel. When the tide is right out, golden sand runs from one to the other. When it is in, there is no beach at all."
+  ],
+  "expect": [
+    {
+      "title": "Snorkelling",
+      "text": "When the water is calm, try the far ends of the beach. There is a kelp-covered reef on the left.",
+      "source": 0
+    },
+    {
+      "title": "Low-tide only",
+      "text": "Time it right and there is a good stretch of sand. Time it wrong and you will have walked down for nothing.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Mind the way back",
+      "text": "The sand round the headland goes as the tide rises. Leave Benoath in good time, not when your feet get wet.",
+      "source": 0
+    },
+    {
+      "label": "Getting down",
+      "text": "The steps at Bossiney are steep, there are no lifeguards, and it isn't a good choice with young children.",
+      "source": 0
+    },
+    {
+      "label": "Parking",
+      "text": "Bossiney Cove Parking is the closest on the map, about 380 m away in a straight line.",
+      "source": 1
+    },
+    {
+      "label": "Dogs",
+      "text": "No council dog restriction is listed here. Privately owned beaches can set their own rules, so read any signs when you arrive.",
+      "source": 2
+    }
+  ],
+  "week": {
+    "slot": "The hour before low water",
+    "text": "Go down to Bossiney first, then walk round and back while the sea is still going out.",
+    "pairWith": [
+      {
+        "kind": "beach",
+        "slug": "bossiney-haven",
+        "why": "Your way in and your way out."
+      },
+      {
+        "kind": "attraction",
+        "slug": "rocky-valley",
+        "why": "A short gorge walk close by."
+      },
+      {
+        "kind": "attraction",
+        "slug": "st-nectans-waterfall",
+        "why": "A wooded glen for the rest of the day."
+      }
+    ]
+  },
+  "tips": [
+    "Set an alarm on your phone for low tide and start back when it goes off."
+  ],
+  "sources": [
+    {
+      "label": "iWalk Cornwall – Bossiney Haven and Benoath Cove",
+      "url": "https://www.iwalkcornwall.co.uk/walks/beach/bossiney_haven"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/1154239495",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "slug": "hoodny-cove",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Hoodny Cove is the crescent of grey sand just west of the harbour wall at Portwrinkle, on Whitsand Bay. It faces south, so it gets whatever sun is going at any time of year."
+  ],
+  "expect": [
+    {
+      "title": "Sand, then pools",
+      "text": "Greyish sand covers the upper beach. As the tide drops it gives way to a rock shelf with pools.",
+      "source": 0
+    },
+    {
+      "title": "Finny the smuggler",
+      "text": "Portwrinkle's eighteenth-century smuggler Silas Finn is said to have been caught and made to betray his friends. His ghost is supposed to walk the cliffs.",
+      "source": 1
+    },
+    {
+      "title": "A battered harbour",
+      "text": "The quay was rebuilt in 1822 after a storm, and the storms of 2014 knocked another hole in it.",
+      "source": 1
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Where to sit",
+      "text": "The far western end is the more sheltered part when the wind is south-westerly.",
+      "source": 0
+    },
+    {
+      "label": "Parking",
+      "text": "The nearest public car park on the map is about 295 m away in a straight line.",
+      "source": 2
+    },
+    {
+      "label": "Facilities",
+      "text": "No toilets, café or lifeguards are mapped here.",
+      "source": 2
+    },
+    {
+      "label": "Dogs",
+      "text": "Dogs aren't allowed during the daytime in the height of summer. Check the sign for the current dates and hours.",
+      "source": 3
+    }
+  ],
+  "week": {
+    "slot": "Low tide with a net and bucket",
+    "text": "Do the pools here, then look round the harbour.",
+    "pairWith": [
+      {
+        "kind": "beach",
+        "slug": "portwrinkle-harbour-beach",
+        "why": "Inside the harbour walls next door."
+      },
+      {
+        "kind": "beach",
+        "slug": "finnygook-beach",
+        "why": "Along the shore to the west."
+      },
+      {
+        "kind": "town",
+        "slug": "downderry",
+        "why": "The next village along the coast."
+      }
+    ]
+  },
+  "tips": [
+    "Come as the tide is falling. The pools are at the lower end, so there is less to see at high water."
+  ],
+  "sources": [
+    {
+      "label": "iWalk Cornwall – Portwrinkle beaches",
+      "url": "https://www.iwalkcornwall.co.uk/walks/beach/portwrinkle"
+    },
+    {
+      "label": "iWalk Cornwall – Portwrinkle to Downderry walk",
+      "url": "https://www.iwalkcornwall.co.uk/walk/portwrinkle_to_downderry?Mode=map"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/996646017",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    }
+  ]
+}

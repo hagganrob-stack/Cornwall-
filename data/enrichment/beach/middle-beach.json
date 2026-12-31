@@ -1,0 +1,76 @@
+{
+  "slug": "middle-beach",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Middle Beach is what it says: the stretch at Bude between Summerleaze and Crooklets. At low tide all three are one long beach, and you may cross this bit without noticing it has its own name."
+  ],
+  "expect": [
+    {
+      "title": "Sand between ridges",
+      "text": "Lines of rock run down this part of the shore with patches of sand between them, which is good for pools and less good for ball games.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Lifeguards",
+      "text": "RNLI lifeguards are listed here for part of the year. Swim between the flags, wherever they have been put that day.",
+      "source": 2
+    },
+    {
+      "label": "Parking and toilets",
+      "text": "A public car park is mapped about 150 m away and toilets about 100 m, both in a straight line. Two cafés or kiosks are mapped within 300 m.",
+      "source": 2
+    },
+    {
+      "label": "Tide",
+      "text": "The joined-up beach is a low-tide thing. As the sea comes in, go back to one end or the other.",
+      "source": 0
+    },
+    {
+      "label": "Dogs",
+      "text": "No council ban is listed for this stretch, but there are summer rules on the beaches at both ends. Read the signs before you walk through.",
+      "source": 1
+    }
+  ],
+  "week": {
+    "slot": "Low tide, walking the length of Bude's sands",
+    "text": "Start at the sea pool, cross here for the rock pools and finish at Crooklets.",
+    "pairWith": [
+      {
+        "kind": "beach",
+        "slug": "summerleaze-beach",
+        "why": "The sea pool end."
+      },
+      {
+        "kind": "beach",
+        "slug": "crooklets-beach",
+        "why": "The surfers' end."
+      },
+      {
+        "kind": "town",
+        "slug": "bude",
+        "why": "The town is just behind."
+      }
+    ]
+  },
+  "tips": [
+    "If you want open sand for a game of cricket, set up on Summerleaze instead."
+  ],
+  "sources": [
+    {
+      "label": "iWalk Cornwall – Crooklets beach",
+      "url": "https://www.iwalkcornwall.co.uk/walks/beach/crooklets"
+    },
+    {
+      "label": "Visit Bude – beaches",
+      "url": "https://www.visitbude.info/visit/beaches/"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/837076238",
+      "licence": "ODbL"
+    }
+  ]
+}

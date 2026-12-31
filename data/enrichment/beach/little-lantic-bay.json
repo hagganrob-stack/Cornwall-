@@ -1,0 +1,81 @@
+{
+  "slug": "little-lantic-bay",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Little Lantic is the small beach beside the main one at Lantic Bay, near Polruan. There is no path down to it. You can only walk across from Great Lantic at low tide, and the sea takes that route away again."
+  ],
+  "expect": [
+    {
+      "title": "Pale sand, facing south",
+      "text": "Both beaches sit inside the curve of the bay, which keeps some of the wind off.",
+      "source": 0
+    },
+    {
+      "title": "Great Lantic first",
+      "text": "The main beach has steps. This one is an extra for when the tide allows.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Know the tide before you cross",
+      "text": "As the sea comes in, Little Lantic is cut off, with no way out up the cliff. If you aren't sure of the times, stay on the main beach.",
+      "source": 0
+    },
+    {
+      "label": "Parking",
+      "text": "Lantic Bay Car Park is the closest, about 670 m away in a straight line.",
+      "source": 1
+    },
+    {
+      "label": "Facilities",
+      "text": "No toilets, café or lifeguards are mapped here, so nobody will be there to warn you about the tide.",
+      "source": 1
+    },
+    {
+      "label": "Dogs",
+      "text": "No council dog restriction is listed here. Privately owned beaches can set their own rules, so read any signs when you arrive.",
+      "source": 2
+    }
+  ],
+  "week": {
+    "slot": "A low-tide hour within a day at Lantic Bay",
+    "text": "Cross while the tide is still going out and come back before it turns.",
+    "pairWith": [
+      {
+        "kind": "beach",
+        "slug": "lantic-bay",
+        "why": "The main beach, and the place to base yourself."
+      },
+      {
+        "kind": "town",
+        "slug": "polruan",
+        "why": "A village on the Fowey estuary."
+      },
+      {
+        "kind": "attraction",
+        "slug": "hall-walk",
+        "why": "A wooded walk above the river."
+      }
+    ]
+  },
+  "tips": [
+    "Leave your bags on the main beach side, so that a quick look doesn't become a long stay."
+  ],
+  "sources": [
+    {
+      "label": "iWalk Cornwall – Lantic Bay",
+      "url": "https://www.iwalkcornwall.co.uk/walks/beach/lantic_bay"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/1149387349",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-// Forecast for ten points in Cornwall from MET Norway (api.met.no), licensed CC BY 4.0.
+// Forecast for a spread of points in Cornwall from MET Norway (api.met.no), licensed CC BY 4.0.
 // Their terms ask every service to say who it is, so this stays switched off until WEATHER_USER_AGENT is set
 // to something like "example.co.uk hello@example.co.uk". Pages simply leave the forecast out until then.
 // Visitors never call MET Norway: answers are cached here for an hour, longer than the forecast's own expiry time.

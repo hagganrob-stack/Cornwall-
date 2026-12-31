@@ -1,0 +1,90 @@
+{
+  "slug": "little-molunan",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Little Molunan is a scrap of coarse sand below St Anthony Head that disappears completely at high tide. It is worth a look if you are already walking the headland, but not worth crossing Cornwall for."
+  ],
+  "expect": [
+    {
+      "title": "Two beaches on a low tide",
+      "text": "A ridge of rock divides it from Great Molunan. You can cross the ridge when the tide is low, and on low springs the sand of both joins up beneath it.",
+      "source": 0
+    },
+    {
+      "title": "Coarse sand",
+      "text": "The grains are chunky, and there isn't much room, so a few people fill it.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Getting down",
+      "text": "You reach it on foot from the coast path by climbing down over the rocks, just before a footbridge.",
+      "source": 1
+    },
+    {
+      "label": "Tide",
+      "text": "The whole beach goes underwater. Come down on a falling tide and don't let the sea get between you and the rocks you climbed down.",
+      "source": 0
+    },
+    {
+      "label": "Parking and toilets",
+      "text": "St Anthony Head car park is about 200 m away and public toilets are mapped about 250 m away, both in a straight line.",
+      "source": 2
+    },
+    {
+      "label": "Lifeguards",
+      "text": "None are listed.",
+      "source": 2
+    },
+    {
+      "label": "Dogs",
+      "text": "No council dog restriction is listed here. Privately owned beaches can set their own rules, so read any signs when you arrive.",
+      "source": 3
+    }
+  ],
+  "week": {
+    "slot": "An hour around low water",
+    "text": "Fit it into a morning on St Anthony Head, and check the tide before you set off.",
+    "pairWith": [
+      {
+        "kind": "attraction",
+        "slug": "national-trust-st-anthony-head",
+        "why": "The reason to come; the beach is the bonus."
+      },
+      {
+        "kind": "beach",
+        "slug": "great-molunan",
+        "why": "The larger of the two."
+      },
+      {
+        "kind": "town",
+        "slug": "st-mawes",
+        "why": "Across the water, with places to eat."
+      }
+    ]
+  },
+  "tips": [
+    "If you only have time for one of the two, make it Great Molunan, which has more sand."
+  ],
+  "sources": [
+    {
+      "label": "iWalk Cornwall – Little Molunan",
+      "url": "https://www.iwalkcornwall.co.uk/walks/beach/little_molunan"
+    },
+    {
+      "label": "iWalk Cornwall – St Anthony Head walk",
+      "url": "https://www.iwalkcornwall.co.uk/walk/st_anthonys_head?Mode=map"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/146452083",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    }
+  ]
+}

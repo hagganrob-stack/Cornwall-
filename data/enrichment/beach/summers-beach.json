@@ -1,0 +1,71 @@
+{
+  "slug": "summers-beach",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Summers is the main beach in St Mawes, a short walk along the front from the quay. It is small, but it looks south-west across the harbour and holds the sun into the afternoon."
+  ],
+  "expect": [
+    {
+      "title": "Better as the tide falls",
+      "text": "High tide leaves a thin strip of shingle. Lower down there is finer sand, with rocks and pools.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Parking and toilets",
+      "text": "The Quay Car Park and the public toilets are each about 200 m away in a straight line. Three cafés or kiosks are mapped within 300 m.",
+      "source": 1
+    },
+    {
+      "label": "Lifeguards",
+      "text": "No lifeguards are listed here.",
+      "source": 1
+    },
+    {
+      "label": "Dogs",
+      "text": "Dogs aren't allowed during the daytime in the height of summer. Check the sign for the current dates and hours.",
+      "source": 2
+    }
+  ],
+  "week": {
+    "slot": "A sunny afternoon in St Mawes",
+    "text": "See the village first and come down when the tide has dropped a bit.",
+    "pairWith": [
+      {
+        "kind": "town",
+        "slug": "st-mawes",
+        "why": "For lunch and the ferry quay."
+      },
+      {
+        "kind": "attraction",
+        "slug": "national-trust-st-anthony-head",
+        "why": "The headland opposite."
+      },
+      {
+        "kind": "beach",
+        "slug": "towan",
+        "why": "A larger beach on the open side of the Roseland."
+      }
+    ]
+  },
+  "tips": [
+    "Check the tide before you promise anyone sandcastles."
+  ],
+  "sources": [
+    {
+      "label": "iWalk Cornwall – Summers beach",
+      "url": "https://www.iwalkcornwall.co.uk/walks/beach/summers"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/1521269265",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    }
+  ]
+}

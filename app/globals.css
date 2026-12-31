@@ -119,7 +119,7 @@ body:has([data-hero]) .site-head[data-top='true'] .logo-accent { color: var(--co
 .slider::-moz-range-thumb { width: 27px; height: 27px; border-radius: 99px; border: 4px solid #fff; background: var(--thumb); box-shadow: 0 3px 14px rgb(11 29 46 / .45); }
 
 @layer components {
-  .scroller { position: relative; display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
+  .scroller { position: relative; scroll-padding-inline: 1rem; display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
   .scroller > * { flex: none; min-width: 0; scroll-snap-align: start; }
 }
 main:has(> section:last-child) + footer { margin-top: 0; }

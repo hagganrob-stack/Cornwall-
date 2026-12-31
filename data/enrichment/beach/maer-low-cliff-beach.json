@@ -1,0 +1,94 @@
+{
+  "slug": "maer-low-cliff-beach",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Maer Low Cliff is the shingly shore north of Crooklets at Bude, below the grassy cliffs of Maer Down. For most of the day it is a separate, rocky foreshore; only a very low tide links it to Crooklets on the sand."
+  ],
+  "expect": [
+    {
+      "title": "Low-tide sand",
+      "text": "When the sea drops far enough you can pass Wrangle Point and walk on towards Northcott Mouth.",
+      "source": 0
+    },
+    {
+      "title": "A wreck further on",
+      "text": "The propeller shaft and boilers of the Belém, lost in 1917, show at low tide at the far end of Northcott Mouth.",
+      "source": 2
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Easy to get cut off",
+      "text": "The tide here can rise and fall by about seven metres. Check the times, set out while it is falling, and turn back well before it comes in.",
+      "source": 1
+    },
+    {
+      "label": "Getting there",
+      "text": "Think of it as part of a beach walk from Crooklets. The coast path along the top is the safe alternative.",
+      "source": 0
+    },
+    {
+      "label": "Parking",
+      "text": "The nearest public car park on the map is about 385 m away in a straight line.",
+      "source": 3
+    },
+    {
+      "label": "Lifeguards",
+      "text": "None are listed on this stretch. Swim at Crooklets instead.",
+      "source": 3
+    },
+    {
+      "label": "Dogs",
+      "text": "No council dog restriction is listed here. Privately owned beaches can set their own rules, so read any signs when you arrive.",
+      "source": 4
+    }
+  ],
+  "week": {
+    "slot": "A very low spring tide",
+    "text": "Walk out along the sand and come home along the cliff.",
+    "pairWith": [
+      {
+        "kind": "beach",
+        "slug": "crooklets-beach",
+        "why": "The start of the walk, and the place to swim."
+      },
+      {
+        "kind": "town",
+        "slug": "bude",
+        "why": "For the sea pool and somewhere to eat."
+      },
+      {
+        "kind": "attraction",
+        "slug": "the-castle-bude",
+        "why": "Something indoors for afterwards."
+      }
+    ]
+  },
+  "tips": [
+    "Ask the lifeguards at Crooklets about the tide before you set off, if they are on duty."
+  ],
+  "sources": [
+    {
+      "label": "iWalk Cornwall – Crooklets beach",
+      "url": "https://www.iwalkcornwall.co.uk/walks/beach/crooklets"
+    },
+    {
+      "label": "iWalk Cornwall – Northcott Mouth",
+      "url": "https://www.iwalkcornwall.co.uk/walks/beach/northcott_mouth"
+    },
+    {
+      "label": "iWalk Cornwall – Bude to Northcott Mouth walk",
+      "url": "https://www.iwalkcornwall.co.uk/walk/bude_to_northcott_mouth?Mode=map"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/9660751026",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    }
+  ]
+}

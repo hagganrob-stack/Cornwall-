@@ -1,0 +1,86 @@
+{
+  "slug": "booley-beach",
+  "written": "2026-12-31",
+  "reviewedByRob": false,
+  "overview": [
+    "Booley is a small cove tucked between Polkerris and the big open sands at Par. You walk to it along the coast path, and for a good part of the day there is nothing to see: the sand only appears as the tide goes out."
+  ],
+  "expect": [
+    {
+      "title": "Rock pools on the left",
+      "text": "A reef runs down the left-hand side and is uncovered as the water drops, leaving pools to poke about in.",
+      "source": 0
+    },
+    {
+      "title": "Seaweed after a blow",
+      "text": "Kelp grows thickly on the reef, and a storm can leave heaps of it on the sand.",
+      "source": 0
+    }
+  ],
+  "goodToKnow": [
+    {
+      "label": "Getting down",
+      "text": "A stony path drops from the coast path. There is no road to the beach.",
+      "source": 0
+    },
+    {
+      "label": "Tide",
+      "text": "Little or no sand is left at high water. On the very lowest spring tides the cove joins up with Par, but don't rely on that as your way back.",
+      "source": 0
+    },
+    {
+      "label": "Parking",
+      "text": "Polkerris Car Park is the closest on the map, about 450 m in a straight line.",
+      "source": 1
+    },
+    {
+      "label": "Facilities",
+      "text": "None are mapped at the cove. No lifeguards are listed either.",
+      "source": 1
+    },
+    {
+      "label": "Dogs",
+      "text": "No council dog restriction is listed here. Privately owned beaches can set their own rules, so read any signs when you arrive.",
+      "source": 2
+    }
+  ],
+  "week": {
+    "slot": "The quiet half of a day at Par or Polkerris",
+    "text": "Go for an hour either side of low tide, pools first, then head back to somewhere with a loo.",
+    "pairWith": [
+      {
+        "kind": "beach",
+        "slug": "par-sands",
+        "why": "Wide sand next door that doesn't vanish at high tide."
+      },
+      {
+        "kind": "town",
+        "slug": "fowey",
+        "why": "A harbour town for the rest of the day."
+      },
+      {
+        "kind": "attraction",
+        "slug": "st-catherines-castle",
+        "why": "A small coastal fort above the Fowey estuary."
+      }
+    ]
+  },
+  "tips": [
+    "Start as the tide is still falling, so you have the pools at their fullest stretch and time in hand."
+  ],
+  "sources": [
+    {
+      "label": "iWalk Cornwall – Booley beach",
+      "url": "https://www.iwalkcornwall.co.uk/walks/beach/booley"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/917180911",
+      "licence": "ODbL"
+    },
+    {
+      "label": "Cornwall Council (dogs on beaches)",
+      "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/"
+    }
+  ]
+}

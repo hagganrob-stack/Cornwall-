@@ -23,6 +23,8 @@ const ICON = { b: 'beach', t: 'things', f: 'food' };
 // Things worth knowing about this place on this date.
 function notes(p, iso, week) {
   const out = [];
+  if (p.no) out.push('You can’t get down to the sand here');
+  if (p.care) out.push('Read the safety notes before you go');
   if (week.dog && p.k === 'b' && p.dog && (!iso || inForce(p.dog, iso.slice(5)))) out.push(p.dog.type === 'leads' ? `Dogs on leads${hours(p.dog)}${iso ? '' : ' in season'}` : `No dogs${hours(p.dog)}${iso ? '' : ' in season'}`);
   if (closedOn(p, iso)) out.push(`Listed as closed on ${niceDate(iso, { weekday: 'long' })}s`);
   return out;
@@ -63,7 +65,7 @@ function Suggest({ d, iso, from, places, week, size }) {
   const taken = new Set(week.items.map((i) => i.k + i.s));
   const test = ASKS.find(([k]) => k === ask)?.[2];
   const list = !test || !from ? [] : places
-    .filter((p) => test(p) && !taken.has(p.k + p.s) && !closedOn(p, iso) && !(week.dog && ((p.k === 'b' && p.dog && inForce(p.dog, (iso || '2000-07-15').slice(5))) || (p.k === 'f' && !p.dogOk))) && (p.k !== 'f' || p.rate >= 4.3))
+    .filter((p) => test(p) && !p.no && !p.care && !taken.has(p.k + p.s) && !closedOn(p, iso) && !(week.dog && ((p.k === 'b' && p.dog && inForce(p.dog, (iso || '2000-07-15').slice(5))) || (p.k === 'f' && !p.dogOk))) && (p.k !== 'f' || p.rate >= 4.3))
     .map((p) => { const m = drive(from.i, p.i); return { p, m, by: m ?? 5 + haversine(from, p) * 1.8 }; }).sort((a, b) => a.by - b.by).slice(0, 4);
   return (
     <div className="no-print">
