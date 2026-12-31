@@ -13,6 +13,7 @@ import HoursTable from '../../../components/HoursTable';
 import OsmMap from '../../../components/OsmMap';
 import Nearby from '../../../components/Nearby';
 import JsonLd from '../../../components/JsonLd';
+import InOurGuides from '../../../components/InOurGuides';
 import { Container, Crumbs, WeVisited, StayNearby, Sources } from '../../../components/Blocks';
 
 export const dynamicParams = false;
@@ -96,6 +97,7 @@ export default async function FoodPage({ params }) {
 
           {v.address ? <p className="mt-8 text-sm text-atlantic-950/70"><strong>Address:</strong> {v.address}</p> : null}
           <StayNearby place={v} />
+          <InOurGuides about={`f/${v.slug}`} />
           <Sources sources={v.sources} lastChecked={v.lastChecked} note="Type, hours, address and the Google rating come from the Google Maps listing; facilities come only from the venue’s own website. We don’t use Google’s photos or review text." />
         </div>
         <aside className="space-y-6 lg:sticky lg:top-24 lg:self-start">

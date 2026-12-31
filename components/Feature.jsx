@@ -73,7 +73,7 @@ export function Know({ rows, children }) {
 }
 
 // One place in the story. layout: 'side' (photo and facts stay in view beside the text), 'flip' (same, other side),
-// 'wide' (photo across the page), 'plain' (no photo). `p` is a numbered pick.
+// 'wide' (photo across the page, or beside the facts when the file is too small to stretch), 'plain' (no photo). `p` is a numbered pick.
 export function Stop({ p, n, title, deck, know, extra, layout = 'side', caption, alt, img = p.img, more, children, aspect }) {
   const head = (
     <header>
@@ -85,6 +85,13 @@ export function Stop({ p, n, title, deck, know, extra, layout = 'side', caption,
   const rail = <div>{know ? <Know rows={know}>{extra}</Know> : extra}{link ? <p className="mt-4"><Link href={link[0]} className="link-arrow !text-[15px]">{link[1]} →</Link></p> : null}</div>;
   const dot = <a href="#map" aria-label={`Number ${n} on the map`} className="mb-4 inline-grid h-9 w-9 place-items-center rounded-full bg-sun-300 text-[16px] font-bold text-atlantic-950 no-underline tabular-nums hover:bg-sun-500 hover:text-atlantic-950">{n}</a>;
   const body = <div className="feature-copy mt-7">{children}</div>;
+  if (layout === 'wide' && !(img?.width >= 1200))
+    return (
+      <section id={`pick-${n}`} className="mt-24 grid scroll-mt-20 grid-cols-1 gap-10 sm:mt-32 lg:grid-cols-[minmax(0,1fr)_18.5rem] lg:gap-20">
+        <div className="min-w-0 max-w-[48rem]"><Pic image={img} alt={alt || p.name} caption={caption} aspect="aspect-[4/3] sm:aspect-[3/2]" sizes="(min-width: 1024px) 768px, 100vw" /><div className="mt-10 max-w-[43rem]">{dot}{head}{body}</div></div>
+        <div className="lg:sticky lg:top-24 lg:self-start">{rail}</div>
+      </section>
+    );
   if (layout === 'wide')
     return (
       <section id={`pick-${n}`} className="mt-24 scroll-mt-20 sm:mt-32">

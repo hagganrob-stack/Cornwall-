@@ -6,7 +6,7 @@ import FeatureCards from '../../components/FeatureCards';
 import ToolHero from '../../components/ToolHero';
 import { Container, SectionHeading } from '../../components/Blocks';
 
-export const metadata = { alternates: { canonical: '/guides/' }, title: 'Guides and tools for a week in Cornwall', description: 'The best walks and surf beaches, paddleboarding, seals, ready-made weeks, when to visit, where to stay, events and practical advice.' };
+export const metadata = { alternates: { canonical: '/guides/' }, title: 'Guides and tools for a week in Cornwall', description: 'The best walks, towns, pubs, surf beaches and sea pools in Cornwall, a seven-day road trip, ready-made weeks, when to visit and where to stay.' };
 const BIG = [
   ['/weeks/', 'Itineraries', `${weeks.length} day-by-day plans for 3, 5 or 7 days.`, '#0d7f78'],
   ['/where-to-stay/', 'Where should we stay?', 'A few questions, then three towns with reasons.', '#c2412d'],
