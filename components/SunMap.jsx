@@ -32,6 +32,7 @@ export default function SunMap({ rows, labels }) {
   const [month, setMonth] = useState(8);
   const [active, setActive] = useState(null);
   const [playing, setPlaying] = useState(false);
+  const moved = useRef(false); // true once the visitor has dragged or paused the sun, so play carries on from there
   const wrap = useRef(null);
   // Live wind: the average of the forecast points for this hour, used until someone picks a direction.
   const weather = useWeather();
@@ -61,7 +62,7 @@ export default function SunMap({ rows, labels }) {
   // "Play the day": sunrise to sunset in about ten seconds.
   useEffect(() => {
     if (!playing) return;
-    let id, last = performance.now(), cur = m >= set - 5 ? rise : m;
+    let id, last = performance.now(), cur = moved.current && m < set - 5 ? m : rise;
     const step = (t) => {
       cur += ((t - last) / 10000) * (set - rise);
       last = t;
@@ -116,8 +117,8 @@ export default function SunMap({ rows, labels }) {
             {lens === 'sun' ? (
               <>
                 <div className="mt-4 flex items-center gap-3">
-                  <button type="button" onClick={() => setPlaying((p) => !p)} aria-label={playing ? 'Pause' : 'Play the day from sunrise to sunset'} className="grid h-12 w-12 shrink-0 place-items-center rounded-full bg-sun-500 text-atlantic-950 hover:bg-sun-300"><Icon name={playing ? 'pause' : 'play'} /></button>
-                  <input id="sun-time" type="range" className="slider" min={rise} max={set} value={m} onChange={(e) => (setPlaying(false), setMin(+e.target.value))} aria-label="Time of day" aria-valuetext={clock(at(date, m))} style={{ '--thumb': '#f7b32b', '--track': 'linear-gradient(90deg,#e58a4e,#ffd98a 22%,#8fdcd2 50%,#ffd98a 78%,#e0693d)' }} />
+                  <button type="button" onClick={() => { if (playing) moved.current = true; setPlaying(!playing); }} aria-label={playing ? 'Pause' : 'Play the day from sunrise to sunset'} className="grid h-12 w-12 shrink-0 place-items-center rounded-full bg-sun-500 text-atlantic-950 hover:bg-sun-300"><Icon name={playing ? 'pause' : 'play'} /></button>
+                  <input id="sun-time" type="range" className="slider" min={rise} max={set} value={m} onChange={(e) => { moved.current = true; setPlaying(false); setMin(+e.target.value); }} aria-label="Time of day" aria-valuetext={clock(at(date, m))} style={{ '--thumb': '#f7b32b', '--track': 'linear-gradient(90deg,#e58a4e,#ffd98a 22%,#8fdcd2 50%,#ffd98a 78%,#e0693d)' }} />
                 </div>
                 <div className="mt-1 flex justify-between pl-[60px] text-[14px] text-white/80 tabular-nums"><span>Sunrise {clock(at(date, rise))}</span><span>Sunset {clock(at(date, set))}</span></div>
                 <label htmlFor="sun-date" className="mt-3 flex items-center gap-3 text-[15px] text-white/85">

@@ -1,0 +1,562 @@
+{
+ "bude": {
+  "means": "Nobody knows. The Cornish form only adds “cove” to it",
+  "cornish": "Porthbud",
+  "sure": "Unknown",
+  "dot": "Bude|879|184",
+  "source": "https://akademikernewek.cornishdictionary.org.uk/place-names/content/bude-1?locale=en"
+ },
+ "widemouth-bay": {
+  "means": "English: the wide mouth or gap; the Cornish is a rendering of it",
+  "cornish": "Aswaledan",
+  "sure": "Likely",
+  "dot": "Widemouth Bay|871|218",
+  "source": "https://akademikernewek.cornishdictionary.org.uk/place-names/content/widemouth-bay?locale=en"
+ },
+ "crackington-haven": {
+  "means": "Sandstone cove, going by the Cornish form",
+  "cornish": "Porthkragen",
+  "sure": "Likely",
+  "dot": "Crackington Haven|815|267",
+  "source": "https://akademikernewek.cornishdictionary.org.uk/place-names/content/crackington-haven?locale=en"
+ },
+ "boscastle": {
+  "means": "Castle of the Bottereaux, a Norman family; not bos, dwelling",
+  "cornish": "Kastelboterel",
+  "sure": "Agreed",
+  "dot": "Boscastle|778|330",
+  "source": "https://akademikernewek.cornishdictionary.org.uk/place-names/content/boscastle?locale=en"
+ },
+ "tintagel": {
+  "means": "Probably “fort of the narrow neck”. The village itself was Trevena, “farm on the hill-slope”",
+  "cornish": "Trevena",
+  "sure": "Argued over",
+  "dot": "Tintagel|740|352",
+  "source": "https://en.wikipedia.org/wiki/Tintagel"
+ },
+ "port-isaac": {
+  "means": "Corn port; no Isaac",
+  "cornish": "Porthysek",
+  "sure": "Agreed",
+  "dot": "Port Isaac|686|425",
+  "source": "https://akademikernewek.cornishdictionary.org.uk/place-names/content/port-isaac?locale=en"
+ },
+ "polzeath": {
+  "means": "Dry pool",
+  "cornish": "Pollsygh",
+  "sure": "Agreed",
+  "dot": "Polzeath|630|446",
+  "source": "https://akademikernewek.cornishdictionary.org.uk/place-names/content/polzeath?locale=en"
+ },
+ "rock": {
+  "means": "English, short for Black Rock (Blaketorre, then Black Rock). Its older Cornish name means end of the stones",
+  "cornish": "Pennmeyn",
+  "sure": "Likely",
+  "dot": "Rock|628|477",
+  "source": "https://akademikernewek.cornishdictionary.org.uk/place-names/content/rock-0?locale=en"
+ },
+ "wadebridge": {
+  "means": "The bridge at the ford (Old English waed)",
+  "cornish": "Ponswad",
+  "sure": "Agreed",
+  "dot": "Wadebridge|650|504",
+  "source": "https://akademikernewek.cornishdictionary.org.uk/place-names/content/wadebridge?locale=en"
+ },
+ "padstow": {
+  "means": "Petroc’s holy place. The Cornish name is a different one, enclosure of Gwedhenek",
+  "cornish": "Lannwedhenek",
+  "sure": "Agreed",
+  "dot": "Padstow|615|483",
+  "source": "https://akademikernewek.cornishdictionary.org.uk/place-names/content/padstow-0?locale=en"
+ },
+ "trevone": {
+  "means": "Farm on the river",
+  "cornish": "Treavon",
+  "sure": "Agreed",
+  "dot": "Trevone|590|479",
+  "source": "https://akademikernewek.cornishdictionary.org.uk/place-names/content/trevone-0?locale=en"
+ },
+ "harlyn": {
+  "means": "Facing the pool",
+  "cornish": "Arlynn",
+  "sure": "Agreed",
+  "dot": "Harlyn|575|483",
+  "source": "https://akademikernewek.cornishdictionary.org.uk/place-names/content/harlyn?locale=en"
+ },
+ "constantine-bay": {
+  "means": "Bay by St Constantine’s church",
+  "cornish": "Egloskostentin",
+  "sure": "Agreed",
+  "dot": "Constantine Bay|565|491",
+  "source": "https://akademikernewek.cornishdictionary.org.uk/place-names/content/constantine-bay?locale=en"
+ },
+ "porthcothan": {
+  "means": "Cove of the open or public people, from a word paralleled in Welsh",
+  "cornish": "Porthkehoodhon",
+  "sure": "Likely",
+  "dot": "Porthcothan|559|514",
+  "source": "https://akademikernewek.cornishdictionary.org.uk/place-names/content/porthcothan?locale=en"
+ },
+ "mawgan-porth": {
+  "means": "The cove of Mawgan parish. The older name holds a possible family name",
+  "cornish": "Porthgluwyan",
+  "sure": "Agreed",
+  "dot": "Mawgan Porth|551|558",
+  "source": "https://akademikernewek.cornishdictionary.org.uk/place-names/content/mawgan-porth-0?locale=en"
+ },
+ "st-mawgan": {
+  "means": "Named for St Mawgan; the older name is Lanherne",
+  "cornish": "Lannhernow",
+  "sure": "Agreed",
+  "dot": "St Mawgan|575|570",
+  "source": "https://akademikernewek.cornishdictionary.org.uk/place-names/content/saint-mawgan-1?locale=en"
+ },
+ "newquay": {
+  "means": "English new quay. The older name is a dune where animals grazed or exercised",
+  "cornish": "Tewynblustri",
+  "sure": "Agreed",
+  "dot": "Newquay|523|615",
+  "source": "https://akademikernewek.cornishdictionary.org.uk/place-names/content/newquay?locale=en"
+ },
+ "crantock": {
+  "means": "Named for St Carantoc; the Cornish name is a different one",
+  "cornish": "Lanngorrow",
+  "sure": "Agreed",
+  "dot": "Crantock|499|626",
+  "source": "https://akademikernewek.cornishdictionary.org.uk/place-names/content/crantock-1?locale=en"
+ },
+ "holywell": {
+  "means": "English holy well. The older Cornish name of the settlement is farm in the hollow",
+  "cornish": "Tregew",
+  "sure": "Likely",
+  "dot": "Holywell|484|645",
+  "source": "https://akademikernewek.cornishdictionary.org.uk/place-names/content/holywell?locale=en"
+ },
+ "perranporth": {
+  "means": "St Piran’s cove",
+  "cornish": "Porthperan",
+  "sure": "Agreed",
+  "dot": "Perranporth|471|685",
+  "source": "https://akademikernewek.cornishdictionary.org.uk/place-names/content/perranporth-0?locale=en"
+ },
+ "st-agnes": {
+  "means": "Named for St Agnes; the older name is Anek’s hill",
+  "cornish": "Breanek",
+  "sure": "Agreed",
+  "dot": "St Agnes|437|720",
+  "source": "https://akademikernewek.cornishdictionary.org.uk/place-names/content/st-agnes-0?locale=en"
+ },
+ "porthtowan": {
+  "means": "Cove of the sand dunes",
+  "cornish": "Porthtewyn",
+  "sure": "Agreed",
+  "dot": "Porthtowan|415|751",
+  "source": "https://akademikernewek.cornishdictionary.org.uk/place-names/content/porthtowan?locale=en"
+ },
+ "portreath": {
+  "means": "Beach cove",
+  "cornish": "Porthtreth",
+  "sure": "Agreed",
+  "dot": "Portreath|381|773",
+  "source": "https://akademikernewek.cornishdictionary.org.uk/place-names/content/portreath?locale=en"
+ },
+ "gwithian": {
+  "means": "From its saint, Gwithian",
+  "cornish": "S. Godhyan",
+  "sure": "Agreed",
+  "dot": "Gwithian|316|814",
+  "source": "https://akademikernewek.cornishdictionary.org.uk/place-names/content/gwithian-0?locale=en"
+ },
+ "hayle": {
+  "means": "Estuary",
+  "cornish": "Heyl",
+  "sure": "Agreed",
+  "dot": "Hayle|296|854",
+  "source": "https://akademikernewek.cornishdictionary.org.uk/place-names/content/hayle-1?locale=en"
+ },
+ "lelant": {
+  "means": "Church enclosure of Anta",
+  "cornish": "Lannanta",
+  "sure": "Agreed",
+  "dot": "Lelant|280|853",
+  "source": "https://akademikernewek.cornishdictionary.org.uk/place-names/content/lelant?locale=en"
+ },
+ "carbis-bay": {
+  "means": "From an older name, Carbons, built from cart + bridge. The bay’s Cornish name is separate and obscure",
+  "cornish": "Porthreptor",
+  "sure": "Likely",
+  "dot": "Carbis Bay|263|840",
+  "source": "https://akademikernewek.cornishdictionary.org.uk/place-names/content/carbis-bay-1?locale=en"
+ },
+ "st-ives": {
+  "means": "Named for St Ia, a woman; Porthia is Ia’s cove",
+  "cornish": "Porthia",
+  "sure": "Agreed",
+  "dot": "St Ives|253|826",
+  "source": "https://akademikernewek.cornishdictionary.org.uk/place-names/content/st-ives-0?locale=en"
+ },
+ "zennor": {
+  "means": "From its saint, Senar; the Cornish is Senar’s church",
+  "cornish": "Eglossenar",
+  "sure": "Agreed",
+  "dot": "Zennor|195|845",
+  "source": "https://akademikernewek.cornishdictionary.org.uk/place-names/content/zennor-1?locale=en"
+ },
+ "pendeen": {
+  "means": "Fort headland (from Pendeen Watch and manor). The village’s Cornish name is upper Boscaswell",
+  "cornish": "Boskaswal Wartha",
+  "sure": "Agreed",
+  "dot": "Pendeen|132|887",
+  "source": "https://akademikernewek.cornishdictionary.org.uk/place-names/content/pendeen?locale=en"
+ },
+ "st-just": {
+  "means": "Named for St Just; Lannust is Just’s church enclosure",
+  "cornish": "Lannust",
+  "sure": "Agreed",
+  "dot": "St Just|120|916",
+  "source": "https://akademikernewek.cornishdictionary.org.uk/place-names/content/saint-just-2?locale=en"
+ },
+ "sennen-cove": {
+  "means": "Cove of St Senan",
+  "cornish": "Porthsenan",
+  "sure": "Agreed",
+  "dot": "Sennen Cove|105|966",
+  "source": "https://akademikernewek.cornishdictionary.org.uk/place-names/content/sennen-cove?locale=en"
+ },
+ "porthcurno": {
+  "means": "Cove of horns, or corners",
+  "cornish": "Porthkornow",
+  "sure": "Likely",
+  "dot": "Porthcurno|137|1001",
+  "source": "https://akademikernewek.cornishdictionary.org.uk/place-names/content/porthcurno?locale=en"
+ },
+ "mousehole": {
+  "means": "Mouse’s hole, and it was written that way in Latin in 1242. The Cornish name is a different one, “island cove”",
+  "cornish": "Porthenys",
+  "sure": "Likely",
+  "dot": "Mousehole|214|959",
+  "source": "https://akademikernewek.cornishdictionary.org.uk/place-names/content/mousehole?locale=en"
+ },
+ "newlyn": {
+  "means": "Fleet pool, a pool for boats",
+  "cornish": "Lulynn",
+  "sure": "Likely",
+  "dot": "Newlyn|205|941",
+  "source": "https://akademikernewek.cornishdictionary.org.uk/place-names/content/newlyn?locale=en"
+ },
+ "penzance": {
+  "means": "Holy headland",
+  "cornish": "Pennsans",
+  "sure": "Agreed",
+  "dot": "Penzance|215|919",
+  "source": "https://akademikernewek.cornishdictionary.org.uk/place-names/content/penzance?locale=en"
+ },
+ "marazion": {
+  "means": "From market names: Marghasbigan, little market, and Marghasyow, Thursday market. Nothing to do with Zion",
+  "cornish": "Marghasyow",
+  "sure": "Agreed",
+  "dot": "Marazion|256|915",
+  "source": "https://akademikernewek.cornishdictionary.org.uk/place-names/content/marazion-0?locale=en"
+ },
+ "perranuthnoe": {
+  "means": "St Piran’s, in Uthno, which may have been a person",
+  "cornish": "Peranudhnow",
+  "sure": "Likely",
+  "dot": "Perranuthnoe|277|926",
+  "source": "https://akademikernewek.cornishdictionary.org.uk/place-names/content/perranuthnoe-0?locale=en"
+ },
+ "praa-sands": {
+  "means": "Pool of the wrasse, or of the witch: one Cornish word does for both",
+  "cornish": "Poll an Wragh",
+  "sure": "Likely",
+  "dot": "Praa Sands|316|937",
+  "source": "https://akademikernewek.cornishdictionary.org.uk/place-names/content/praa-sands?locale=en"
+ },
+ "porthleven": {
+  "means": "Probably St Elvan’s cove; often given as smooth harbour",
+  "cornish": "Porthelvan",
+  "sure": "Argued over",
+  "dot": "Porthleven|362|957",
+  "source": "https://akademikernewek.cornishdictionary.org.uk/place-names/content/porthleven-0?locale=en"
+ },
+ "helston": {
+  "means": "Old court, with English town added",
+  "cornish": "Hellys",
+  "sure": "Agreed",
+  "dot": "Helston|393|941",
+  "source": "https://akademikernewek.cornishdictionary.org.uk/place-names/content/helston-1?locale=en"
+ },
+ "mullion": {
+  "means": "From its saint, Melan or Melyan",
+  "cornish": "Eglosvelyan",
+  "sure": "Agreed",
+  "dot": "Mullion|413|1018",
+  "source": "https://akademikernewek.cornishdictionary.org.uk/place-names/content/mullion-1?locale=en"
+ },
+ "the-lizard": {
+  "means": "Court on the height; nothing to do with reptiles",
+  "cornish": "Lysardh",
+  "sure": "Agreed",
+  "dot": "Lizard|440|1080",
+  "source": "https://akademikernewek.cornishdictionary.org.uk/place-names/content/lizard-0?locale=en"
+ },
+ "cadgwith": {
+  "means": "Nobody’s sure. The experts’ own note says it needs more research",
+  "cornish": "Porthkajwydh",
+  "sure": "Unknown",
+  "dot": "Cadgwith|453|1059",
+  "source": "https://akademikernewek.cornishdictionary.org.uk/place-names/content/cadgwith?locale=en"
+ },
+ "coverack": {
+  "means": "Nobody knows",
+  "cornish": "Porthkovrek",
+  "sure": "Unknown",
+  "dot": "Coverack|507|1028",
+  "source": "https://akademikernewek.cornishdictionary.org.uk/place-names/content/coverack?locale=en"
+ },
+ "st-keverne": {
+  "means": "From its saint; the Cornish is Aghevran’s church enclosure",
+  "cornish": "Lannaghevran",
+  "sure": "Agreed",
+  "dot": "St Keverne|514|994",
+  "source": "https://akademikernewek.cornishdictionary.org.uk/place-names/content/saint-keverne-2?locale=en"
+ },
+ "gweek": {
+  "means": "Forest settlement",
+  "cornish": "Gwig",
+  "sure": "Agreed",
+  "dot": "Gweek|434|945",
+  "source": "https://akademikernewek.cornishdictionary.org.uk/place-names/content/gweek-1?locale=en"
+ },
+ "helford": {
+  "means": "Estuary, with English ford added",
+  "cornish": "Heyl",
+  "sure": "Agreed",
+  "dot": "Helford|482|951",
+  "source": "https://akademikernewek.cornishdictionary.org.uk/place-names/content/helford?locale=en"
+ },
+ "falmouth": {
+  "means": "Mouth of the River Fal",
+  "cornish": "Aberfala",
+  "sure": "Agreed",
+  "dot": "Falmouth|529|889",
+  "source": "https://akademikernewek.cornishdictionary.org.uk/place-names/content/falmouth-0?locale=en"
+ },
+ "mawnan-smith": {
+  "means": "The smithy in Mawnan parish",
+  "cornish": "Govel Vaunan",
+  "sure": "Agreed",
+  "dot": "Mawnan Smith|499|924",
+  "source": "https://akademikernewek.cornishdictionary.org.uk/place-names/content/mawnan-smith?locale=en"
+ },
+ "flushing": {
+  "means": "An old name was “valley of reeds”. Flushing turns up in 1698, unexplained",
+  "cornish": "Nanskersys",
+  "sure": "Unknown",
+  "dot": "Flushing|527|873",
+  "source": "https://akademikernewek.cornishdictionary.org.uk/place-names/content/flushing-1?locale=en"
+ },
+ "mylor-bridge": {
+  "means": "Bridge in Mylor parish; the Cornish is new bridge",
+  "cornish": "Ponsnowydh",
+  "sure": "Agreed",
+  "dot": "Mylor Bridge|521|851",
+  "source": "https://akademikernewek.cornishdictionary.org.uk/place-names/content/mylor-bridge?locale=en"
+ },
+ "truro": {
+  "means": "Nobody’s sure. “Three rivers” is popular, and only possible",
+  "cornish": "Truru",
+  "sure": "Argued over",
+  "dot": "Truro|539|774",
+  "source": "https://akademikernewek.cornishdictionary.org.uk/place-names/content/truro-0?locale=en"
+ },
+ "st-mawes": {
+  "means": "From the saint recorded as Maudutus or Maudyt; the Cornish is his church enclosure",
+  "cornish": "Lannvowsedh",
+  "sure": "Agreed",
+  "dot": "St Mawes|561|881",
+  "source": "https://akademikernewek.cornishdictionary.org.uk/place-names/content/st-mawes?locale=en"
+ },
+ "portscatho": {
+  "means": "Cove of boats",
+  "cornish": "Porthskathow",
+  "sure": "Agreed",
+  "dot": "Portscatho|591|859",
+  "source": "https://akademikernewek.cornishdictionary.org.uk/place-names/content/portscatho?locale=en"
+ },
+ "portloe": {
+  "means": "Cove of the inlet or pool",
+  "cornish": "Porthlogh",
+  "sure": "Agreed",
+  "dot": "Portloe|644|818",
+  "source": "https://akademikernewek.cornishdictionary.org.uk/place-names/content/portloe?locale=en"
+ },
+ "gorran-haven": {
+  "means": "The haven of Gorran parish. The older name is Just’s cove",
+  "cornish": "Porthust",
+  "sure": "Agreed",
+  "dot": "Gorran Haven|711|795",
+  "source": "https://akademikernewek.cornishdictionary.org.uk/place-names/content/gorran-haven?locale=en"
+ },
+ "mevagissey": {
+  "means": "Two saints run together, Meva and Ida or Issey; the older name is enclosure by the sea",
+  "cornish": "Lannvorek",
+  "sure": "Likely",
+  "dot": "Mevagissey|715|763",
+  "source": "https://akademikernewek.cornishdictionary.org.uk/place-names/content/mevagissey-0?locale=en"
+ },
+ "st-austell": {
+  "means": "Named for St Austol",
+  "cornish": "S. Austel",
+  "sure": "Agreed",
+  "dot": "St Austell|710|692",
+  "source": "https://akademikernewek.cornishdictionary.org.uk/place-names/content/st-austell?locale=en"
+ },
+ "charlestown": {
+  "means": "An 18th-century rename; before that, great cove west",
+  "cornish": "Porthmeur West",
+  "sure": "Agreed",
+  "dot": "Charlestown|735|699",
+  "source": "https://akademikernewek.cornishdictionary.org.uk/place-names/content/charlestown-0?locale=en"
+ },
+ "par": {
+  "means": "Simply cove or harbour",
+  "cornish": "Porth",
+  "sure": "Agreed",
+  "dot": "Par|766|679",
+  "source": "https://akademikernewek.cornishdictionary.org.uk/place-names/content/par?locale=en"
+ },
+ "fowey": {
+  "means": "Beech trees, from the river",
+  "cornish": "Fowydh",
+  "sure": "Likely",
+  "dot": "Fowey|818|697",
+  "source": "https://akademikernewek.cornishdictionary.org.uk/place-names/content/fowey-1?locale=en"
+ },
+ "polruan": {
+  "means": "Ruan’s cove: porth, not pol",
+  "cornish": "Porthruwon",
+  "sure": "Agreed",
+  "dot": "Polruan|818|704",
+  "source": "https://akademikernewek.cornishdictionary.org.uk/place-names/content/polruan?locale=en"
+ },
+ "lostwithiel": {
+  "means": "Tail of the woodland",
+  "cornish": "Lostwydhyel",
+  "sure": "Agreed",
+  "dot": "Lostwithiel|794|620",
+  "source": "https://akademikernewek.cornishdictionary.org.uk/place-names/content/lostwithiel-0?locale=en"
+ },
+ "polperro": {
+  "means": "Pyra’s cove: porth, not pol. Whether Pyra is a person or a stream is argued",
+  "cornish": "Porthpyra",
+  "sure": "Argued over",
+  "dot": "Polperro|894|700",
+  "source": "https://akademikernewek.cornishdictionary.org.uk/place-names/content/polperro?locale=en"
+ },
+ "looe": {
+  "means": "Inlet",
+  "cornish": "Logh",
+  "sure": "Agreed",
+  "dot": "Looe|937|676",
+  "source": "https://akademikernewek.cornishdictionary.org.uk/place-names/content/looe-east-1?locale=en"
+ },
+ "seaton": {
+  "means": "From the river name Seythyn; not sea-town",
+  "cornish": "Seythyn",
+  "sure": "Agreed",
+  "dot": "Seaton|983|664",
+  "source": "https://akademikernewek.cornishdictionary.org.uk/place-names/content/seaton?locale=en"
+ },
+ "bodmin": {
+  "means": "Dwelling on the hill-slope (Akademi), or dwelling by the monks’ sanctuary (the popular version)",
+  "cornish": "Bosvena",
+  "sure": "Argued over",
+  "dot": "Bodmin|761|558",
+  "source": "https://akademikernewek.cornishdictionary.org.uk/place-names/content/bodmin-1?locale=en"
+ },
+ "camelford": {
+  "means": "Ford on the River Camel; the river name is obscure",
+  "cornish": "Reskammel",
+  "sure": "Agreed",
+  "dot": "Camelford|785|401",
+  "source": "https://akademikernewek.cornishdictionary.org.uk/place-names/content/camelford-1?locale=en"
+ },
+ "launceston": {
+  "means": "Church enclosure of St Stephen, with English town added",
+  "cornish": "Lannstevan",
+  "sure": "Agreed",
+  "dot": "Launceston|1004|382",
+  "source": "https://akademikernewek.cornishdictionary.org.uk/place-names/content/launceston?locale=en"
+ },
+ "liskeard": {
+  "means": "Court of Kerrys, a person",
+  "cornish": "Lyskerrys",
+  "sure": "Agreed",
+  "dot": "Liskeard|930|571",
+  "source": "https://akademikernewek.cornishdictionary.org.uk/place-names/content/liskeard?locale=en"
+ },
+ "st-neot": {
+  "means": "From its saint; the Cornish is Neot’s monastic cell",
+  "cornish": "Logniet",
+  "sure": "Agreed",
+  "dot": "St Neot|867|542",
+  "source": "https://akademikernewek.cornishdictionary.org.uk/place-names/content/saint-neot-1?locale=en"
+ },
+ "callington": {
+  "means": "Perhaps “grove settlement”, which would tie it to a court of King Arthur’s. It isn’t proved",
+  "cornish": "Kelliwik",
+  "sure": "Argued over",
+  "dot": "Callington|1029|520",
+  "source": "https://akademikernewek.cornishdictionary.org.uk/place-names/content/callington-2?locale=en"
+ },
+ "calstock": {
+  "means": "Nobody knows",
+  "cornish": "Kalstok",
+  "sure": "Unknown",
+  "dot": "Calstock|1100|526",
+  "source": "https://akademikernewek.cornishdictionary.org.uk/place-names/content/calstock-2?locale=en"
+ },
+ "saltash": {
+  "means": "Ash tree, with Salt added later",
+  "cornish": "Essa",
+  "sure": "Agreed",
+  "dot": "Saltash|1099|619",
+  "source": "https://akademikernewek.cornishdictionary.org.uk/place-names/content/saltash?locale=en"
+ },
+ "torpoint": {
+  "means": "Headland of the tor. Tar Point is recorded in 1736, but Tor names are earlier",
+  "cornish": "Penntorr",
+  "sure": "Likely",
+  "dot": "Torpoint|1103|653",
+  "source": "https://akademikernewek.cornishdictionary.org.uk/place-names/content/torpoint?locale=en"
+ },
+ "cawsand": {
+  "means": "Cow sand; the Cornish is a modern translation",
+  "cornish": "Porthbugh",
+  "sure": "Likely",
+  "dot": "Cawsand|1105|700",
+  "source": "https://akademikernewek.cornishdictionary.org.uk/place-names/content/cawsand?locale=en"
+ },
+ "kingsand": {
+  "means": "King’s sand; the Cornish is a modern translation",
+  "cornish": "Porthruw",
+  "sure": "Likely",
+  "dot": "Kingsand|1106|697",
+  "source": "https://akademikernewek.cornishdictionary.org.uk/place-names/content/kingsand?locale=en"
+ },
+ "downderry": {
+  "means": "Nobody knows, and it’s only on record from 1699",
+  "cornish": "Downderri",
+  "sure": "Unknown",
+  "dot": "Downderry|993|667",
+  "source": "https://akademikernewek.cornishdictionary.org.uk/place-names/content/downderry-0?locale=en"
+ },
+ "portwrinkle": {
+  "means": "A cove of something, but nobody knows what",
+  "cornish": "Porthwykkel",
+  "sure": "Unknown",
+  "dot": "Portwrinkle|1033|667",
+  "source": "https://akademikernewek.cornishdictionary.org.uk/place-names/content/portwrinkle?locale=en"
+ }
+}

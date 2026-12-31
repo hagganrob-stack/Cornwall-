@@ -35463,12 +35463,12 @@
     "dogs": {
       "value": "no council restriction listed",
       "councilListed": false,
-      "summary": "This beach is not on Cornwall Council’s list of beaches with dog restrictions. Privately owned beaches can set their own rules, so check signs on arrival.",
+      "summary": "This end of the beach has no Council restriction. At the south end by the village, dogs must be on leads 1 July to 31 August, 10am to 5pm.",
       "osmDogTag": null,
       "source": {
-        "label": "Cornwall Council – Dogs on beaches (PSPO)",
-        "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/",
-        "pageLastUpdated": "23/10/2026"
+        "label": "Cornwall Council – Dogs on Leads Order 2026",
+        "url": "https://www.cornwall.gov.uk/media/arflfbb5/pspo-dogs-on-leads-order-2026.pdf",
+        "pageLastUpdated": "01/12/2026"
       }
     },
     "wikidata": null,
@@ -35856,15 +35856,23 @@
       }
     },
     "dogs": {
-      "value": "no council restriction listed",
-      "councilListed": false,
-      "summary": "This beach is not on Cornwall Council’s list of beaches with dog restrictions. Privately owned beaches can set their own rules, so check signs on arrival.",
+      "value": "leads in season",
+      "councilListed": true,
+      "summary": "At the south end by the village, dogs must be on leads 1 July to 31 August, 10am to 5pm.",
       "osmDogTag": null,
       "source": {
-        "label": "Cornwall Council – Dogs on beaches (PSPO)",
-        "url": "https://www.cornwall.gov.uk/environment/animal-welfare-and-enforcement/dogs-on-beaches/",
-        "pageLastUpdated": "23/10/2026"
-      }
+        "label": "Cornwall Council – Dogs on Leads Order 2026",
+        "url": "https://www.cornwall.gov.uk/media/arflfbb5/pspo-dogs-on-leads-order-2026.pdf",
+        "pageLastUpdated": "01/12/2026"
+      },
+      "councilEntry": "Perranporth Beach, south end of main beach by the village",
+      "restriction": "leads",
+      "from": "07-01",
+      "to": "08-31",
+      "allYear": false,
+      "hoursFrom": "10:00",
+      "hoursTo": "17:00",
+      "mapPdf": null
     },
     "wikidata": null,
     "wikipedia": null,
@@ -36022,7 +36030,7 @@
     "guide": {
       "whoItSuits": [
         "families who want lifeguards and toilets close by in summer",
-        "dog owners (no Council restriction listed; check local signs)"
+        "dog owners (on leads in the daytime in July and August)"
       ],
       "howLongToAllow": "Half a day to a full day",
       "bestTimeToGo": [
@@ -36030,12 +36038,12 @@
       ],
       "basis": [
         "RNLI lifeguard unit + toilets mapped nearby",
-        "not on Cornwall Council dog restriction list",
+        "on Cornwall Council’s dogs on leads order",
         "allow time scaled from mapped beach size (large)"
       ],
       "method": "Derived automatically from the facts on this page; not a first-hand recommendation."
     },
-    "description": "Perran Beach is a large beach at Perranporth, in North Coast. The beach faces north. On the map there is a car park beside the beach, public toilets and cafés or kiosks nearby. RNLI lifeguards patrol in season, so check the RNLI page for this year’s dates. It isn’t on Cornwall Council’s dog restriction list, but check signs on arrival.",
+    "description": "Perran Beach is a large beach at Perranporth, in North Coast. The beach faces north. On the map there is a car park beside the beach, public toilets and cafés or kiosks nearby. RNLI lifeguards patrol in season, so check the RNLI page for this year’s dates. At this end by the village, dogs must be on leads 1 July to 31 August, 10am to 5pm.",
     "nearbyAttractions": [
       {
         "slug": "chapel-rock-pool",

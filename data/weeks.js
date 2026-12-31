@@ -57,7 +57,7 @@ export const WEEKS = [
   {
     slug: 'with-a-dog', name: 'A week with a dog', short: 'With a dog', base: 'perranporth', dog: true, photo: ['b', 'holywell-beach'],
     line: 'Big sands with no Council dog ban in any month, and pubs that say yes.',
-    why: 'Perranporth’s long beach isn’t on Cornwall Council’s dog restriction list, and nor are several of its neighbours, so this week works in August as well as in November. Most of the pubs we’ve picked say on their own websites that dogs are welcome; ring the others first.',
+    why: 'Dogs are allowed on Perranporth’s long beach all year, though at the village end they need a lead from 10am to 5pm in July and August. Several of its neighbours have no Council restriction at all, so this week works in August as well as in November. Most of the pubs we’ve picked say on their own websites that dogs are welcome; ring the others first.',
     days: [
       ['Three miles of sand', 'Walk north from the town and keep going until the dog gives up, or you do.', [['b', 'perran-beach-perranporth'], ['f', 'the-perranporth-inn']]],
       ['Down to the cove', 'Trevaunance is small at high tide, so aim for low water. The engine houses at Wheal Coates are nearby.', [['b', 'trevaunance-cove'], ['t', 'wheal-coates']]],

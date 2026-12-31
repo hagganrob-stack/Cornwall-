@@ -83,7 +83,7 @@ export function Stop({ p, n, title, deck, know, extra, layout = 'side', caption,
   );
   const link = more || (p.href ? [p.href, `More about ${p.name}`] : null);
   const rail = <div>{know ? <Know rows={know}>{extra}</Know> : extra}{link ? <p className="mt-4"><Link href={link[0]} className="link-arrow !text-[15px]">{link[1]} →</Link></p> : null}</div>;
-  const dot = <a href="#map" aria-label={`Number ${n} on the map`} className="mb-4 inline-grid h-9 w-9 place-items-center rounded-full bg-sun-300 text-[16px] font-bold text-atlantic-950 no-underline tabular-nums hover:bg-sun-500 hover:text-atlantic-950">{n}</a>;
+  const dot = <a href="#map" aria-label={p.lat == null ? `Round ${n}, back to the list` : `Number ${n} on the map`} className="mb-4 inline-grid h-9 w-9 place-items-center rounded-full bg-sun-300 text-[16px] font-bold text-atlantic-950 no-underline tabular-nums hover:bg-sun-500 hover:text-atlantic-950">{n}</a>;
   const body = <div className="feature-copy mt-7">{children}</div>;
   if (layout === 'wide' && !(img?.width >= 1200))
     return (
@@ -141,6 +141,9 @@ export const Note = ({ title, children }) => (
 
 // A big photo with nothing else going on.
 export const Spread = ({ image, alt, caption }) => <Pic image={image} alt={alt} caption={caption} aspect="aspect-[4/3] sm:aspect-[21/9]" sizes="(min-width: 1280px) 1216px, 100vw" className="mt-24 sm:mt-32" />;
+
+// Three small photos in a row, for a change of pace. shots: [{ image, alt, caption }]
+export const Strip = ({ shots }) => <div className="mt-20 grid grid-cols-1 gap-6 sm:mt-28 sm:grid-cols-3">{shots.map((x) => <Pic key={x.caption} {...x} aspect="aspect-[4/3]" sizes="(min-width: 1280px) 390px, (min-width: 640px) 33vw, 100vw" />)}</div>;
 
 // The notebook at the back: tables, checklists and how we chose.
 export const Notebook = ({ title = 'The notebook', children }) => (

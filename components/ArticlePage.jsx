@@ -67,7 +67,7 @@ export default function ArticlePage({ slug, title, standfirst, image, answer, cr
 export function ArticleTable({ caption, head, rows }) {
   return (
     <div className="not-prose my-8 overflow-x-auto rounded-3xl ring-1 ring-atlantic-950/12" tabIndex={0} role="region" aria-label={caption}>
-      <table className="w-full min-w-[640px] text-left text-[15px]">
+      <table className={`w-full text-left text-[15px] ${head.length > 2 ? 'min-w-[640px]' : ''}`}>
         <caption className="px-5 pt-4 pb-2 text-left text-[15px] text-atlantic-950/70">{caption}</caption>
         <thead><tr className="border-b border-atlantic-950/15">{head.map((h) => <th key={h} scope="col" className="px-5 py-3 font-semibold">{h}</th>)}</tr></thead>
         <tbody className="divide-y divide-atlantic-950/10">{rows.map((r, i) => <tr key={i}>{r.map((c, j) => (j ? <td key={j} className="px-5 py-3 align-top">{c}</td> : <th key={j} scope="row" className="px-5 py-3 align-top font-medium">{c}</th>))}</tr>)}</tbody>
