@@ -27,7 +27,9 @@ const REGION_PHOTO = {
   'bodmin-moor-east-cornwall': () => photo(beachBySlug('cawsand-beach')),
 };
 
-function Tile({ href, title, sub, img, src, alt = '', className = '', big = false }) {
+const PhotoCredit = ({ credit: c, className }) => <p className={className}>Photo: <a className="text-inherit hover:text-inherit" href={c.sourceUrl} rel="nofollow noopener" target="_blank">{c.photographer}</a>{c.licence ? ` · ${c.licence}` : ''}</p>;
+
+function Tile({ href, title, sub, img, src, credit = img, alt = '', className = '', big = false }) {
   return (
     <div className={`flex flex-col ${className}`}>
       <Link href={href} className="group relative isolate block min-h-[240px] flex-1 overflow-hidden rounded-3xl bg-atlantic-900 no-underline">
@@ -38,7 +40,7 @@ function Tile({ href, title, sub, img, src, alt = '', className = '', big = fals
           <p className="mt-1.5 text-[16px] text-white/85">{sub}</p>
         </div>
       </Link>
-      {img ? <p className="mt-1.5 truncate text-[12px] text-atlantic-950/60">Photo: <a className="text-inherit" href={img.sourceUrl} rel="nofollow noopener" target="_blank">{img.photographer}</a> · {img.licence}</p> : null}
+      {credit ? <PhotoCredit credit={credit} className="mt-1.5 truncate text-[12px] text-atlantic-950/60" /> : null}
     </div>
   );
 }
@@ -49,10 +51,10 @@ export default function Home() {
   const count = (r, f) => f(r).length;
   return (
     <>
-      {/* Big header: Rob's own photo (public/images/home-hero.jpg). */}
+      {/* Big header photo: see lib/siteImages.js for its credit. */}
       <section data-hero className="relative isolate overflow-hidden bg-atlantic-950">
         <div className="absolute inset-0 -z-10">
-          <Image src="/images/home-hero.jpg" alt="Families paddling in clear turquoise water on a sandy Cornish beach under a blue sky" fill priority sizes="100vw" className="hero-zoom object-cover object-[50%_60%]" />
+          <Image src={CATEGORY_HEROES.home.src} alt={CATEGORY_HEROES.home.alt} fill priority sizes="100vw" className="hero-zoom object-cover object-[50%_60%]" />
           <div className="absolute inset-0 bg-gradient-to-t from-atlantic-950/85 via-atlantic-950/25 to-atlantic-950/45" />
         </div>
         <div className="mx-auto flex min-h-[640px] max-w-7xl flex-col justify-end px-4 pt-[calc(var(--head)+120px)] pb-24 sm:px-6 sm:pb-32 lg:h-[98vh] lg:max-h-[980px] lg:px-8">
@@ -72,6 +74,7 @@ export default function Home() {
             <TodayPanel rows={rows.filter((r) => !r.no).map(({ f, dog }) => ({ f, dog }))} />
           </div>
         </div>
+        <PhotoCredit credit={CATEGORY_HEROES.home.credit} className="absolute right-4 bottom-[4.75rem] text-[12px] text-white/85 sm:right-6 sm:bottom-24 lg:right-8" />
         <Waves fill="#15385a" />
       </section>
 
@@ -100,7 +103,7 @@ export default function Home() {
       <Container className="mt-24 sm:mt-28">
         <SectionHeading>What sort of day is it?</SectionHeading>
         <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-12">
-          <Tile big className="sm:col-span-2 lg:col-span-7 lg:row-span-2 min-h-[420px]" href={roundupPath(ROUNDUPS['dog-friendly'])} title="Everyone’s coming, even the dog" sub={`${count(ROUNDUPS['dog-friendly'], roundupBeaches)} beaches with no Council dog ban`} src={CATEGORY_HEROES.dogs.src} alt={CATEGORY_HEROES.dogs.alt} />
+          <Tile big className="sm:col-span-2 lg:col-span-7 lg:row-span-2 min-h-[420px]" href={roundupPath(ROUNDUPS['dog-friendly'])} title="Everyone’s coming, even the dog" sub={`${count(ROUNDUPS['dog-friendly'], roundupBeaches)} beaches with no Council dog ban`} src={CATEGORY_HEROES.dogs.src} alt={CATEGORY_HEROES.dogs.alt} credit={CATEGORY_HEROES.dogs.credit} />
           <Tile className="lg:col-span-5 min-h-[270px]" href={ttdRoundupPath(TTD_ROUNDUPS['rainy-day'])} title="It’s chucking it down" sub={`${count(TTD_ROUNDUPS['rainy-day'], ttdRoundupItems)} places with somewhere dry to be`} img={photo(attractionBySlug('pk-porthcurno'))} />
           <Tile className="lg:col-span-5 min-h-[270px]" href={roundupPath(ROUNDUPS['family-friendly'])} title="Buckets, spades, lifeguards" sub={`${count(ROUNDUPS['family-friendly'], roundupBeaches)} beaches with the basics for families`} img={photo(beachBySlug('porthcurno'))} />
           <Tile className="lg:col-span-6 min-h-[300px]" href={ttdRoundupPath(TTD_ROUNDUPS['with-kids'])} title="Tire the kids out" sub={`${count(TTD_ROUNDUPS['with-kids'], ttdRoundupItems)} family days out`} img={photo(attractionBySlug('eden-project'), 1)} />
@@ -119,6 +122,7 @@ export default function Home() {
         <div className="grid lg:grid-cols-[1fr_1.15fr]">
           <div className="relative min-h-[340px] overflow-hidden lg:min-h-[640px]">
             <Image src={CATEGORY_HEROES.food.src} alt={CATEGORY_HEROES.food.alt} fill sizes="(min-width: 1024px) 48vw, 100vw" className="drift object-cover" />
+            <PhotoCredit credit={CATEGORY_HEROES.food.credit} className="absolute right-3 bottom-3 rounded-full bg-atlantic-950/75 px-3 py-1 text-[12px] text-white" />
           </div>
           <div className="px-4 py-14 sm:px-10 lg:self-center lg:px-16 lg:py-20">
             <h2 className="text-5xl !text-white sm:text-6xl">Hungry?</h2>

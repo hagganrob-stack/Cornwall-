@@ -37,7 +37,7 @@ export default function EditorialPolicy() {
         <li><strong>Ready-made weeks</strong> are plans built from the facts in our listings. They aren’t diaries of trips we’ve taken, and they say so.</li>
         <li><strong>Weeks drafted by the planner</strong> are picked by fixed rules, explained on the <Link href="/my-week/">My week</Link> page. Nobody can pay to be included.</li>
         <li><strong>The illustrated maps</strong> use the Office for National Statistics’ coastline (Open Government Licence v3.0).</li>
-        <li><strong>Photos</strong> come from <a href="https://www.geograph.org.uk/">Geograph</a> and <a href="https://commons.wikimedia.org/">Wikimedia Commons</a> under open licences, and every photo is credited. We never use Google photos.</li>
+        <li><strong>Photos</strong> come from <a href="https://www.geograph.org.uk/">Geograph</a> and <a href="https://commons.wikimedia.org/">Wikimedia Commons</a> under open licences. The large header photos on our main pages are stock images from <a href="https://unsplash.com/license">Unsplash</a>, there to set the scene rather than to show a particular place. Every photo is credited, and we never use Google photos.</li>
       </ul>
       <h2>Our rules</h2>
       <ul>
